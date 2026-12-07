@@ -1,0 +1,438 @@
+game,leg,side,kind,player,team,ticker,kalshi_prob,ask,fee,all_in,fair_prob,edge_pts,ev_pct,books,one_sided,dist_from_line,edge_vs_mid_pts,passes,combo_leg
+DALSEA,Tory Horton: 1+ receptions,yes,receptions,Tory Horton,SEA,KXNFLREC-26DEC07DALSEA-SEATHORTON15-1,0.54,0.55,0.0178,0.5678,0.5449,-2.29,-4.03,4,False,0.0,0.49,False,False
+DALSEA,No · Tory Horton: 1+ receptions,no,receptions,Tory Horton,SEA,KXNFLREC-26DEC07DALSEA-SEATHORTON15-1,0.46,0.47,0.0176,0.4876,0.4551,-3.25,-6.66,4,False,0.0,-0.49,False,False
+DALSEA,AJ Barner: 2+ receptions,yes,receptions,AJ Barner,SEA,KXNFLREC-26DEC07DALSEA-SEAABARNER88-2,0.8,0.81,0.0108,0.8208,0.8468,2.6,3.17,7,False,0.336,4.68,True,True
+DALSEA,No · AJ Barner: 2+ receptions,no,receptions,AJ Barner,SEA,KXNFLREC-26DEC07DALSEA-SEAABARNER88-2,0.2,0.21,0.0117,0.2217,0.1532,-6.85,-30.92,7,False,0.336,-4.68,False,False
+DALSEA,Ryan Flournoy: 3+ receptions,yes,receptions,Ryan Flournoy,DAL,KXNFLREC-26DEC07DALSEA-DALRFLOURNOY19-3,0.475,0.48,0.0175,0.4975,0.4766,-2.09,-4.21,7,False,0.0,0.16,False,False
+DALSEA,No · Ryan Flournoy: 3+ receptions,no,receptions,Ryan Flournoy,DAL,KXNFLREC-26DEC07DALSEA-DALRFLOURNOY19-3,0.525,0.53,0.0178,0.5478,0.5234,-2.43,-4.44,7,False,0.0,-0.16,False,False
+DALSEA,AJ Barner: 3+ receptions,yes,receptions,AJ Barner,SEA,KXNFLREC-26DEC07DALSEA-SEAABARNER88-3,0.595,0.6,0.0169,0.6169,0.612,-0.49,-0.79,7,False,0.0,1.7,False,False
+DALSEA,No · AJ Barner: 3+ receptions,no,receptions,AJ Barner,SEA,KXNFLREC-26DEC07DALSEA-SEAABARNER88-3,0.405,0.41,0.0171,0.4271,0.388,-3.91,-9.15,7,False,0.0,-1.7,False,False
+DALSEA,Jaxon Smith-Njigba: 7+ receptions,yes,receptions,Jaxon Smith-Njigba,SEA,KXNFLREC-26DEC07DALSEA-SEAJSMITHNJIGBA11-7,0.665,0.67,0.0157,0.6857,0.6601,-2.56,-3.74,7,False,0.125,-0.49,False,False
+DALSEA,No · Jaxon Smith-Njigba: 7+ receptions,no,receptions,Jaxon Smith-Njigba,SEA,KXNFLREC-26DEC07DALSEA-SEAJSMITHNJIGBA11-7,0.335,0.34,0.0159,0.3559,0.3399,-1.59,-4.48,7,False,0.125,0.49,False,False
+DALSEA,Ryan Flournoy: 5+ receptions,yes,receptions,Ryan Flournoy,DAL,KXNFLREC-26DEC07DALSEA-DALRFLOURNOY19-5,0.135,0.14,0.0085,0.1485,0.1903,4.19,28.2,7,False,0.452,5.53,False,False
+DALSEA,No · Ryan Flournoy: 5+ receptions,no,receptions,Ryan Flournoy,DAL,KXNFLREC-26DEC07DALSEA-DALRFLOURNOY19-5,0.865,0.87,0.0082,0.8782,0.8097,-6.85,-7.8,7,False,0.452,-5.53,False,False
+DALSEA,Javonte Williams: 2+ receptions,yes,receptions,Javonte Williams,DAL,KXNFLREC-26DEC07DALSEA-DALJWILLIAMS33-2,0.675,0.68,0.0157,0.6957,0.6412,-5.45,-7.84,7,False,0.336,-3.38,False,False
+DALSEA,No · Javonte Williams: 2+ receptions,no,receptions,Javonte Williams,DAL,KXNFLREC-26DEC07DALSEA-DALJWILLIAMS33-2,0.325,0.33,0.0157,0.3457,0.3588,1.32,3.81,7,False,0.336,3.38,False,False
+DALSEA,Jaxon Smith-Njigba: 9+ receptions,yes,receptions,Jaxon Smith-Njigba,SEA,KXNFLREC-26DEC07DALSEA-SEAJSMITHNJIGBA11-9,0.385,0.39,0.0168,0.4068,0.4691,6.23,15.31,7,False,0.111,8.41,False,False
+DALSEA,No · Jaxon Smith-Njigba: 9+ receptions,no,receptions,Jaxon Smith-Njigba,SEA,KXNFLREC-26DEC07DALSEA-SEAJSMITHNJIGBA11-9,0.615,0.62,0.0169,0.6369,0.5309,-10.6,-16.64,7,False,0.111,-8.41,False,False
+DALSEA,Jaxon Smith-Njigba: 10+ receptions,yes,receptions,Jaxon Smith-Njigba,SEA,KXNFLREC-26DEC07DALSEA-SEAJSMITHNJIGBA11-10,0.265,0.27,0.0141,0.2841,0.3499,6.58,23.17,7,False,0.211,8.49,False,False
+DALSEA,No · Jaxon Smith-Njigba: 10+ receptions,no,receptions,Jaxon Smith-Njigba,SEA,KXNFLREC-26DEC07DALSEA-SEAJSMITHNJIGBA11-10,0.735,0.74,0.0138,0.7538,0.6501,-10.37,-13.76,7,False,0.211,-8.49,False,False
+DALSEA,AJ Barner: 5+ receptions,yes,receptions,AJ Barner,SEA,KXNFLREC-26DEC07DALSEA-SEAABARNER88-5,0.215,0.22,0.0122,0.2322,0.3574,12.52,53.9,7,False,0.452,14.24,False,False
+DALSEA,No · AJ Barner: 5+ receptions,no,receptions,AJ Barner,SEA,KXNFLREC-26DEC07DALSEA-SEAABARNER88-5,0.785,0.79,0.0117,0.8017,0.6426,-15.9,-19.84,7,False,0.452,-14.24,False,False
+DALSEA,Zach Charbonnet: 2+ receptions,yes,receptions,Zach Charbonnet,SEA,KXNFLREC-26DEC07DALSEA-SEAZCHARBONNET26-2,0.605,0.61,0.0169,0.6269,0.6122,-1.47,-2.34,7,False,0.0,0.72,False,True
+DALSEA,No · Zach Charbonnet: 2+ receptions,no,receptions,Zach Charbonnet,SEA,KXNFLREC-26DEC07DALSEA-SEAZCHARBONNET26-2,0.395,0.4,0.0168,0.4168,0.3878,-2.9,-6.96,7,False,0.0,-0.72,False,False
+DALSEA,Jaxon Smith-Njigba: 5+ receptions,yes,receptions,Jaxon Smith-Njigba,SEA,KXNFLREC-26DEC07DALSEA-SEAJSMITHNJIGBA11-5,0.885,0.89,0.0073,0.8973,0.8368,-6.05,-6.74,7,False,0.435,-4.82,False,False
+DALSEA,No · Jaxon Smith-Njigba: 5+ receptions,no,receptions,Jaxon Smith-Njigba,SEA,KXNFLREC-26DEC07DALSEA-SEAJSMITHNJIGBA11-5,0.115,0.12,0.0075,0.1275,0.1632,3.57,28.04,7,False,0.435,4.82,False,False
+DALSEA,Jaxon Smith-Njigba: 6+ receptions,yes,receptions,Jaxon Smith-Njigba,SEA,KXNFLREC-26DEC07DALSEA-SEAJSMITHNJIGBA11-6,0.795,0.8,0.0117,0.8117,0.7754,-3.63,-4.47,7,False,0.268,-1.96,False,False
+DALSEA,No · Jaxon Smith-Njigba: 6+ receptions,no,receptions,Jaxon Smith-Njigba,SEA,KXNFLREC-26DEC07DALSEA-SEAJSMITHNJIGBA11-6,0.205,0.21,0.0117,0.2217,0.2246,0.29,1.33,7,False,0.268,1.96,False,False
+DALSEA,Jaxon Smith-Njigba: 8+ receptions,yes,receptions,Jaxon Smith-Njigba,SEA,KXNFLREC-26DEC07DALSEA-SEAJSMITHNJIGBA11-8,0.535,0.54,0.0178,0.5578,0.5443,-1.35,-2.42,7,False,0.0,0.93,False,False
+DALSEA,No · Jaxon Smith-Njigba: 8+ receptions,no,receptions,Jaxon Smith-Njigba,SEA,KXNFLREC-26DEC07DALSEA-SEAJSMITHNJIGBA11-8,0.465,0.47,0.0176,0.4876,0.4557,-3.19,-6.54,7,False,0.0,-0.93,False,False
+DALSEA,Ryan Flournoy: 4+ receptions,yes,receptions,Ryan Flournoy,DAL,KXNFLREC-26DEC07DALSEA-DALRFLOURNOY19-4,0.26,0.27,0.0141,0.2841,0.3014,1.73,6.1,7,False,0.251,4.14,False,False
+DALSEA,No · Ryan Flournoy: 4+ receptions,no,receptions,Ryan Flournoy,DAL,KXNFLREC-26DEC07DALSEA-DALRFLOURNOY19-4,0.74,0.75,0.0138,0.7638,0.6986,-6.52,-8.54,7,False,0.251,-4.14,False,False
+DALSEA,CeeDee Lamb: 4+ receptions,yes,receptions,CeeDee Lamb,DAL,KXNFLREC-26DEC07DALSEA-DALCLAMB88-4,0.925,0.93,0.005,0.935,0.8836,-5.14,-5.49,7,False,0.636,-4.14,False,False
+DALSEA,No · CeeDee Lamb: 4+ receptions,no,receptions,CeeDee Lamb,DAL,KXNFLREC-26DEC07DALSEA-DALCLAMB88-4,0.075,0.08,0.0052,0.0852,0.1164,3.12,36.58,7,False,0.636,4.14,False,False
+DALSEA,CeeDee Lamb: 6+ receptions,yes,receptions,CeeDee Lamb,DAL,KXNFLREC-26DEC07DALSEA-DALCLAMB88-6,0.725,0.73,0.0138,0.7438,0.6727,-7.11,-9.56,7,False,0.268,-5.23,False,False
+DALSEA,No · CeeDee Lamb: 6+ receptions,no,receptions,CeeDee Lamb,DAL,KXNFLREC-26DEC07DALSEA-DALCLAMB88-6,0.275,0.28,0.0143,0.2943,0.3273,3.3,11.21,7,False,0.268,5.23,False,False
+DALSEA,CeeDee Lamb: 7+ receptions,yes,receptions,CeeDee Lamb,DAL,KXNFLREC-26DEC07DALSEA-DALCLAMB88-7,0.575,0.58,0.0171,0.5971,0.5476,-4.95,-8.28,7,False,0.125,-2.74,False,False
+DALSEA,No · CeeDee Lamb: 7+ receptions,no,receptions,CeeDee Lamb,DAL,KXNFLREC-26DEC07DALSEA-DALCLAMB88-7,0.425,0.43,0.0174,0.4474,0.4524,0.5,1.12,7,False,0.125,2.74,False,False
+DALSEA,CeeDee Lamb: 8+ receptions,yes,receptions,CeeDee Lamb,DAL,KXNFLREC-26DEC07DALSEA-DALCLAMB88-8,0.445,0.45,0.0177,0.4677,0.4555,-1.22,-2.61,7,False,0.0,1.05,False,False
+DALSEA,No · CeeDee Lamb: 8+ receptions,no,receptions,CeeDee Lamb,DAL,KXNFLREC-26DEC07DALSEA-DALCLAMB88-8,0.555,0.56,0.0176,0.5776,0.5445,-3.31,-5.74,7,False,0.0,-1.05,False,False
+DALSEA,CeeDee Lamb: 11+ receptions,yes,receptions,CeeDee Lamb,DAL,KXNFLREC-26DEC07DALSEA-DALCLAMB88-11,0.135,0.14,0.0085,0.1485,0.1573,0.89,5.97,7,False,0.302,2.23,False,False
+DALSEA,No · CeeDee Lamb: 11+ receptions,no,receptions,CeeDee Lamb,DAL,KXNFLREC-26DEC07DALSEA-DALCLAMB88-11,0.865,0.87,0.0082,0.8782,0.8427,-3.55,-4.04,7,False,0.302,-2.23,False,False
+DALSEA,George Pickens: 4+ receptions,yes,receptions,George Pickens,DAL,KXNFLREC-26DEC07DALSEA-DALGPICKENS3-4,0.745,0.75,0.0138,0.7638,0.7091,-5.47,-7.16,7,False,0.368,-3.59,False,False
+DALSEA,No · George Pickens: 4+ receptions,no,receptions,George Pickens,DAL,KXNFLREC-26DEC07DALSEA-DALGPICKENS3-4,0.255,0.26,0.0137,0.2737,0.2909,1.72,6.28,7,False,0.368,3.59,False,False
+DALSEA,George Pickens: 6+ receptions,yes,receptions,George Pickens,DAL,KXNFLREC-26DEC07DALSEA-DALGPICKENS3-6,0.415,0.42,0.0174,0.4374,0.416,-2.14,-4.9,7,False,0.0,0.1,False,False
+DALSEA,No · George Pickens: 6+ receptions,no,receptions,George Pickens,DAL,KXNFLREC-26DEC07DALSEA-DALGPICKENS3-6,0.585,0.59,0.0175,0.6075,0.584,-2.35,-3.86,7,False,0.0,-0.1,False,False
+DALSEA,George Pickens: 7+ receptions,yes,receptions,George Pickens,DAL,KXNFLREC-26DEC07DALSEA-DALGPICKENS3-7,0.265,0.27,0.0141,0.2841,0.285,0.09,0.32,7,False,0.143,2.0,False,False
+DALSEA,No · George Pickens: 7+ receptions,no,receptions,George Pickens,DAL,KXNFLREC-26DEC07DALSEA-DALGPICKENS3-7,0.735,0.74,0.0138,0.7538,0.715,-3.88,-5.15,7,False,0.143,-2.0,False,False
+DALSEA,George Pickens: 8+ receptions,yes,receptions,George Pickens,DAL,KXNFLREC-26DEC07DALSEA-DALGPICKENS3-8,0.165,0.17,0.01,0.18,0.1765,-0.35,-1.93,7,False,0.268,1.15,False,False
+DALSEA,No · George Pickens: 8+ receptions,no,receptions,George Pickens,DAL,KXNFLREC-26DEC07DALSEA-DALGPICKENS3-8,0.835,0.84,0.01,0.85,0.8235,-2.65,-3.12,7,False,0.268,-1.15,False,False
+DALSEA,Rashid Shaheed: 3+ receptions,yes,receptions,Rashid Shaheed,SEA,KXNFLREC-26DEC07DALSEA-SEARSHAHEED22-3,0.385,0.39,0.0168,0.4068,0.386,-2.08,-5.11,5,False,0.0,0.1,False,False
+DALSEA,No · Rashid Shaheed: 3+ receptions,no,receptions,Rashid Shaheed,SEA,KXNFLREC-26DEC07DALSEA-SEARSHAHEED22-3,0.615,0.62,0.0169,0.6369,0.614,-2.29,-3.6,5,False,0.0,-0.1,False,False
+DALSEA,Rashid Shaheed: 2+ receptions,yes,receptions,Rashid Shaheed,SEA,KXNFLREC-26DEC07DALSEA-SEARSHAHEED22-2,0.615,0.62,0.0169,0.6369,0.5995,-3.73,-5.86,5,False,0.336,-1.55,False,False
+DALSEA,No · Rashid Shaheed: 2+ receptions,no,receptions,Rashid Shaheed,SEA,KXNFLREC-26DEC07DALSEA-SEARSHAHEED22-2,0.385,0.39,0.0168,0.4068,0.4005,-0.63,-1.56,5,False,0.336,1.55,False,False
+DALSEA,Rashid Shaheed: 4+ receptions,yes,receptions,Rashid Shaheed,SEA,KXNFLREC-26DEC07DALSEA-SEARSHAHEED22-4,0.185,0.19,0.011,0.201,0.2207,1.97,9.8,5,False,0.251,3.57,False,False
+DALSEA,No · Rashid Shaheed: 4+ receptions,no,receptions,Rashid Shaheed,SEA,KXNFLREC-26DEC07DALSEA-SEARSHAHEED22-4,0.815,0.82,0.0108,0.8308,0.7793,-5.15,-6.2,5,False,0.251,-3.57,False,False
+DALSEA,Rashid Shaheed: 5+ receptions,yes,receptions,Rashid Shaheed,SEA,KXNFLREC-26DEC07DALSEA-SEARSHAHEED22-5,0.075,0.09,0.0058,0.0958,0.1087,1.29,13.52,5,False,0.452,3.37,False,False
+DALSEA,No · Rashid Shaheed: 5+ receptions,no,receptions,Rashid Shaheed,SEA,KXNFLREC-26DEC07DALSEA-SEARSHAHEED22-5,0.925,0.94,0.004,0.944,0.8913,-5.27,-5.58,5,False,0.452,-3.37,False,False
+DALSEA,AJ Barner: 4+ receptions,yes,receptions,AJ Barner,SEA,KXNFLREC-26DEC07DALSEA-SEAABARNER88-4,0.375,0.38,0.0165,0.3965,0.4853,8.88,22.39,7,False,0.251,11.03,False,False
+DALSEA,No · AJ Barner: 4+ receptions,no,receptions,AJ Barner,SEA,KXNFLREC-26DEC07DALSEA-SEAABARNER88-4,0.625,0.63,0.0167,0.6467,0.5147,-13.2,-20.41,7,False,0.251,-11.03,False,False
+DALSEA,Jaxon Smith-Njigba: 11+ receptions,yes,receptions,Jaxon Smith-Njigba,SEA,KXNFLREC-26DEC07DALSEA-SEAJSMITHNJIGBA11-11,0.175,0.18,0.0104,0.1904,0.2635,7.31,38.42,7,False,0.302,8.85,False,False
+DALSEA,No · Jaxon Smith-Njigba: 11+ receptions,no,receptions,Jaxon Smith-Njigba,SEA,KXNFLREC-26DEC07DALSEA-SEAJSMITHNJIGBA11-11,0.825,0.83,0.01,0.84,0.7365,-10.35,-12.32,7,False,0.302,-8.85,False,False
+DALSEA,Ryan Flournoy: 2+ receptions,yes,receptions,Ryan Flournoy,DAL,KXNFLREC-26DEC07DALSEA-DALRFLOURNOY19-2,0.705,0.71,0.015,0.725,0.6707,-5.43,-7.49,7,False,0.336,-3.43,False,False
+DALSEA,No · Ryan Flournoy: 2+ receptions,no,receptions,Ryan Flournoy,DAL,KXNFLREC-26DEC07DALSEA-DALRFLOURNOY19-2,0.295,0.3,0.0148,0.3148,0.3293,1.45,4.59,7,False,0.336,3.43,False,False
+DALSEA,CeeDee Lamb: 5+ receptions,yes,receptions,CeeDee Lamb,DAL,KXNFLREC-26DEC07DALSEA-DALCLAMB88-5,0.835,0.84,0.01,0.85,0.7978,-5.22,-6.15,7,False,0.435,-3.72,False,False
+DALSEA,No · CeeDee Lamb: 5+ receptions,no,receptions,CeeDee Lamb,DAL,KXNFLREC-26DEC07DALSEA-DALCLAMB88-5,0.165,0.17,0.01,0.18,0.2022,2.22,12.36,7,False,0.435,3.72,False,False
+DALSEA,CeeDee Lamb: 9+ receptions,yes,receptions,CeeDee Lamb,DAL,KXNFLREC-26DEC07DALSEA-DALCLAMB88-9,0.315,0.32,0.0155,0.3355,0.3318,-0.37,-1.09,7,False,0.111,1.68,False,False
+DALSEA,No · CeeDee Lamb: 9+ receptions,no,receptions,CeeDee Lamb,DAL,KXNFLREC-26DEC07DALSEA-DALCLAMB88-9,0.685,0.69,0.015,0.705,0.6682,-3.68,-5.22,7,False,0.111,-1.68,False,False
+DALSEA,CeeDee Lamb: 10+ receptions,yes,receptions,CeeDee Lamb,DAL,KXNFLREC-26DEC07DALSEA-DALCLAMB88-10,0.215,0.22,0.0122,0.2322,0.2295,-0.27,-1.18,7,False,0.211,1.45,False,False
+DALSEA,No · CeeDee Lamb: 10+ receptions,no,receptions,CeeDee Lamb,DAL,KXNFLREC-26DEC07DALSEA-DALCLAMB88-10,0.785,0.79,0.0117,0.8017,0.7705,-3.12,-3.89,7,False,0.211,-1.45,False,False
+DALSEA,CeeDee Lamb: 12+ receptions,yes,receptions,CeeDee Lamb,DAL,KXNFLREC-26DEC07DALSEA-DALCLAMB88-12,0.085,0.09,0.0058,0.0958,0.1027,0.7,7.29,7,False,0.386,1.77,False,False
+DALSEA,No · CeeDee Lamb: 12+ receptions,no,receptions,CeeDee Lamb,DAL,KXNFLREC-26DEC07DALSEA-DALCLAMB88-12,0.915,0.92,0.006,0.926,0.8973,-2.87,-3.1,7,False,0.386,-1.77,False,False
+DALSEA,George Pickens: 3+ receptions,yes,receptions,George Pickens,DAL,KXNFLREC-26DEC07DALSEA-DALGPICKENS3-3,0.885,0.89,0.0073,0.8973,0.8373,-6.0,-6.68,7,False,0.619,-4.77,False,False
+DALSEA,No · George Pickens: 3+ receptions,no,receptions,George Pickens,DAL,KXNFLREC-26DEC07DALSEA-DALGPICKENS3-3,0.115,0.12,0.0075,0.1275,0.1627,3.52,27.63,7,False,0.619,4.77,False,False
+DALSEA,George Pickens: 9+ receptions,yes,receptions,George Pickens,DAL,KXNFLREC-26DEC07DALSEA-DALGPICKENS3-9,0.095,0.1,0.0063,0.1063,0.1079,0.16,1.5,7,False,0.379,1.29,False,False
+DALSEA,No · George Pickens: 9+ receptions,no,receptions,George Pickens,DAL,KXNFLREC-26DEC07DALSEA-DALGPICKENS3-9,0.905,0.91,0.006,0.916,0.8921,-2.39,-2.61,7,False,0.379,-1.29,False,False
+DALSEA,George Pickens: 5+ receptions,yes,receptions,George Pickens,DAL,KXNFLREC-26DEC07DALSEA-DALGPICKENS3-5,0.575,0.58,0.0171,0.5971,0.5799,-1.71,-2.87,7,False,0.167,0.49,False,False
+DALSEA,No · George Pickens: 5+ receptions,no,receptions,George Pickens,DAL,KXNFLREC-26DEC07DALSEA-DALGPICKENS3-5,0.425,0.43,0.0174,0.4474,0.4201,-2.73,-6.11,7,False,0.167,-0.49,False,False
+DALSEA,Javonte Williams: 4+ receptions,yes,receptions,Javonte Williams,DAL,KXNFLREC-26DEC07DALSEA-DALJWILLIAMS33-4,0.235,0.24,0.0129,0.2529,0.2655,1.26,4.97,7,False,0.251,3.05,False,False
+DALSEA,No · Javonte Williams: 4+ receptions,no,receptions,Javonte Williams,DAL,KXNFLREC-26DEC07DALSEA-DALJWILLIAMS33-4,0.765,0.77,0.0125,0.7825,0.7345,-4.8,-6.13,7,False,0.251,-3.05,False,False
+DALSEA,Javonte Williams: 5+ receptions,yes,receptions,Javonte Williams,DAL,KXNFLREC-26DEC07DALSEA-DALJWILLIAMS33-5,0.105,0.12,0.0075,0.1275,0.1441,1.67,13.07,7,False,0.452,3.91,False,False
+DALSEA,No · Javonte Williams: 5+ receptions,no,receptions,Javonte Williams,DAL,KXNFLREC-26DEC07DALSEA-DALJWILLIAMS33-5,0.895,0.91,0.006,0.916,0.8559,-6.01,-6.56,7,False,0.452,-3.91,False,False
+DALSEA,Cooper Kupp: 2+ receptions,yes,receptions,Cooper Kupp,SEA,KXNFLREC-26DEC07DALSEA-SEACKUPP10-2,0.725,0.73,0.0138,0.7438,0.6804,-6.34,-8.53,5,False,0.336,-4.46,False,False
+DALSEA,No · Cooper Kupp: 2+ receptions,no,receptions,Cooper Kupp,SEA,KXNFLREC-26DEC07DALSEA-SEACKUPP10-2,0.275,0.28,0.0143,0.2943,0.3196,2.53,8.6,5,False,0.336,4.46,False,False
+DALSEA,Cooper Kupp: 3+ receptions,yes,receptions,Cooper Kupp,SEA,KXNFLREC-26DEC07DALSEA-SEACKUPP10-3,0.485,0.49,0.0175,0.5075,0.4844,-2.31,-4.54,5,False,0.0,-0.06,False,False
+DALSEA,No · Cooper Kupp: 3+ receptions,no,receptions,Cooper Kupp,SEA,KXNFLREC-26DEC07DALSEA-SEACKUPP10-3,0.515,0.52,0.0179,0.5379,0.5156,-2.23,-4.15,5,False,0.0,0.06,False,False
+DALSEA,Cooper Kupp: 4+ receptions,yes,receptions,Cooper Kupp,SEA,KXNFLREC-26DEC07DALSEA-SEACKUPP10-4,0.265,0.27,0.0141,0.2841,0.3126,2.85,10.05,5,False,0.251,4.76,False,False
+DALSEA,No · Cooper Kupp: 4+ receptions,no,receptions,Cooper Kupp,SEA,KXNFLREC-26DEC07DALSEA-SEACKUPP10-4,0.735,0.74,0.0138,0.7538,0.6874,-6.64,-8.81,5,False,0.251,-4.76,False,False
+DALSEA,Cooper Kupp: 5+ receptions,yes,receptions,Cooper Kupp,SEA,KXNFLREC-26DEC07DALSEA-SEACKUPP10-5,0.135,0.14,0.0085,0.1485,0.1983,4.99,33.61,5,False,0.452,6.33,False,False
+DALSEA,No · Cooper Kupp: 5+ receptions,no,receptions,Cooper Kupp,SEA,KXNFLREC-26DEC07DALSEA-SEACKUPP10-5,0.865,0.87,0.0082,0.8782,0.8017,-7.65,-8.71,5,False,0.452,-6.33,False,False
+DALSEA,Brevyn Spann-Ford: 2+ receptions,yes,receptions,Brevyn Spann-Ford,DAL,KXNFLREC-26DEC07DALSEA-DALBSPANNFORD89-2,0.595,0.6,0.0169,0.6169,0.6197,0.28,0.46,6,False,0.0,2.47,False,False
+DALSEA,No · Brevyn Spann-Ford: 2+ receptions,no,receptions,Brevyn Spann-Ford,DAL,KXNFLREC-26DEC07DALSEA-DALBSPANNFORD89-2,0.405,0.41,0.0171,0.4271,0.3803,-4.68,-10.95,6,False,0.0,-2.47,False,False
+DALSEA,Javonte Williams: 3+ receptions,yes,receptions,Javonte Williams,DAL,KXNFLREC-26DEC07DALSEA-DALJWILLIAMS33-3,0.445,0.45,0.0177,0.4677,0.4577,-1.0,-2.15,7,False,0.0,1.27,False,False
+DALSEA,No · Javonte Williams: 3+ receptions,no,receptions,Javonte Williams,DAL,KXNFLREC-26DEC07DALSEA-DALJWILLIAMS33-3,0.555,0.56,0.0176,0.5776,0.5423,-3.53,-6.12,7,False,0.0,-1.27,False,False
+DALSEA,Jaxon Smith-Njigba: 12+ receptions,yes,receptions,Jaxon Smith-Njigba,SEA,KXNFLREC-26DEC07DALSEA-SEAJSMITHNJIGBA11-12,0.11,0.12,0.0075,0.1275,0.1968,6.93,54.37,7,False,0.386,8.68,False,False
+DALSEA,No · Jaxon Smith-Njigba: 12+ receptions,no,receptions,Jaxon Smith-Njigba,SEA,KXNFLREC-26DEC07DALSEA-SEAJSMITHNJIGBA11-12,0.89,0.9,0.0064,0.9064,0.8032,-10.31,-11.38,7,False,0.386,-8.68,False,False
+DALSEA,Brevyn Spann-Ford: 15+ receiving yards,yes,rec_yds,Brevyn Spann-Ford,DAL,KXNFLRECYDS-26DEC07DALSEA-DALBSPANNFORD89-15,0.465,0.47,0.0176,0.4876,0.4636,-2.4,-4.92,7,False,0.067,-0.14,False,False
+DALSEA,No · Brevyn Spann-Ford: 15+ receiving yards,no,rec_yds,Brevyn Spann-Ford,DAL,KXNFLRECYDS-26DEC07DALSEA-DALBSPANNFORD89-15,0.535,0.54,0.0178,0.5578,0.5364,-2.14,-3.84,7,False,0.067,0.14,False,False
+DALSEA,Cooper Kupp: 60+ receiving yards,yes,rec_yds,Cooper Kupp,SEA,KXNFLRECYDS-26DEC07DALSEA-SEACKUPP10-60,0.115,0.12,0.0075,0.1275,0.1781,5.07,39.74,7,False,0.825,6.31,False,False
+DALSEA,No · Cooper Kupp: 60+ receiving yards,no,rec_yds,Cooper Kupp,SEA,KXNFLRECYDS-26DEC07DALSEA-SEACKUPP10-60,0.885,0.89,0.0073,0.8973,0.8219,-7.54,-8.4,7,False,0.825,-6.31,False,False
+DALSEA,AJ Barner: 40+ receiving yards,yes,rec_yds,AJ Barner,SEA,KXNFLRECYDS-26DEC07DALSEA-SEAABARNER88-40,0.275,0.28,0.0143,0.2943,0.3097,1.54,5.22,8,False,0.424,3.47,False,False
+DALSEA,No · AJ Barner: 40+ receiving yards,no,rec_yds,AJ Barner,SEA,KXNFLRECYDS-26DEC07DALSEA-SEAABARNER88-40,0.725,0.73,0.0138,0.7438,0.6903,-5.35,-7.19,8,False,0.424,-3.47,False,False
+DALSEA,Jaxon Smith-Njigba: 70+ receiving yards,yes,rec_yds,Jaxon Smith-Njigba,SEA,KXNFLRECYDS-26DEC07DALSEA-SEAJSMITHNJIGBA11-70,0.815,0.82,0.0108,0.8308,0.802,-2.89,-3.48,8,False,0.485,-1.3,False,False
+DALSEA,No · Jaxon Smith-Njigba: 70+ receiving yards,no,rec_yds,Jaxon Smith-Njigba,SEA,KXNFLRECYDS-26DEC07DALSEA-SEAJSMITHNJIGBA11-70,0.185,0.19,0.011,0.201,0.198,-0.29,-1.45,8,False,0.485,1.3,False,False
+DALSEA,Brevyn Spann-Ford: 10+ receiving yards,yes,rec_yds,Brevyn Spann-Ford,DAL,KXNFLRECYDS-26DEC07DALSEA-DALBSPANNFORD89-10,0.595,0.6,0.0169,0.6169,0.5801,-3.68,-5.96,7,False,0.323,-1.49,False,False
+DALSEA,No · Brevyn Spann-Ford: 10+ receiving yards,no,rec_yds,Brevyn Spann-Ford,DAL,KXNFLRECYDS-26DEC07DALSEA-DALBSPANNFORD89-10,0.405,0.41,0.0171,0.4271,0.4199,-0.72,-1.68,7,False,0.323,1.49,False,False
+DALSEA,Brevyn Spann-Ford: 20+ receiving yards,yes,rec_yds,Brevyn Spann-Ford,DAL,KXNFLRECYDS-26DEC07DALSEA-DALBSPANNFORD89-20,0.355,0.36,0.0163,0.3763,0.3742,-0.21,-0.55,7,False,0.346,1.92,False,False
+DALSEA,No · Brevyn Spann-Ford: 20+ receiving yards,no,rec_yds,Brevyn Spann-Ford,DAL,KXNFLRECYDS-26DEC07DALSEA-DALBSPANNFORD89-20,0.645,0.65,0.016,0.666,0.6258,-4.02,-6.04,7,False,0.346,-1.92,False,False
+DALSEA,Brevyn Spann-Ford: 25+ receiving yards,yes,rec_yds,Brevyn Spann-Ford,DAL,KXNFLRECYDS-26DEC07DALSEA-DALBSPANNFORD89-25,0.255,0.26,0.0137,0.2737,0.2875,1.38,5.04,7,False,0.565,3.25,False,False
+DALSEA,No · Brevyn Spann-Ford: 25+ receiving yards,no,rec_yds,Brevyn Spann-Ford,DAL,KXNFLRECYDS-26DEC07DALSEA-DALBSPANNFORD89-25,0.745,0.75,0.0138,0.7638,0.7125,-5.13,-6.72,7,False,0.565,-3.25,False,False
+DALSEA,Jaxon Smith-Njigba: 80+ receiving yards,yes,rec_yds,Jaxon Smith-Njigba,SEA,KXNFLRECYDS-26DEC07DALSEA-SEAJSMITHNJIGBA11-80,0.755,0.76,0.0131,0.7731,0.7375,-3.56,-4.6,8,False,0.352,-1.75,False,False
+DALSEA,No · Jaxon Smith-Njigba: 80+ receiving yards,no,rec_yds,Jaxon Smith-Njigba,SEA,KXNFLRECYDS-26DEC07DALSEA-SEAJSMITHNJIGBA11-80,0.245,0.25,0.0133,0.2632,0.2625,-0.08,-0.3,8,False,0.352,1.75,False,False
+DALSEA,Jaxon Smith-Njigba: 90+ receiving yards,yes,rec_yds,Jaxon Smith-Njigba,SEA,KXNFLRECYDS-26DEC07DALSEA-SEAJSMITHNJIGBA11-90,0.675,0.68,0.0157,0.6957,0.6727,-2.3,-3.3,8,False,0.235,-0.23,False,False
+DALSEA,No · Jaxon Smith-Njigba: 90+ receiving yards,no,rec_yds,Jaxon Smith-Njigba,SEA,KXNFLRECYDS-26DEC07DALSEA-SEAJSMITHNJIGBA11-90,0.325,0.33,0.0157,0.3457,0.3273,-1.84,-5.33,8,False,0.235,0.23,False,False
+DALSEA,Jaxon Smith-Njigba: 100+ receiving yards,yes,rec_yds,Jaxon Smith-Njigba,SEA,KXNFLRECYDS-26DEC07DALSEA-SEAJSMITHNJIGBA11-100,0.615,0.62,0.0169,0.6369,0.6058,-3.11,-4.88,8,False,0.13,-0.92,False,False
+DALSEA,No · Jaxon Smith-Njigba: 100+ receiving yards,no,rec_yds,Jaxon Smith-Njigba,SEA,KXNFLRECYDS-26DEC07DALSEA-SEAJSMITHNJIGBA11-100,0.385,0.39,0.0168,0.4068,0.3942,-1.26,-3.1,8,False,0.13,0.92,False,False
+DALSEA,Jaxon Smith-Njigba: 110+ receiving yards,yes,rec_yds,Jaxon Smith-Njigba,SEA,KXNFLRECYDS-26DEC07DALSEA-SEAJSMITHNJIGBA11-110,0.555,0.56,0.0176,0.5776,0.5361,-4.15,-7.19,8,False,0.036,-1.89,False,False
+DALSEA,No · Jaxon Smith-Njigba: 110+ receiving yards,no,rec_yds,Jaxon Smith-Njigba,SEA,KXNFLRECYDS-26DEC07DALSEA-SEAJSMITHNJIGBA11-110,0.445,0.45,0.0177,0.4677,0.4639,-0.38,-0.82,8,False,0.036,1.89,False,False
+DALSEA,Jaxon Smith-Njigba: 120+ receiving yards,yes,rec_yds,Jaxon Smith-Njigba,SEA,KXNFLRECYDS-26DEC07DALSEA-SEAJSMITHNJIGBA11-120,0.465,0.47,0.0176,0.4876,0.4638,-2.38,-4.88,8,False,0.051,-0.12,False,False
+DALSEA,No · Jaxon Smith-Njigba: 120+ receiving yards,no,rec_yds,Jaxon Smith-Njigba,SEA,KXNFLRECYDS-26DEC07DALSEA-SEAJSMITHNJIGBA11-120,0.535,0.54,0.0178,0.5578,0.5362,-2.16,-3.88,8,False,0.051,0.12,False,False
+DALSEA,Jaxon Smith-Njigba: 130+ receiving yards,yes,rec_yds,Jaxon Smith-Njigba,SEA,KXNFLRECYDS-26DEC07DALSEA-SEAJSMITHNJIGBA11-130,0.385,0.39,0.0168,0.4068,0.3843,-2.25,-5.52,8,False,0.131,-0.07,False,False
+DALSEA,No · Jaxon Smith-Njigba: 130+ receiving yards,no,rec_yds,Jaxon Smith-Njigba,SEA,KXNFLRECYDS-26DEC07DALSEA-SEAJSMITHNJIGBA11-130,0.615,0.62,0.0169,0.6369,0.6157,-2.12,-3.33,8,False,0.131,0.07,False,True
+DALSEA,Jaxon Smith-Njigba: 140+ receiving yards,yes,rec_yds,Jaxon Smith-Njigba,SEA,KXNFLRECYDS-26DEC07DALSEA-SEAJSMITHNJIGBA11-140,0.305,0.31,0.015,0.325,0.3332,0.82,2.54,8,False,0.205,2.82,False,False
+DALSEA,No · Jaxon Smith-Njigba: 140+ receiving yards,no,rec_yds,Jaxon Smith-Njigba,SEA,KXNFLRECYDS-26DEC07DALSEA-SEAJSMITHNJIGBA11-140,0.695,0.7,0.015,0.715,0.6668,-4.82,-6.75,8,False,0.205,-2.82,False,False
+DALSEA,Jaxon Smith-Njigba: 160+ receiving yards,yes,rec_yds,Jaxon Smith-Njigba,SEA,KXNFLRECYDS-26DEC07DALSEA-SEAJSMITHNJIGBA11-160,0.22,0.23,0.0126,0.2426,0.2401,-0.25,-1.01,8,False,0.338,2.01,False,False
+DALSEA,No · Jaxon Smith-Njigba: 160+ receiving yards,no,rec_yds,Jaxon Smith-Njigba,SEA,KXNFLRECYDS-26DEC07DALSEA-SEAJSMITHNJIGBA11-160,0.78,0.79,0.0117,0.8017,0.7599,-4.18,-5.21,8,False,0.338,-2.01,False,False
+DALSEA,Jaxon Smith-Njigba: 170+ receiving yards,yes,rec_yds,Jaxon Smith-Njigba,SEA,KXNFLRECYDS-26DEC07DALSEA-SEAJSMITHNJIGBA11-170,0.165,0.17,0.01,0.18,0.1902,1.02,5.68,8,False,0.398,2.52,False,False
+DALSEA,No · Jaxon Smith-Njigba: 170+ receiving yards,no,rec_yds,Jaxon Smith-Njigba,SEA,KXNFLRECYDS-26DEC07DALSEA-SEAJSMITHNJIGBA11-170,0.835,0.84,0.01,0.85,0.8098,-4.02,-4.73,8,False,0.398,-2.52,False,False
+DALSEA,Jaxon Smith-Njigba: 180+ receiving yards,yes,rec_yds,Jaxon Smith-Njigba,SEA,KXNFLRECYDS-26DEC07DALSEA-SEAJSMITHNJIGBA11-180,0.125,0.13,0.008,0.138,0.1441,0.61,4.39,8,False,0.455,1.91,False,False
+DALSEA,No · Jaxon Smith-Njigba: 180+ receiving yards,no,rec_yds,Jaxon Smith-Njigba,SEA,KXNFLRECYDS-26DEC07DALSEA-SEAJSMITHNJIGBA11-180,0.875,0.88,0.0082,0.8882,0.8559,-3.23,-3.63,8,False,0.455,-1.91,False,False
+DALSEA,Jaxon Smith-Njigba: 200+ receiving yards,yes,rec_yds,Jaxon Smith-Njigba,SEA,KXNFLRECYDS-26DEC07DALSEA-SEAJSMITHNJIGBA11-200,0.08,0.09,0.0058,0.0958,0.0978,0.2,2.11,8,False,0.56,1.78,False,False
+DALSEA,No · Jaxon Smith-Njigba: 200+ receiving yards,no,rec_yds,Jaxon Smith-Njigba,SEA,KXNFLRECYDS-26DEC07DALSEA-SEAJSMITHNJIGBA11-200,0.92,0.93,0.005,0.935,0.9022,-3.28,-3.51,8,False,0.56,-1.78,False,False
+DALSEA,AJ Barner: 50+ receiving yards,yes,rec_yds,AJ Barner,SEA,KXNFLRECYDS-26DEC07DALSEA-SEAABARNER88-50,0.165,0.17,0.01,0.18,0.2106,3.06,17.0,8,False,0.645,4.56,False,False
+DALSEA,No · AJ Barner: 50+ receiving yards,no,rec_yds,AJ Barner,SEA,KXNFLRECYDS-26DEC07DALSEA-SEAABARNER88-50,0.835,0.84,0.01,0.85,0.7894,-6.06,-7.13,8,False,0.645,-4.56,False,False
+DALSEA,AJ Barner: 60+ receiving yards,yes,rec_yds,AJ Barner,SEA,KXNFLRECYDS-26DEC07DALSEA-SEAABARNER88-60,0.095,0.1,0.0063,0.1063,0.1363,3.0,28.2,8,False,0.825,4.13,False,False
+DALSEA,No · AJ Barner: 60+ receiving yards,no,rec_yds,AJ Barner,SEA,KXNFLRECYDS-26DEC07DALSEA-SEAABARNER88-60,0.905,0.91,0.006,0.916,0.8637,-5.23,-5.71,8,False,0.825,-4.13,False,False
+DALSEA,Zach Charbonnet: 10+ receiving yards,yes,rec_yds,Zach Charbonnet,SEA,KXNFLRECYDS-26DEC07DALSEA-SEAZCHARBONNET26-10,0.585,0.59,0.0175,0.6075,0.5385,-6.9,-11.35,8,False,0.251,-4.65,False,False
+DALSEA,No · Zach Charbonnet: 10+ receiving yards,no,rec_yds,Zach Charbonnet,SEA,KXNFLRECYDS-26DEC07DALSEA-SEAZCHARBONNET26-10,0.415,0.42,0.0174,0.4374,0.4615,2.41,5.51,8,False,0.251,4.65,False,False
+DALSEA,Zach Charbonnet: 15+ receiving yards,yes,rec_yds,Zach Charbonnet,SEA,KXNFLRECYDS-26DEC07DALSEA-SEAZCHARBONNET26-15,0.445,0.45,0.0177,0.4677,0.4787,1.1,2.35,8,False,0.138,3.37,False,False
+DALSEA,No · Zach Charbonnet: 15+ receiving yards,no,rec_yds,Zach Charbonnet,SEA,KXNFLRECYDS-26DEC07DALSEA-SEAZCHARBONNET26-15,0.555,0.56,0.0176,0.5776,0.5213,-5.64,-9.76,8,False,0.138,-3.37,False,False
+DALSEA,Zach Charbonnet: 20+ receiving yards,yes,rec_yds,Zach Charbonnet,SEA,KXNFLRECYDS-26DEC07DALSEA-SEAZCHARBONNET26-20,0.335,0.34,0.0159,0.3559,0.4212,6.54,18.37,8,False,0.418,8.62,False,False
+DALSEA,No · Zach Charbonnet: 20+ receiving yards,no,rec_yds,Zach Charbonnet,SEA,KXNFLRECYDS-26DEC07DALSEA-SEAZCHARBONNET26-20,0.665,0.67,0.0157,0.6857,0.5788,-10.7,-15.6,8,False,0.418,-8.62,False,False
+DALSEA,Zach Charbonnet: 30+ receiving yards,yes,rec_yds,Zach Charbonnet,SEA,KXNFLRECYDS-26DEC07DALSEA-SEAZCHARBONNET26-30,0.185,0.19,0.011,0.201,0.3102,10.93,54.38,8,False,0.815,12.52,False,False
+DALSEA,No · Zach Charbonnet: 30+ receiving yards,no,rec_yds,Zach Charbonnet,SEA,KXNFLRECYDS-26DEC07DALSEA-SEAZCHARBONNET26-30,0.815,0.82,0.0108,0.8308,0.6898,-14.11,-16.98,8,False,0.815,-12.52,False,False
+DALSEA,Cooper Kupp: 15+ receiving yards,yes,rec_yds,Cooper Kupp,SEA,KXNFLRECYDS-26DEC07DALSEA-SEACKUPP10-15,0.695,0.7,0.015,0.715,0.6715,-4.35,-6.08,7,False,0.536,-2.35,False,False
+DALSEA,No · Cooper Kupp: 15+ receiving yards,no,rec_yds,Cooper Kupp,SEA,KXNFLRECYDS-26DEC07DALSEA-SEACKUPP10-15,0.305,0.31,0.015,0.325,0.3285,0.35,1.07,7,False,0.536,2.35,False,False
+DALSEA,Cooper Kupp: 20+ receiving yards,yes,rec_yds,Cooper Kupp,SEA,KXNFLRECYDS-26DEC07DALSEA-SEACKUPP10-20,0.605,0.61,0.0169,0.6269,0.5917,-3.52,-5.61,7,False,0.257,-1.33,False,False
+DALSEA,No · Cooper Kupp: 20+ receiving yards,no,rec_yds,Cooper Kupp,SEA,KXNFLRECYDS-26DEC07DALSEA-SEACKUPP10-20,0.395,0.4,0.0168,0.4168,0.4083,-0.85,-2.04,7,False,0.257,1.33,False,False
+DALSEA,Cooper Kupp: 25+ receiving yards,yes,rec_yds,Cooper Kupp,SEA,KXNFLRECYDS-26DEC07DALSEA-SEACKUPP10-25,0.525,0.53,0.0178,0.5478,0.5239,-2.39,-4.36,7,False,0.038,-0.11,False,False
+DALSEA,No · Cooper Kupp: 25+ receiving yards,no,rec_yds,Cooper Kupp,SEA,KXNFLRECYDS-26DEC07DALSEA-SEACKUPP10-25,0.475,0.48,0.0175,0.4975,0.4761,-2.14,-4.3,7,False,0.038,0.11,False,False
+DALSEA,Cooper Kupp: 30+ receiving yards,yes,rec_yds,Cooper Kupp,SEA,KXNFLRECYDS-26DEC07DALSEA-SEACKUPP10-30,0.435,0.44,0.0173,0.4573,0.4547,-0.26,-0.56,7,False,0.141,1.97,False,False
+DALSEA,No · Cooper Kupp: 30+ receiving yards,no,rec_yds,Cooper Kupp,SEA,KXNFLRECYDS-26DEC07DALSEA-SEACKUPP10-30,0.565,0.57,0.0176,0.5876,0.5453,-4.23,-7.21,7,False,0.141,-1.97,False,False
+DALSEA,Cooper Kupp: 50+ receiving yards,yes,rec_yds,Cooper Kupp,SEA,KXNFLRECYDS-26DEC07DALSEA-SEACKUPP10-50,0.195,0.2,0.0112,0.2112,0.2463,3.51,16.64,7,False,0.645,5.13,False,False
+DALSEA,No · Cooper Kupp: 50+ receiving yards,no,rec_yds,Cooper Kupp,SEA,KXNFLRECYDS-26DEC07DALSEA-SEACKUPP10-50,0.805,0.81,0.0108,0.8208,0.7537,-6.72,-8.18,7,False,0.645,-5.13,False,False
+DALSEA,Rashid Shaheed: 15+ receiving yards,yes,rec_yds,Rashid Shaheed,SEA,KXNFLRECYDS-26DEC07DALSEA-SEARSHAHEED22-15,0.63,0.64,0.0167,0.6567,0.6364,-2.03,-3.09,6,False,0.416,0.64,False,True
+DALSEA,No · Rashid Shaheed: 15+ receiving yards,no,rec_yds,Rashid Shaheed,SEA,KXNFLRECYDS-26DEC07DALSEA-SEARSHAHEED22-15,0.37,0.38,0.0165,0.3965,0.3636,-3.29,-8.3,6,False,0.416,-0.64,False,False
+DALSEA,Rashid Shaheed: 20+ receiving yards,yes,rec_yds,Rashid Shaheed,SEA,KXNFLRECYDS-26DEC07DALSEA-SEARSHAHEED22-20,0.545,0.55,0.0178,0.5678,0.5565,-1.12,-1.98,6,False,0.137,1.15,False,False
+DALSEA,No · Rashid Shaheed: 20+ receiving yards,no,rec_yds,Rashid Shaheed,SEA,KXNFLRECYDS-26DEC07DALSEA-SEARSHAHEED22-20,0.455,0.46,0.0176,0.4776,0.4435,-3.42,-7.15,6,False,0.137,-1.15,False,False
+DALSEA,Rashid Shaheed: 25+ receiving yards,yes,rec_yds,Rashid Shaheed,SEA,KXNFLRECYDS-26DEC07DALSEA-SEARSHAHEED22-25,0.46,0.47,0.0176,0.4876,0.4752,-1.24,-2.54,6,False,0.082,1.52,False,False
+DALSEA,No · Rashid Shaheed: 25+ receiving yards,no,rec_yds,Rashid Shaheed,SEA,KXNFLRECYDS-26DEC07DALSEA-SEARSHAHEED22-25,0.54,0.55,0.0178,0.5678,0.5248,-4.3,-7.57,6,False,0.082,-1.52,False,False
+DALSEA,Rashid Shaheed: 30+ receiving yards,yes,rec_yds,Rashid Shaheed,SEA,KXNFLRECYDS-26DEC07DALSEA-SEARSHAHEED22-30,0.375,0.38,0.0165,0.3965,0.4103,1.38,3.48,6,False,0.261,3.53,False,False
+DALSEA,No · Rashid Shaheed: 30+ receiving yards,no,rec_yds,Rashid Shaheed,SEA,KXNFLRECYDS-26DEC07DALSEA-SEARSHAHEED22-30,0.625,0.63,0.0167,0.6467,0.5897,-5.7,-8.81,6,False,0.261,-3.53,False,False
+DALSEA,Rashid Shaheed: 40+ receiving yards,yes,rec_yds,Rashid Shaheed,SEA,KXNFLRECYDS-26DEC07DALSEA-SEARSHAHEED22-40,0.255,0.26,0.0137,0.2737,0.2885,1.48,5.41,6,False,0.544,3.35,False,False
+DALSEA,No · Rashid Shaheed: 40+ receiving yards,no,rec_yds,Rashid Shaheed,SEA,KXNFLRECYDS-26DEC07DALSEA-SEARSHAHEED22-40,0.745,0.75,0.0138,0.7638,0.7115,-5.23,-6.85,6,False,0.544,-3.35,False,False
+DALSEA,Rashid Shaheed: 50+ receiving yards,yes,rec_yds,Rashid Shaheed,SEA,KXNFLRECYDS-26DEC07DALSEA-SEARSHAHEED22-50,0.155,0.16,0.0095,0.1695,0.1997,3.01,17.78,6,False,0.765,4.47,False,False
+DALSEA,No · Rashid Shaheed: 50+ receiving yards,no,rec_yds,Rashid Shaheed,SEA,KXNFLRECYDS-26DEC07DALSEA-SEARSHAHEED22-50,0.845,0.85,0.0091,0.8591,0.8003,-5.87,-6.84,6,False,0.765,-4.47,False,False
+DALSEA,Jaxon Smith-Njigba: 60+ receiving yards,yes,rec_yds,Jaxon Smith-Njigba,SEA,KXNFLRECYDS-26DEC07DALSEA-SEAJSMITHNJIGBA11-60,0.875,0.88,0.0082,0.8882,0.8448,-4.34,-4.89,8,False,0.638,-3.02,False,False
+DALSEA,No · Jaxon Smith-Njigba: 60+ receiving yards,no,rec_yds,Jaxon Smith-Njigba,SEA,KXNFLRECYDS-26DEC07DALSEA-SEAJSMITHNJIGBA11-60,0.125,0.13,0.008,0.138,0.1552,1.72,12.46,8,False,0.638,3.02,False,False
+DALSEA,Jaxon Smith-Njigba: 150+ receiving yards,yes,rec_yds,Jaxon Smith-Njigba,SEA,KXNFLRECYDS-26DEC07DALSEA-SEAJSMITHNJIGBA11-150,0.265,0.27,0.0141,0.2841,0.2945,1.05,3.68,8,False,0.273,2.95,False,False
+DALSEA,No · Jaxon Smith-Njigba: 150+ receiving yards,no,rec_yds,Jaxon Smith-Njigba,SEA,KXNFLRECYDS-26DEC07DALSEA-SEAJSMITHNJIGBA11-150,0.735,0.74,0.0138,0.7538,0.7055,-4.84,-6.41,8,False,0.273,-2.95,False,False
+DALSEA,Jaxon Smith-Njigba: 190+ receiving yards,yes,rec_yds,Jaxon Smith-Njigba,SEA,KXNFLRECYDS-26DEC07DALSEA-SEAJSMITHNJIGBA11-190,0.09,0.1,0.0063,0.1063,0.1127,0.64,6.02,8,False,0.509,2.27,False,False
+DALSEA,No · Jaxon Smith-Njigba: 190+ receiving yards,no,rec_yds,Jaxon Smith-Njigba,SEA,KXNFLRECYDS-26DEC07DALSEA-SEAJSMITHNJIGBA11-190,0.91,0.92,0.006,0.926,0.8873,-3.87,-4.18,8,False,0.509,-2.27,False,False
+DALSEA,Ryan Flournoy: 10+ receiving yards,yes,rec_yds,Ryan Flournoy,DAL,KXNFLRECYDS-26DEC07DALSEA-DALRFLOURNOY19-10,0.765,0.77,0.0125,0.7825,0.7548,-2.77,-3.54,8,False,0.926,-1.02,False,False
+DALSEA,No · Ryan Flournoy: 10+ receiving yards,no,rec_yds,Ryan Flournoy,DAL,KXNFLRECYDS-26DEC07DALSEA-DALRFLOURNOY19-10,0.235,0.24,0.0129,0.2529,0.2452,-0.77,-3.05,8,False,0.926,1.02,False,False
+DALSEA,Ryan Flournoy: 15+ receiving yards,yes,rec_yds,Ryan Flournoy,DAL,KXNFLRECYDS-26DEC07DALSEA-DALRFLOURNOY19-15,0.695,0.7,0.015,0.715,0.6644,-5.06,-7.08,8,False,0.536,-3.06,False,False
+DALSEA,No · Ryan Flournoy: 15+ receiving yards,no,rec_yds,Ryan Flournoy,DAL,KXNFLRECYDS-26DEC07DALSEA-DALRFLOURNOY19-15,0.305,0.31,0.015,0.325,0.3356,1.06,3.27,8,False,0.536,3.06,False,False
+DALSEA,Ryan Flournoy: 25+ receiving yards,yes,rec_yds,Ryan Flournoy,DAL,KXNFLRECYDS-26DEC07DALSEA-DALRFLOURNOY19-25,0.515,0.52,0.0179,0.5379,0.5101,-2.78,-5.17,8,False,0.038,-0.49,False,False
+DALSEA,No · Ryan Flournoy: 25+ receiving yards,no,rec_yds,Ryan Flournoy,DAL,KXNFLRECYDS-26DEC07DALSEA-DALRFLOURNOY19-25,0.485,0.49,0.0175,0.5075,0.4899,-1.76,-3.47,8,False,0.038,0.49,False,False
+DALSEA,Ryan Flournoy: 30+ receiving yards,yes,rec_yds,Ryan Flournoy,DAL,KXNFLRECYDS-26DEC07DALSEA-DALRFLOURNOY19-30,0.435,0.44,0.0173,0.4573,0.4433,-1.39,-3.05,8,False,0.141,0.83,False,False
+DALSEA,No · Ryan Flournoy: 30+ receiving yards,no,rec_yds,Ryan Flournoy,DAL,KXNFLRECYDS-26DEC07DALSEA-DALRFLOURNOY19-30,0.565,0.57,0.0176,0.5876,0.5567,-3.1,-5.27,8,False,0.141,-0.83,False,False
+DALSEA,Ryan Flournoy: 40+ receiving yards,yes,rec_yds,Ryan Flournoy,DAL,KXNFLRECYDS-26DEC07DALSEA-DALRFLOURNOY19-40,0.285,0.29,0.0147,0.3047,0.3346,2.99,9.82,8,False,0.424,4.96,False,False
+DALSEA,No · Ryan Flournoy: 40+ receiving yards,no,rec_yds,Ryan Flournoy,DAL,KXNFLRECYDS-26DEC07DALSEA-DALRFLOURNOY19-40,0.715,0.72,0.0146,0.7346,0.6654,-6.92,-9.43,8,False,0.424,-4.96,False,False
+DALSEA,Ryan Flournoy: 50+ receiving yards,yes,rec_yds,Ryan Flournoy,DAL,KXNFLRECYDS-26DEC07DALSEA-DALRFLOURNOY19-50,0.195,0.2,0.0112,0.2112,0.235,2.38,11.29,8,False,0.645,4.0,False,False
+DALSEA,No · Ryan Flournoy: 50+ receiving yards,no,rec_yds,Ryan Flournoy,DAL,KXNFLRECYDS-26DEC07DALSEA-DALRFLOURNOY19-50,0.805,0.81,0.0108,0.8208,0.765,-5.59,-6.81,8,False,0.645,-4.0,False,False
+DALSEA,Ryan Flournoy: 60+ receiving yards,yes,rec_yds,Ryan Flournoy,DAL,KXNFLRECYDS-26DEC07DALSEA-DALRFLOURNOY19-60,0.115,0.12,0.0075,0.1275,0.1704,4.29,33.66,7,False,0.825,5.54,False,False
+DALSEA,No · Ryan Flournoy: 60+ receiving yards,no,rec_yds,Ryan Flournoy,DAL,KXNFLRECYDS-26DEC07DALSEA-DALRFLOURNOY19-60,0.885,0.89,0.0073,0.8973,0.8296,-6.77,-7.54,7,False,0.825,-5.54,False,False
+DALSEA,CeeDee Lamb: 40+ receiving yards,yes,rec_yds,CeeDee Lamb,DAL,KXNFLRECYDS-26DEC07DALSEA-DALCLAMB88-40,0.875,0.88,0.0082,0.8882,0.8679,-2.03,-2.28,8,False,0.747,-0.71,False,False
+DALSEA,No · CeeDee Lamb: 40+ receiving yards,no,rec_yds,CeeDee Lamb,DAL,KXNFLRECYDS-26DEC07DALSEA-DALCLAMB88-40,0.125,0.13,0.008,0.138,0.1321,-0.59,-4.3,8,False,0.747,0.71,False,False
+DALSEA,CeeDee Lamb: 50+ receiving yards,yes,rec_yds,CeeDee Lamb,DAL,KXNFLRECYDS-26DEC07DALSEA-DALCLAMB88-50,0.805,0.81,0.0108,0.8208,0.8123,-0.86,-1.04,8,False,0.527,0.73,False,True
+DALSEA,No · CeeDee Lamb: 50+ receiving yards,no,rec_yds,CeeDee Lamb,DAL,KXNFLRECYDS-26DEC07DALSEA-DALCLAMB88-50,0.195,0.2,0.0112,0.2112,0.1877,-2.35,-11.12,8,False,0.527,-0.73,False,False
+DALSEA,CeeDee Lamb: 70+ receiving yards,yes,rec_yds,CeeDee Lamb,DAL,KXNFLRECYDS-26DEC07DALSEA-DALCLAMB88-70,0.625,0.63,0.0167,0.6467,0.6433,-0.34,-0.52,8,False,0.193,1.83,False,True
+DALSEA,No · CeeDee Lamb: 70+ receiving yards,no,rec_yds,CeeDee Lamb,DAL,KXNFLRECYDS-26DEC07DALSEA-DALCLAMB88-70,0.375,0.38,0.0165,0.3965,0.3567,-3.98,-10.05,8,False,0.193,-1.83,False,False
+DALSEA,CeeDee Lamb: 80+ receiving yards,yes,rec_yds,CeeDee Lamb,DAL,KXNFLRECYDS-26DEC07DALSEA-DALCLAMB88-80,0.535,0.54,0.0178,0.5578,0.5475,-1.03,-1.84,8,False,0.06,1.25,False,False
+DALSEA,No · CeeDee Lamb: 80+ receiving yards,no,rec_yds,CeeDee Lamb,DAL,KXNFLRECYDS-26DEC07DALSEA-DALCLAMB88-80,0.465,0.47,0.0176,0.4876,0.4525,-3.51,-7.2,8,False,0.06,-1.25,False,False
+DALSEA,CeeDee Lamb: 90+ receiving yards,yes,rec_yds,CeeDee Lamb,DAL,KXNFLRECYDS-26DEC07DALSEA-DALCLAMB88-90,0.435,0.44,0.0173,0.4573,0.4436,-1.37,-2.99,8,False,0.057,0.86,False,False
+DALSEA,No · CeeDee Lamb: 90+ receiving yards,no,rec_yds,CeeDee Lamb,DAL,KXNFLRECYDS-26DEC07DALSEA-DALCLAMB88-90,0.565,0.57,0.0176,0.5876,0.5564,-3.12,-5.31,8,False,0.057,-0.86,False,False
+DALSEA,CeeDee Lamb: 110+ receiving yards,yes,rec_yds,CeeDee Lamb,DAL,KXNFLRECYDS-26DEC07DALSEA-DALCLAMB88-110,0.275,0.28,0.0143,0.2943,0.3002,0.59,2.02,8,False,0.256,2.52,False,False
+DALSEA,No · CeeDee Lamb: 110+ receiving yards,no,rec_yds,CeeDee Lamb,DAL,KXNFLRECYDS-26DEC07DALSEA-DALCLAMB88-110,0.725,0.73,0.0138,0.7438,0.6998,-4.41,-5.93,8,False,0.256,-2.52,False,False
+DALSEA,CeeDee Lamb: 120+ receiving yards,yes,rec_yds,CeeDee Lamb,DAL,KXNFLRECYDS-26DEC07DALSEA-DALCLAMB88-120,0.245,0.25,0.0133,0.2632,0.2296,-3.37,-12.79,8,False,0.343,-1.54,False,False
+DALSEA,No · CeeDee Lamb: 120+ receiving yards,no,rec_yds,CeeDee Lamb,DAL,KXNFLRECYDS-26DEC07DALSEA-DALCLAMB88-120,0.755,0.76,0.0131,0.7731,0.7704,-0.26,-0.34,8,False,0.343,1.54,False,True
+DALSEA,CeeDee Lamb: 130+ receiving yards,yes,rec_yds,CeeDee Lamb,DAL,KXNFLRECYDS-26DEC07DALSEA-DALCLAMB88-130,0.165,0.17,0.01,0.18,0.165,-1.5,-8.31,8,False,0.423,0.0,False,False
+DALSEA,No · CeeDee Lamb: 130+ receiving yards,no,rec_yds,CeeDee Lamb,DAL,KXNFLRECYDS-26DEC07DALSEA-DALCLAMB88-130,0.835,0.84,0.01,0.85,0.835,-1.5,-1.77,8,False,0.423,-0.0,False,False
+DALSEA,CeeDee Lamb: 140+ receiving yards,yes,rec_yds,CeeDee Lamb,DAL,KXNFLRECYDS-26DEC07DALSEA-DALCLAMB88-140,0.115,0.12,0.0075,0.1275,0.1163,-1.12,-8.75,8,False,0.497,0.13,False,False
+DALSEA,No · CeeDee Lamb: 140+ receiving yards,no,rec_yds,CeeDee Lamb,DAL,KXNFLRECYDS-26DEC07DALSEA-DALCLAMB88-140,0.885,0.89,0.0073,0.8973,0.8837,-1.36,-1.51,8,False,0.497,-0.13,False,False
+DALSEA,CeeDee Lamb: 160+ receiving yards,yes,rec_yds,CeeDee Lamb,DAL,KXNFLRECYDS-26DEC07DALSEA-DALCLAMB88-160,0.075,0.09,0.0058,0.0958,0.0636,-3.22,-33.6,8,False,0.63,-1.14,False,False
+DALSEA,No · CeeDee Lamb: 160+ receiving yards,no,rec_yds,CeeDee Lamb,DAL,KXNFLRECYDS-26DEC07DALSEA-DALCLAMB88-160,0.925,0.94,0.004,0.944,0.9364,-0.76,-0.8,8,False,0.63,1.14,False,True
+DALSEA,George Pickens: 25+ receiving yards,yes,rec_yds,George Pickens,DAL,KXNFLRECYDS-26DEC07DALSEA-DALGPICKENS3-25,0.875,0.88,0.0082,0.8882,0.8869,-0.13,-0.14,8,False,0.928,1.19,False,True
+DALSEA,No · George Pickens: 25+ receiving yards,no,rec_yds,George Pickens,DAL,KXNFLRECYDS-26DEC07DALSEA-DALGPICKENS3-25,0.125,0.13,0.008,0.138,0.1131,-2.49,-18.07,8,False,0.928,-1.19,False,False
+DALSEA,George Pickens: 40+ receiving yards,yes,rec_yds,George Pickens,DAL,KXNFLRECYDS-26DEC07DALSEA-DALGPICKENS3-40,0.735,0.74,0.0138,0.7538,0.7594,0.56,0.74,8,False,0.465,2.44,False,True
+DALSEA,No · George Pickens: 40+ receiving yards,no,rec_yds,George Pickens,DAL,KXNFLRECYDS-26DEC07DALSEA-DALGPICKENS3-40,0.265,0.27,0.0141,0.2841,0.2406,-4.35,-15.3,8,False,0.465,-2.44,False,False
+DALSEA,George Pickens: 50+ receiving yards,yes,rec_yds,George Pickens,DAL,KXNFLRECYDS-26DEC07DALSEA-DALGPICKENS3-50,0.645,0.65,0.016,0.666,0.6697,0.37,0.55,8,False,0.245,2.47,False,True
+DALSEA,No · George Pickens: 50+ receiving yards,no,rec_yds,George Pickens,DAL,KXNFLRECYDS-26DEC07DALSEA-DALGPICKENS3-50,0.355,0.36,0.0163,0.3763,0.3303,-4.6,-12.22,8,False,0.245,-2.47,False,False
+DALSEA,George Pickens: 60+ receiving yards,yes,rec_yds,George Pickens,DAL,KXNFLRECYDS-26DEC07DALSEA-DALGPICKENS3-60,0.535,0.54,0.0178,0.5578,0.5491,-0.87,-1.56,8,False,0.064,1.41,False,False
+DALSEA,No · George Pickens: 60+ receiving yards,no,rec_yds,George Pickens,DAL,KXNFLRECYDS-26DEC07DALSEA-DALGPICKENS3-60,0.465,0.47,0.0176,0.4876,0.4509,-3.67,-7.53,8,False,0.064,-1.41,False,False
+DALSEA,George Pickens: 70+ receiving yards,yes,rec_yds,George Pickens,DAL,KXNFLRECYDS-26DEC07DALSEA-DALGPICKENS3-70,0.435,0.44,0.0173,0.4573,0.4364,-2.09,-4.56,8,False,0.089,0.14,False,False
+DALSEA,No · George Pickens: 70+ receiving yards,no,rec_yds,George Pickens,DAL,KXNFLRECYDS-26DEC07DALSEA-DALGPICKENS3-70,0.565,0.57,0.0176,0.5876,0.5636,-2.4,-4.09,8,False,0.089,-0.14,False,False
+DALSEA,George Pickens: 90+ receiving yards,yes,rec_yds,George Pickens,DAL,KXNFLRECYDS-26DEC07DALSEA-DALGPICKENS3-90,0.255,0.26,0.0137,0.2737,0.2641,-0.95,-3.49,8,False,0.339,0.91,False,False
+DALSEA,No · George Pickens: 90+ receiving yards,no,rec_yds,George Pickens,DAL,KXNFLRECYDS-26DEC07DALSEA-DALGPICKENS3-90,0.745,0.75,0.0138,0.7638,0.7359,-2.8,-3.66,8,False,0.339,-0.91,False,False
+DALSEA,George Pickens: 100+ receiving yards,yes,rec_yds,George Pickens,DAL,KXNFLRECYDS-26DEC07DALSEA-DALGPICKENS3-100,0.185,0.19,0.011,0.201,0.1926,-0.83,-4.14,8,False,0.443,0.76,False,False
+DALSEA,No · George Pickens: 100+ receiving yards,no,rec_yds,George Pickens,DAL,KXNFLRECYDS-26DEC07DALSEA-DALGPICKENS3-100,0.815,0.82,0.0108,0.8308,0.8074,-2.35,-2.82,8,False,0.443,-0.76,False,False
+DALSEA,George Pickens: 120+ receiving yards,yes,rec_yds,George Pickens,DAL,KXNFLRECYDS-26DEC07DALSEA-DALGPICKENS3-120,0.095,0.1,0.0063,0.1063,0.0935,-1.28,-12.03,8,False,0.625,-0.15,False,False
+DALSEA,No · George Pickens: 120+ receiving yards,no,rec_yds,George Pickens,DAL,KXNFLRECYDS-26DEC07DALSEA-DALGPICKENS3-120,0.905,0.91,0.006,0.916,0.9065,-0.95,-1.04,8,False,0.625,0.15,False,True
+DALSEA,George Pickens: 130+ receiving yards,yes,rec_yds,George Pickens,DAL,KXNFLRECYDS-26DEC07DALSEA-DALGPICKENS3-130,0.065,0.07,0.0046,0.0746,0.0678,-0.68,-9.14,8,False,0.705,0.28,False,False
+DALSEA,No · George Pickens: 130+ receiving yards,no,rec_yds,George Pickens,DAL,KXNFLRECYDS-26DEC07DALSEA-DALGPICKENS3-130,0.935,0.94,0.004,0.944,0.9322,-1.18,-1.25,8,False,0.705,-0.28,False,False
+DALSEA,George Pickens: 140+ receiving yards,yes,rec_yds,George Pickens,DAL,KXNFLRECYDS-26DEC07DALSEA-DALGPICKENS3-140,0.05,0.06,0.004,0.064,0.0457,-1.82,-28.5,8,False,0.779,-0.43,False,False
+DALSEA,No · George Pickens: 140+ receiving yards,no,rec_yds,George Pickens,DAL,KXNFLRECYDS-26DEC07DALSEA-DALGPICKENS3-140,0.95,0.96,0.003,0.963,0.9543,-0.87,-0.91,8,False,0.779,0.43,False,True
+DALSEA,Javonte Williams: 10+ receiving yards,yes,rec_yds,Javonte Williams,DAL,KXNFLRECYDS-26DEC07DALSEA-DALJWILLIAMS33-10,0.535,0.54,0.0178,0.5578,0.5203,-3.75,-6.71,8,False,0.091,-1.47,False,False
+DALSEA,No · Javonte Williams: 10+ receiving yards,no,rec_yds,Javonte Williams,DAL,KXNFLRECYDS-26DEC07DALSEA-DALJWILLIAMS33-10,0.465,0.47,0.0176,0.4876,0.4797,-0.79,-1.63,8,False,0.091,1.47,False,False
+DALSEA,Javonte Williams: 15+ receiving yards,yes,rec_yds,Javonte Williams,DAL,KXNFLRECYDS-26DEC07DALSEA-DALJWILLIAMS33-15,0.385,0.39,0.0168,0.4068,0.4551,4.83,11.86,8,False,0.298,7.01,False,False
+DALSEA,No · Javonte Williams: 15+ receiving yards,no,rec_yds,Javonte Williams,DAL,KXNFLRECYDS-26DEC07DALSEA-DALJWILLIAMS33-15,0.615,0.62,0.0169,0.6369,0.5449,-9.19,-14.43,8,False,0.298,-7.01,False,False
+DALSEA,Javonte Williams: 20+ receiving yards,yes,rec_yds,Javonte Williams,DAL,KXNFLRECYDS-26DEC07DALSEA-DALJWILLIAMS33-20,0.285,0.29,0.0147,0.3047,0.3855,8.08,26.51,8,False,0.578,10.05,False,False
+DALSEA,No · Javonte Williams: 20+ receiving yards,no,rec_yds,Javonte Williams,DAL,KXNFLRECYDS-26DEC07DALSEA-DALJWILLIAMS33-20,0.715,0.72,0.0146,0.7346,0.6145,-12.01,-16.35,8,False,0.578,-10.05,False,False
+DALSEA,Javonte Williams: 25+ receiving yards,yes,rec_yds,Javonte Williams,DAL,KXNFLRECYDS-26DEC07DALSEA-DALJWILLIAMS33-25,0.195,0.2,0.0112,0.2112,0.3229,11.17,52.88,8,False,0.796,12.79,False,False
+DALSEA,No · Javonte Williams: 25+ receiving yards,no,rec_yds,Javonte Williams,DAL,KXNFLRECYDS-26DEC07DALSEA-DALJWILLIAMS33-25,0.805,0.81,0.0108,0.8208,0.6771,-14.37,-17.51,8,False,0.796,-12.79,False,False
+DALSEA,AJ Barner: 10+ receiving yards,yes,rec_yds,AJ Barner,SEA,KXNFLRECYDS-26DEC07DALSEA-SEAABARNER88-10,0.8,0.81,0.0108,0.8208,0.7926,-2.82,-3.44,8,False,0.926,-0.74,False,False
+DALSEA,No · AJ Barner: 10+ receiving yards,no,rec_yds,AJ Barner,SEA,KXNFLRECYDS-26DEC07DALSEA-SEAABARNER88-10,0.2,0.21,0.0117,0.2217,0.2074,-1.43,-6.46,8,False,0.926,0.74,False,False
+DALSEA,AJ Barner: 15+ receiving yards,yes,rec_yds,AJ Barner,SEA,KXNFLRECYDS-26DEC07DALSEA-SEAABARNER88-15,0.705,0.71,0.015,0.725,0.6962,-2.88,-3.97,8,False,0.536,-0.88,False,False
+DALSEA,No · AJ Barner: 15+ receiving yards,no,rec_yds,AJ Barner,SEA,KXNFLRECYDS-26DEC07DALSEA-SEAABARNER88-15,0.295,0.3,0.0148,0.3148,0.3038,-1.11,-3.52,8,False,0.536,0.88,False,False
+DALSEA,AJ Barner: 20+ receiving yards,yes,rec_yds,AJ Barner,SEA,KXNFLRECYDS-26DEC07DALSEA-SEAABARNER88-20,0.635,0.64,0.0167,0.6567,0.6117,-4.5,-6.85,8,False,0.257,-2.33,False,False
+DALSEA,No · AJ Barner: 20+ receiving yards,no,rec_yds,AJ Barner,SEA,KXNFLRECYDS-26DEC07DALSEA-SEAABARNER88-20,0.365,0.37,0.0167,0.3867,0.3883,0.16,0.42,8,False,0.257,2.33,False,False
+DALSEA,AJ Barner: 25+ receiving yards,yes,rec_yds,AJ Barner,SEA,KXNFLRECYDS-26DEC07DALSEA-SEAABARNER88-25,0.545,0.55,0.0178,0.5678,0.5119,-5.59,-9.84,8,False,0.038,-3.31,False,False
+DALSEA,No · AJ Barner: 25+ receiving yards,no,rec_yds,AJ Barner,SEA,KXNFLRECYDS-26DEC07DALSEA-SEAABARNER88-25,0.455,0.46,0.0176,0.4776,0.4881,1.05,2.2,8,False,0.038,3.31,False,False
+DALSEA,AJ Barner: 30+ receiving yards,yes,rec_yds,AJ Barner,SEA,KXNFLRECYDS-26DEC07DALSEA-SEAABARNER88-30,0.455,0.46,0.0176,0.4776,0.4334,-4.43,-9.27,8,False,0.141,-2.16,False,False
+DALSEA,No · AJ Barner: 30+ receiving yards,no,rec_yds,AJ Barner,SEA,KXNFLRECYDS-26DEC07DALSEA-SEAABARNER88-30,0.545,0.55,0.0178,0.5678,0.5666,-0.11,-0.2,8,False,0.141,2.16,False,False
+DALSEA,Zach Charbonnet: 25+ receiving yards,yes,rec_yds,Zach Charbonnet,SEA,KXNFLRECYDS-26DEC07DALSEA-SEAZCHARBONNET26-25,0.245,0.25,0.0133,0.2632,0.3646,10.14,38.52,8,False,0.636,11.96,False,False
+DALSEA,No · Zach Charbonnet: 25+ receiving yards,no,rec_yds,Zach Charbonnet,SEA,KXNFLRECYDS-26DEC07DALSEA-SEAZCHARBONNET26-25,0.755,0.76,0.0131,0.7731,0.6354,-13.77,-17.81,8,False,0.636,-11.96,False,False
+DALSEA,Cooper Kupp: 10+ receiving yards,yes,rec_yds,Cooper Kupp,SEA,KXNFLRECYDS-26DEC07DALSEA-SEACKUPP10-10,0.775,0.78,0.0125,0.7925,0.7593,-3.32,-4.19,7,False,0.926,-1.57,False,False
+DALSEA,No · Cooper Kupp: 10+ receiving yards,no,rec_yds,Cooper Kupp,SEA,KXNFLRECYDS-26DEC07DALSEA-SEACKUPP10-10,0.225,0.23,0.0126,0.2426,0.2407,-0.18,-0.75,7,False,0.926,1.57,False,False
+DALSEA,Rashid Shaheed: 10+ receiving yards,yes,rec_yds,Rashid Shaheed,SEA,KXNFLRECYDS-26DEC07DALSEA-SEARSHAHEED22-10,0.725,0.73,0.0138,0.7438,0.7366,-0.72,-0.97,6,False,0.806,1.16,False,True
+DALSEA,No · Rashid Shaheed: 10+ receiving yards,no,rec_yds,Rashid Shaheed,SEA,KXNFLRECYDS-26DEC07DALSEA-SEARSHAHEED22-10,0.275,0.28,0.0143,0.2943,0.2634,-3.09,-10.5,6,False,0.806,-1.16,False,False
+DALSEA,Ryan Flournoy: 20+ receiving yards,yes,rec_yds,Ryan Flournoy,DAL,KXNFLRECYDS-26DEC07DALSEA-DALRFLOURNOY19-20,0.605,0.61,0.0169,0.6269,0.5819,-4.5,-7.17,8,False,0.257,-2.31,False,False
+DALSEA,No · Ryan Flournoy: 20+ receiving yards,no,rec_yds,Ryan Flournoy,DAL,KXNFLRECYDS-26DEC07DALSEA-DALRFLOURNOY19-20,0.395,0.4,0.0168,0.4168,0.4181,0.13,0.31,8,False,0.257,2.31,False,False
+DALSEA,CeeDee Lamb: 60+ receiving yards,yes,rec_yds,CeeDee Lamb,DAL,KXNFLRECYDS-26DEC07DALSEA-DALCLAMB88-60,0.725,0.73,0.0138,0.7438,0.7247,-1.91,-2.57,8,False,0.346,-0.03,False,False
+DALSEA,No · CeeDee Lamb: 60+ receiving yards,no,rec_yds,CeeDee Lamb,DAL,KXNFLRECYDS-26DEC07DALSEA-DALCLAMB88-60,0.275,0.28,0.0143,0.2943,0.2753,-1.9,-6.46,8,False,0.346,0.03,False,False
+DALSEA,CeeDee Lamb: 150+ receiving yards,yes,rec_yds,CeeDee Lamb,DAL,KXNFLRECYDS-26DEC07DALSEA-DALCLAMB88-150,0.085,0.09,0.0058,0.0958,0.0933,-0.25,-2.56,8,False,0.565,0.83,False,False
+DALSEA,No · CeeDee Lamb: 150+ receiving yards,no,rec_yds,CeeDee Lamb,DAL,KXNFLRECYDS-26DEC07DALSEA-DALCLAMB88-150,0.915,0.92,0.006,0.926,0.9067,-1.93,-2.09,8,False,0.565,-0.83,False,False
+DALSEA,CeeDee Lamb: 100+ receiving yards,yes,rec_yds,CeeDee Lamb,DAL,KXNFLRECYDS-26DEC07DALSEA-DALCLAMB88-100,0.355,0.36,0.0163,0.3763,0.3583,-1.8,-4.79,8,False,0.162,0.33,False,False
+DALSEA,No · CeeDee Lamb: 100+ receiving yards,no,rec_yds,CeeDee Lamb,DAL,KXNFLRECYDS-26DEC07DALSEA-DALCLAMB88-100,0.645,0.65,0.016,0.666,0.6417,-2.43,-3.64,8,False,0.162,-0.33,False,False
+DALSEA,George Pickens: 30+ receiving yards,yes,rec_yds,George Pickens,DAL,KXNFLRECYDS-26DEC07DALSEA-DALGPICKENS3-30,0.835,0.84,0.01,0.85,0.8505,0.05,0.06,8,False,0.749,1.55,False,True
+DALSEA,No · George Pickens: 30+ receiving yards,no,rec_yds,George Pickens,DAL,KXNFLRECYDS-26DEC07DALSEA-DALGPICKENS3-30,0.165,0.17,0.01,0.18,0.1495,-3.05,-16.93,8,False,0.749,-1.55,False,False
+DALSEA,George Pickens: 80+ receiving yards,yes,rec_yds,George Pickens,DAL,KXNFLRECYDS-26DEC07DALSEA-DALGPICKENS3-80,0.335,0.34,0.0159,0.3559,0.3409,-1.5,-4.21,8,False,0.222,0.59,False,False
+DALSEA,No · George Pickens: 80+ receiving yards,no,rec_yds,George Pickens,DAL,KXNFLRECYDS-26DEC07DALSEA-DALGPICKENS3-80,0.665,0.67,0.0157,0.6857,0.6591,-2.66,-3.88,8,False,0.222,-0.59,False,False
+DALSEA,George Pickens: 110+ receiving yards,yes,rec_yds,George Pickens,DAL,KXNFLRECYDS-26DEC07DALSEA-DALGPICKENS3-110,0.135,0.14,0.0085,0.1485,0.1315,-1.7,-11.44,8,False,0.538,-0.35,False,False
+DALSEA,No · George Pickens: 110+ receiving yards,no,rec_yds,George Pickens,DAL,KXNFLRECYDS-26DEC07DALSEA-DALGPICKENS3-110,0.865,0.87,0.0082,0.8782,0.8685,-0.96,-1.1,8,False,0.538,0.35,False,True
+DALSEA,Cooper Kupp: 40+ receiving yards,yes,rec_yds,Cooper Kupp,SEA,KXNFLRECYDS-26DEC07DALSEA-SEACKUPP10-40,0.305,0.31,0.015,0.325,0.3455,2.05,6.3,7,False,0.424,4.05,False,False
+DALSEA,No · Cooper Kupp: 40+ receiving yards,no,rec_yds,Cooper Kupp,SEA,KXNFLRECYDS-26DEC07DALSEA-SEACKUPP10-40,0.695,0.7,0.015,0.715,0.6545,-6.05,-8.46,7,False,0.424,-4.05,False,False
+DALSEA,Brevyn Spann-Ford: 30+ receiving yards,yes,rec_yds,Brevyn Spann-Ford,DAL,KXNFLRECYDS-26DEC07DALSEA-DALBSPANNFORD89-30,0.185,0.19,0.011,0.201,0.2302,2.93,14.57,7,False,0.744,4.52,False,False
+DALSEA,No · Brevyn Spann-Ford: 30+ receiving yards,no,rec_yds,Brevyn Spann-Ford,DAL,KXNFLRECYDS-26DEC07DALSEA-DALBSPANNFORD89-30,0.815,0.82,0.0108,0.8308,0.7698,-6.11,-7.35,7,False,0.744,-4.52,False,False
+DALSEA,Emanuel Wilson: 25+ rushing yards,yes,rush_yds,Emanuel Wilson,SEA,KXNFLRSHYDS-26DEC07DALSEA-SEAEWILSON23-25,0.395,0.4,0.0168,0.4168,0.4226,0.58,1.4,7,False,0.218,2.76,False,False
+DALSEA,No · Emanuel Wilson: 25+ rushing yards,no,rush_yds,Emanuel Wilson,SEA,KXNFLRSHYDS-26DEC07DALSEA-SEAEWILSON23-25,0.605,0.61,0.0169,0.6269,0.5774,-4.95,-7.89,7,False,0.218,-2.76,False,False
+DALSEA,Emanuel Wilson: 15+ rushing yards,yes,rush_yds,Emanuel Wilson,SEA,KXNFLRSHYDS-26DEC07DALSEA-SEAEWILSON23-15,0.605,0.61,0.0169,0.6269,0.5999,-2.7,-4.31,7,False,0.28,-0.51,False,False
+DALSEA,No · Emanuel Wilson: 15+ rushing yards,no,rush_yds,Emanuel Wilson,SEA,KXNFLRSHYDS-26DEC07DALSEA-SEAEWILSON23-15,0.395,0.4,0.0168,0.4168,0.4001,-1.67,-4.0,7,False,0.28,0.51,False,False
+DALSEA,Emanuel Wilson: 20+ rushing yards,yes,rush_yds,Emanuel Wilson,SEA,KXNFLRSHYDS-26DEC07DALSEA-SEAEWILSON23-20,0.505,0.51,0.0179,0.5279,0.5023,-2.56,-4.85,7,False,0.0,-0.27,False,False
+DALSEA,No · Emanuel Wilson: 20+ rushing yards,no,rush_yds,Emanuel Wilson,SEA,KXNFLRSHYDS-26DEC07DALSEA-SEAEWILSON23-20,0.495,0.5,0.0175,0.5175,0.4977,-1.98,-3.83,7,False,0.0,0.27,False,False
+DALSEA,Emanuel Wilson: 30+ rushing yards,yes,rush_yds,Emanuel Wilson,SEA,KXNFLRSHYDS-26DEC07DALSEA-SEAEWILSON23-30,0.32,0.33,0.0157,0.3457,0.3464,0.08,0.23,7,False,0.397,2.64,False,False
+DALSEA,No · Emanuel Wilson: 30+ rushing yards,no,rush_yds,Emanuel Wilson,SEA,KXNFLRSHYDS-26DEC07DALSEA-SEAEWILSON23-30,0.68,0.69,0.015,0.705,0.6536,-5.14,-7.3,7,False,0.397,-2.64,False,False
+DALSEA,Emanuel Wilson: 40+ rushing yards,yes,rush_yds,Emanuel Wilson,SEA,KXNFLRSHYDS-26DEC07DALSEA-SEAEWILSON23-40,0.185,0.19,0.011,0.201,0.2317,3.08,15.31,7,False,0.681,4.67,False,False
+DALSEA,No · Emanuel Wilson: 40+ rushing yards,no,rush_yds,Emanuel Wilson,SEA,KXNFLRSHYDS-26DEC07DALSEA-SEAEWILSON23-40,0.815,0.82,0.0108,0.8308,0.7683,-6.26,-7.53,7,False,0.681,-4.67,False,False
+DALSEA,Javonte Williams: 60+ rushing yards,yes,rush_yds,Javonte Williams,DAL,KXNFLRSHYDS-26DEC07DALSEA-DALJWILLIAMS33-60,0.485,0.49,0.0175,0.5075,0.4635,-4.4,-8.68,8,False,0.034,-2.15,False,False
+DALSEA,No · Javonte Williams: 60+ rushing yards,no,rush_yds,Javonte Williams,DAL,KXNFLRSHYDS-26DEC07DALSEA-DALJWILLIAMS33-60,0.515,0.52,0.0179,0.5379,0.5365,-0.14,-0.25,8,False,0.034,2.15,False,False
+DALSEA,Zach Charbonnet: 120+ rushing yards,yes,rush_yds,Zach Charbonnet,SEA,KXNFLRSHYDS-26DEC07DALSEA-SEAZCHARBONNET26-120,0.145,0.16,0.0095,0.1695,0.1685,-0.1,-0.59,8,False,0.403,2.35,False,False
+DALSEA,No · Zach Charbonnet: 120+ rushing yards,no,rush_yds,Zach Charbonnet,SEA,KXNFLRSHYDS-26DEC07DALSEA-SEAZCHARBONNET26-120,0.855,0.87,0.0082,0.8782,0.8315,-4.67,-5.32,8,False,0.403,-2.35,False,False
+DALSEA,Zach Charbonnet: 140+ rushing yards,yes,rush_yds,Zach Charbonnet,SEA,KXNFLRSHYDS-26DEC07DALSEA-SEAZCHARBONNET26-140,0.07,0.08,0.0052,0.0852,0.0766,-0.86,-10.05,8,False,0.557,0.66,False,False
+DALSEA,No · Zach Charbonnet: 140+ rushing yards,no,rush_yds,Zach Charbonnet,SEA,KXNFLRSHYDS-26DEC07DALSEA-SEAZCHARBONNET26-140,0.93,0.94,0.004,0.944,0.9234,-2.06,-2.19,8,False,0.557,-0.66,False,False
+DALSEA,Javonte Williams: 90+ rushing yards,yes,rush_yds,Javonte Williams,DAL,KXNFLRSHYDS-26DEC07DALSEA-DALJWILLIAMS33-90,0.205,0.21,0.0117,0.2217,0.1611,-6.06,-27.34,8,False,0.436,-4.39,False,False
+DALSEA,No · Javonte Williams: 90+ rushing yards,no,rush_yds,Javonte Williams,DAL,KXNFLRSHYDS-26DEC07DALSEA-DALJWILLIAMS33-90,0.795,0.8,0.0117,0.8117,0.8389,2.72,3.36,8,False,0.436,4.39,True,True
+DALSEA,Javonte Williams: 100+ rushing yards,yes,rush_yds,Javonte Williams,DAL,KXNFLRSHYDS-26DEC07DALSEA-DALJWILLIAMS33-100,0.12,0.13,0.008,0.138,0.1066,-3.14,-22.77,8,False,0.541,-1.34,False,False
+DALSEA,No · Javonte Williams: 100+ rushing yards,no,rush_yds,Javonte Williams,DAL,KXNFLRSHYDS-26DEC07DALSEA-DALJWILLIAMS33-100,0.88,0.89,0.0073,0.8973,0.8934,-0.39,-0.43,8,False,0.541,1.34,False,True
+DALSEA,Javonte Williams: 110+ rushing yards,yes,rush_yds,Javonte Williams,DAL,KXNFLRSHYDS-26DEC07DALSEA-DALJWILLIAMS33-110,0.085,0.09,0.0058,0.0958,0.0708,-2.5,-26.12,8,False,0.636,-1.42,False,False
+DALSEA,No · Javonte Williams: 110+ rushing yards,no,rush_yds,Javonte Williams,DAL,KXNFLRSHYDS-26DEC07DALSEA-DALJWILLIAMS33-110,0.915,0.92,0.006,0.926,0.9292,0.32,0.35,8,False,0.636,1.42,False,True
+DALSEA,Javonte Williams: 120+ rushing yards,yes,rush_yds,Javonte Williams,DAL,KXNFLRSHYDS-26DEC07DALSEA-DALJWILLIAMS33-120,0.055,0.06,0.004,0.064,0.0406,-2.34,-36.51,8,False,0.723,-1.44,False,False
+DALSEA,No · Javonte Williams: 120+ rushing yards,no,rush_yds,Javonte Williams,DAL,KXNFLRSHYDS-26DEC07DALSEA-DALJWILLIAMS33-120,0.945,0.95,0.004,0.954,0.9594,0.54,0.56,8,False,0.723,1.44,False,True
+DALSEA,Javonte Williams: 30+ rushing yards,yes,rush_yds,Javonte Williams,DAL,KXNFLRSHYDS-26DEC07DALSEA-DALJWILLIAMS33-30,0.835,0.84,0.01,0.85,0.8213,-2.87,-3.38,8,False,0.651,-1.37,False,False
+DALSEA,No · Javonte Williams: 30+ rushing yards,no,rush_yds,Javonte Williams,DAL,KXNFLRSHYDS-26DEC07DALSEA-DALJWILLIAMS33-30,0.165,0.17,0.01,0.18,0.1787,-0.13,-0.72,8,False,0.651,1.37,False,False
+DALSEA,Zach Charbonnet: 90+ rushing yards,yes,rush_yds,Zach Charbonnet,SEA,KXNFLRSHYDS-26DEC07DALSEA-SEAZCHARBONNET26-90,0.375,0.38,0.0165,0.3965,0.4039,0.74,1.87,8,False,0.117,2.89,False,False
+DALSEA,No · Zach Charbonnet: 90+ rushing yards,no,rush_yds,Zach Charbonnet,SEA,KXNFLRSHYDS-26DEC07DALSEA-SEAZCHARBONNET26-90,0.625,0.63,0.0167,0.6467,0.5961,-5.06,-7.83,8,False,0.117,-2.89,False,False
+DALSEA,Javonte Williams: 40+ rushing yards,yes,rush_yds,Javonte Williams,DAL,KXNFLRSHYDS-26DEC07DALSEA-DALJWILLIAMS33-40,0.715,0.72,0.0146,0.7346,0.703,-3.16,-4.3,8,False,0.368,-1.2,False,False
+DALSEA,No · Javonte Williams: 40+ rushing yards,no,rush_yds,Javonte Williams,DAL,KXNFLRSHYDS-26DEC07DALSEA-DALJWILLIAMS33-40,0.285,0.29,0.0147,0.3047,0.297,-0.77,-2.53,8,False,0.368,1.2,False,False
+DALSEA,Zach Charbonnet: 40+ rushing yards,yes,rush_yds,Zach Charbonnet,SEA,KXNFLRSHYDS-26DEC07DALSEA-SEAZCHARBONNET26-40,0.875,0.88,0.0082,0.8882,0.9039,1.57,1.77,8,False,0.687,2.89,False,True
+DALSEA,No · Zach Charbonnet: 40+ rushing yards,no,rush_yds,Zach Charbonnet,SEA,KXNFLRSHYDS-26DEC07DALSEA-SEAZCHARBONNET26-40,0.125,0.13,0.008,0.138,0.0961,-4.19,-30.36,8,False,0.687,-2.89,False,False
+DALSEA,Zach Charbonnet: 60+ rushing yards,yes,rush_yds,Zach Charbonnet,SEA,KXNFLRSHYDS-26DEC07DALSEA-SEAZCHARBONNET26-60,0.695,0.7,0.015,0.715,0.7262,1.12,1.56,8,False,0.286,3.12,False,True
+DALSEA,No · Zach Charbonnet: 60+ rushing yards,no,rush_yds,Zach Charbonnet,SEA,KXNFLRSHYDS-26DEC07DALSEA-SEAZCHARBONNET26-60,0.305,0.31,0.015,0.325,0.2738,-5.12,-15.74,8,False,0.286,-3.12,False,False
+DALSEA,Zach Charbonnet: 70+ rushing yards,yes,rush_yds,Zach Charbonnet,SEA,KXNFLRSHYDS-26DEC07DALSEA-SEAZCHARBONNET26-70,0.615,0.62,0.0169,0.6369,0.6229,-1.4,-2.19,8,False,0.133,0.79,False,True
+DALSEA,No · Zach Charbonnet: 70+ rushing yards,no,rush_yds,Zach Charbonnet,SEA,KXNFLRSHYDS-26DEC07DALSEA-SEAZCHARBONNET26-70,0.385,0.39,0.0168,0.4068,0.3771,-2.97,-7.3,8,False,0.133,-0.79,False,False
+DALSEA,Zach Charbonnet: 80+ rushing yards,yes,rush_yds,Zach Charbonnet,SEA,KXNFLRSHYDS-26DEC07DALSEA-SEAZCHARBONNET26-80,0.485,0.49,0.0175,0.5075,0.5074,-0.01,-0.01,8,False,0.0,2.24,False,False
+DALSEA,No · Zach Charbonnet: 80+ rushing yards,no,rush_yds,Zach Charbonnet,SEA,KXNFLRSHYDS-26DEC07DALSEA-SEAZCHARBONNET26-80,0.515,0.52,0.0179,0.5379,0.4926,-4.53,-8.43,8,False,0.0,-2.24,False,False
+DALSEA,Zach Charbonnet: 100+ rushing yards,yes,rush_yds,Zach Charbonnet,SEA,KXNFLRSHYDS-26DEC07DALSEA-SEAZCHARBONNET26-100,0.295,0.3,0.0148,0.3148,0.3326,1.78,5.65,8,False,0.222,3.76,False,False
+DALSEA,No · Zach Charbonnet: 100+ rushing yards,no,rush_yds,Zach Charbonnet,SEA,KXNFLRSHYDS-26DEC07DALSEA-SEAZCHARBONNET26-100,0.705,0.71,0.015,0.725,0.6674,-5.76,-7.95,8,False,0.222,-3.76,False,False
+DALSEA,Zach Charbonnet: 110+ rushing yards,yes,rush_yds,Zach Charbonnet,SEA,KXNFLRSHYDS-26DEC07DALSEA-SEAZCHARBONNET26-110,0.215,0.22,0.0122,0.2322,0.2315,-0.08,-0.33,8,False,0.317,1.65,False,False
+DALSEA,No · Zach Charbonnet: 110+ rushing yards,no,rush_yds,Zach Charbonnet,SEA,KXNFLRSHYDS-26DEC07DALSEA-SEAZCHARBONNET26-110,0.785,0.79,0.0117,0.8017,0.7685,-3.31,-4.13,8,False,0.317,-1.65,False,False
+DALSEA,Zach Charbonnet: 130+ rushing yards,yes,rush_yds,Zach Charbonnet,SEA,KXNFLRSHYDS-26DEC07DALSEA-SEAZCHARBONNET26-130,0.11,0.12,0.0075,0.1275,0.1169,-1.06,-8.32,8,False,0.483,0.69,False,False
+DALSEA,No · Zach Charbonnet: 130+ rushing yards,no,rush_yds,Zach Charbonnet,SEA,KXNFLRSHYDS-26DEC07DALSEA-SEAZCHARBONNET26-130,0.89,0.9,0.0064,0.9064,0.8831,-2.32,-2.56,8,False,0.483,-0.69,False,False
+DALSEA,Javonte Williams: 80+ rushing yards,yes,rush_yds,Javonte Williams,DAL,KXNFLRSHYDS-26DEC07DALSEA-DALJWILLIAMS33-80,0.255,0.26,0.0137,0.2737,0.2371,-3.66,-13.36,8,False,0.319,-1.79,False,False
+DALSEA,No · Javonte Williams: 80+ rushing yards,no,rush_yds,Javonte Williams,DAL,KXNFLRSHYDS-26DEC07DALSEA-DALJWILLIAMS33-80,0.745,0.75,0.0138,0.7638,0.7629,-0.1,-0.13,8,False,0.319,1.79,False,True
+DALSEA,Javonte Williams: 130+ rushing yards,yes,rush_yds,Javonte Williams,DAL,KXNFLRSHYDS-26DEC07DALSEA-DALJWILLIAMS33-130,0.035,0.04,0.0027,0.0427,0.0275,-1.52,-35.53,8,False,0.802,-0.75,False,False
+DALSEA,No · Javonte Williams: 130+ rushing yards,no,rush_yds,Javonte Williams,DAL,KXNFLRSHYDS-26DEC07DALSEA-DALJWILLIAMS33-130,0.965,0.97,0.003,0.973,0.9725,-0.05,-0.06,8,False,0.802,0.75,False,True
+DALSEA,Zach Charbonnet: 50+ rushing yards,yes,rush_yds,Zach Charbonnet,SEA,KXNFLRSHYDS-26DEC07DALSEA-SEAZCHARBONNET26-50,0.8,0.81,0.0108,0.8208,0.8257,0.48,0.59,8,False,0.466,2.57,False,True
+DALSEA,No · Zach Charbonnet: 50+ rushing yards,no,rush_yds,Zach Charbonnet,SEA,KXNFLRSHYDS-26DEC07DALSEA-SEAZCHARBONNET26-50,0.2,0.21,0.0117,0.2217,0.1743,-4.74,-21.37,8,False,0.466,-2.57,False,False
+DALSEA,Javonte Williams: 50+ rushing yards,yes,rush_yds,Javonte Williams,DAL,KXNFLRSHYDS-26DEC07DALSEA-DALJWILLIAMS33-50,0.635,0.64,0.0167,0.6567,0.5872,-6.95,-10.59,8,False,0.147,-4.78,False,False
+DALSEA,No · Javonte Williams: 50+ rushing yards,no,rush_yds,Javonte Williams,DAL,KXNFLRSHYDS-26DEC07DALSEA-DALJWILLIAMS33-50,0.365,0.37,0.0167,0.3867,0.4128,2.62,6.77,8,False,0.147,4.78,False,False
+DALSEA,Javonte Williams: 70+ rushing yards,yes,rush_yds,Javonte Williams,DAL,KXNFLRSHYDS-26DEC07DALSEA-DALJWILLIAMS33-70,0.375,0.38,0.0165,0.3965,0.3448,-5.18,-13.05,8,False,0.187,-3.02,False,False
+DALSEA,No · Javonte Williams: 70+ rushing yards,no,rush_yds,Javonte Williams,DAL,KXNFLRSHYDS-26DEC07DALSEA-DALJWILLIAMS33-70,0.625,0.63,0.0167,0.6467,0.6552,0.86,1.32,8,False,0.187,3.02,False,True
+DALSEA,Emanuel Wilson: 10+ rushing yards,yes,rush_yds,Emanuel Wilson,SEA,KXNFLRSHYDS-26DEC07DALSEA-SEAEWILSON23-10,0.725,0.73,0.0138,0.7438,0.7117,-3.21,-4.32,7,False,0.669,-1.33,False,False
+DALSEA,No · Emanuel Wilson: 10+ rushing yards,no,rush_yds,Emanuel Wilson,SEA,KXNFLRSHYDS-26DEC07DALSEA-SEAEWILSON23-10,0.275,0.28,0.0143,0.2943,0.2883,-0.6,-2.05,7,False,0.669,1.33,False,False
+DALSEA,Sam Darnold: 275+ passing yards,yes,pass_yds,Sam Darnold,SEA,KXNFLPASSYDS-26DEC07DALSEA-SEASDARNOLD14-275,0.345,0.35,0.0161,0.3661,0.3363,-2.97,-8.12,8,False,0.115,-0.87,False,False
+DALSEA,No · Sam Darnold: 275+ passing yards,no,pass_yds,Sam Darnold,SEA,KXNFLPASSYDS-26DEC07DALSEA-SEASDARNOLD14-275,0.655,0.66,0.016,0.676,0.6637,-1.23,-1.83,8,False,0.115,0.87,False,True
+DALSEA,Dak Prescott: 275+ passing yards,yes,pass_yds,Dak Prescott,DAL,KXNFLPASSYDS-26DEC07DALSEA-DALDPRESCOTT4-275,0.365,0.37,0.0167,0.3867,0.3967,1.0,2.6,8,False,0.071,3.17,False,False
+DALSEA,No · Dak Prescott: 275+ passing yards,no,pass_yds,Dak Prescott,DAL,KXNFLPASSYDS-26DEC07DALSEA-DALDPRESCOTT4-275,0.635,0.64,0.0167,0.6567,0.6033,-5.34,-8.13,8,False,0.071,-3.17,False,False
+DALSEA,Dak Prescott: 250+ passing yards,yes,pass_yds,Dak Prescott,DAL,KXNFLPASSYDS-26DEC07DALSEA-DALDPRESCOTT4-250,0.495,0.5,0.0175,0.5175,0.5338,1.63,3.16,8,False,0.024,3.88,False,False
+DALSEA,No · Dak Prescott: 250+ passing yards,no,pass_yds,Dak Prescott,DAL,KXNFLPASSYDS-26DEC07DALSEA-DALDPRESCOTT4-250,0.505,0.51,0.0179,0.5279,0.4662,-6.17,-11.69,8,False,0.024,-3.88,False,False
+DALSEA,Sam Darnold: 250+ passing yards,yes,pass_yds,Sam Darnold,SEA,KXNFLPASSYDS-26DEC07DALSEA-SEASDARNOLD14-250,0.495,0.5,0.0175,0.5175,0.4702,-4.73,-9.13,8,False,0.02,-2.48,False,False
+DALSEA,No · Sam Darnold: 250+ passing yards,no,pass_yds,Sam Darnold,SEA,KXNFLPASSYDS-26DEC07DALSEA-SEASDARNOLD14-250,0.505,0.51,0.0179,0.5279,0.5298,0.19,0.35,8,False,0.02,2.48,False,False
+DALSEA,Sam Darnold: 200+ passing yards,yes,pass_yds,Sam Darnold,SEA,KXNFLPASSYDS-26DEC07DALSEA-SEASDARNOLD14-200,0.765,0.77,0.0125,0.7825,0.7183,-6.42,-8.21,8,False,0.202,-4.67,False,False
+DALSEA,No · Sam Darnold: 200+ passing yards,no,pass_yds,Sam Darnold,SEA,KXNFLPASSYDS-26DEC07DALSEA-SEASDARNOLD14-200,0.235,0.24,0.0129,0.2529,0.2817,2.88,11.38,8,False,0.202,4.67,False,False
+DALSEA,Dak Prescott: 300+ passing yards,yes,pass_yds,Dak Prescott,DAL,KXNFLPASSYDS-26DEC07DALSEA-DALDPRESCOTT4-300,0.26,0.27,0.0141,0.2841,0.2659,-1.81,-6.38,8,False,0.158,0.59,False,False
+DALSEA,No · Dak Prescott: 300+ passing yards,no,pass_yds,Dak Prescott,DAL,KXNFLPASSYDS-26DEC07DALSEA-DALDPRESCOTT4-300,0.74,0.75,0.0138,0.7638,0.7341,-2.98,-3.9,8,False,0.158,-0.59,False,False
+DALSEA,Sam Darnold: 300+ passing yards,yes,pass_yds,Sam Darnold,SEA,KXNFLPASSYDS-26DEC07DALSEA-SEASDARNOLD14-300,0.225,0.23,0.0126,0.2426,0.2036,-3.9,-16.06,8,False,0.202,-2.14,False,False
+DALSEA,No · Sam Darnold: 300+ passing yards,no,pass_yds,Sam Darnold,SEA,KXNFLPASSYDS-26DEC07DALSEA-SEASDARNOLD14-300,0.775,0.78,0.0125,0.7925,0.7964,0.39,0.49,8,False,0.202,2.14,False,True
+DALSEA,Sam Darnold: 225+ passing yards,yes,pass_yds,Sam Darnold,SEA,KXNFLPASSYDS-26DEC07DALSEA-SEASDARNOLD14-225,0.635,0.64,0.0167,0.6567,0.6096,-4.71,-7.17,8,False,0.085,-2.54,False,False
+DALSEA,No · Sam Darnold: 225+ passing yards,no,pass_yds,Sam Darnold,SEA,KXNFLPASSYDS-26DEC07DALSEA-SEASDARNOLD14-225,0.365,0.37,0.0167,0.3867,0.3904,0.38,0.97,8,False,0.085,2.54,False,False
+DALSEA,Dak Prescott: 225+ passing yards,yes,pass_yds,Dak Prescott,DAL,KXNFLPASSYDS-26DEC07DALSEA-DALDPRESCOTT4-225,0.635,0.64,0.0167,0.6567,0.6485,-0.81,-1.24,8,False,0.129,1.35,False,True
+DALSEA,No · Dak Prescott: 225+ passing yards,no,pass_yds,Dak Prescott,DAL,KXNFLPASSYDS-26DEC07DALSEA-DALDPRESCOTT4-225,0.365,0.37,0.0167,0.3867,0.3515,-3.52,-9.11,8,False,0.129,-1.35,False,False
+DALSEA,Dak Prescott: 325+ passing yards,yes,pass_yds,Dak Prescott,DAL,KXNFLPASSYDS-26DEC07DALSEA-DALDPRESCOTT4-325,0.16,0.17,0.01,0.18,0.175,-0.5,-2.8,8,False,0.238,1.5,False,False
+DALSEA,No · Dak Prescott: 325+ passing yards,no,pass_yds,Dak Prescott,DAL,KXNFLPASSYDS-26DEC07DALSEA-DALDPRESCOTT4-325,0.84,0.85,0.0091,0.8591,0.825,-3.4,-3.96,8,False,0.238,-1.5,False,False
+DALSEA,Dak Prescott: 175+ passing yards,yes,pass_yds,Dak Prescott,DAL,KXNFLPASSYDS-26DEC07DALSEA-DALDPRESCOTT4-175,0.865,0.87,0.0082,0.8782,0.8413,-3.69,-4.2,8,False,0.379,-2.37,False,False
+DALSEA,No · Dak Prescott: 175+ passing yards,no,pass_yds,Dak Prescott,DAL,KXNFLPASSYDS-26DEC07DALSEA-DALDPRESCOTT4-175,0.135,0.14,0.0085,0.1485,0.1587,1.03,6.92,8,False,0.379,2.37,False,False
+DALSEA,Sam Darnold: 175+ passing yards,yes,pass_yds,Sam Darnold,SEA,KXNFLPASSYDS-26DEC07DALSEA-SEASDARNOLD14-175,0.855,0.86,0.0091,0.8691,0.811,-5.81,-6.68,8,False,0.336,-4.4,False,False
+DALSEA,No · Sam Darnold: 175+ passing yards,no,pass_yds,Sam Darnold,SEA,KXNFLPASSYDS-26DEC07DALSEA-SEASDARNOLD14-175,0.145,0.15,0.0089,0.1589,0.189,3.01,18.91,8,False,0.336,4.4,False,False
+DALSEA,Sam Darnold: 325+ passing yards,yes,pass_yds,Sam Darnold,SEA,KXNFLPASSYDS-26DEC07DALSEA-SEASDARNOLD14-325,0.145,0.15,0.0089,0.1589,0.1413,-1.77,-11.12,8,False,0.282,-0.37,False,False
+DALSEA,No · Sam Darnold: 325+ passing yards,no,pass_yds,Sam Darnold,SEA,KXNFLPASSYDS-26DEC07DALSEA-SEASDARNOLD14-325,0.855,0.86,0.0091,0.8691,0.8587,-1.04,-1.19,8,False,0.282,0.37,False,True
+DALSEA,Dak Prescott: 200+ passing yards,yes,pass_yds,Dak Prescott,DAL,KXNFLPASSYDS-26DEC07DALSEA-DALDPRESCOTT4-200,0.795,0.8,0.0117,0.8117,0.7533,-5.83,-7.19,8,False,0.246,-4.17,False,False
+DALSEA,No · Dak Prescott: 200+ passing yards,no,pass_yds,Dak Prescott,DAL,KXNFLPASSYDS-26DEC07DALSEA-DALDPRESCOTT4-200,0.205,0.21,0.0117,0.2217,0.2467,2.5,11.26,8,False,0.246,4.17,False,False
+DALSEA,Javonte Williams: 120+ rushing and receiving yards combined,yes,rr_yds,Javonte Williams,DAL,KXNFLRRYDS-26DEC07DALSEA-DALJWILLIAMS33-120,0.13,0.14,0.0085,0.1485,0.0584,-9.0,-60.64,5,False,0.481,-7.16,False,False
+DALSEA,No · Javonte Williams: 120+ rushing and receiving yards combined,no,rr_yds,Javonte Williams,DAL,KXNFLRRYDS-26DEC07DALSEA-DALJWILLIAMS33-120,0.87,0.88,0.0082,0.8882,0.9416,5.34,6.01,5,False,0.481,7.16,True,True
+DALSEA,Javonte Williams: 90+ rushing and receiving yards combined,yes,rr_yds,Javonte Williams,DAL,KXNFLRRYDS-26DEC07DALSEA-DALJWILLIAMS33-90,0.335,0.34,0.0159,0.3559,0.2792,-7.66,-21.54,5,False,0.195,-5.58,False,False
+DALSEA,No · Javonte Williams: 90+ rushing and receiving yards combined,no,rr_yds,Javonte Williams,DAL,KXNFLRRYDS-26DEC07DALSEA-DALJWILLIAMS33-90,0.665,0.67,0.0157,0.6857,0.7208,3.51,5.11,5,False,0.195,5.58,True,True
+DALSEA,Zach Charbonnet: 110+ rushing and receiving yards combined,yes,rr_yds,Zach Charbonnet,SEA,KXNFLRRYDS-26DEC07DALSEA-SEAZCHARBONNET26-110,0.37,0.38,0.0165,0.3965,0.3779,-1.86,-4.69,5,False,0.115,0.79,False,False
+DALSEA,No · Zach Charbonnet: 110+ rushing and receiving yards combined,no,rr_yds,Zach Charbonnet,SEA,KXNFLRRYDS-26DEC07DALSEA-SEAZCHARBONNET26-110,0.63,0.64,0.0167,0.6567,0.6221,-3.46,-5.27,5,False,0.115,-0.79,False,False
+DALSEA,Zach Charbonnet: 90+ rushing and receiving yards combined,yes,rr_yds,Zach Charbonnet,SEA,KXNFLRRYDS-26DEC07DALSEA-SEAZCHARBONNET26-90,0.585,0.59,0.0175,0.6075,0.5941,-1.34,-2.2,5,False,0.085,0.91,False,False
+DALSEA,No · Zach Charbonnet: 90+ rushing and receiving yards combined,no,rr_yds,Zach Charbonnet,SEA,KXNFLRRYDS-26DEC07DALSEA-SEAZCHARBONNET26-90,0.415,0.42,0.0174,0.4374,0.4059,-3.15,-7.2,5,False,0.085,-0.91,False,False
+DALSEA,Zach Charbonnet: 140+ rushing and receiving yards combined,yes,rr_yds,Zach Charbonnet,SEA,KXNFLRRYDS-26DEC07DALSEA-SEAZCHARBONNET26-140,0.155,0.16,0.0095,0.1695,0.1199,-4.97,-29.29,5,False,0.355,-3.51,False,False
+DALSEA,No · Zach Charbonnet: 140+ rushing and receiving yards combined,no,rr_yds,Zach Charbonnet,SEA,KXNFLRRYDS-26DEC07DALSEA-SEAZCHARBONNET26-140,0.845,0.85,0.0091,0.8591,0.8801,2.1,2.45,5,False,0.355,3.51,False,True
+DALSEA,Javonte Williams: 70+ rushing and receiving yards combined,yes,rr_yds,Javonte Williams,DAL,KXNFLRRYDS-26DEC07DALSEA-DALJWILLIAMS33-70,0.545,0.55,0.0178,0.5678,0.5439,-2.39,-4.21,5,False,0.055,-0.11,False,False
+DALSEA,No · Javonte Williams: 70+ rushing and receiving yards combined,no,rr_yds,Javonte Williams,DAL,KXNFLRRYDS-26DEC07DALSEA-DALJWILLIAMS33-70,0.455,0.46,0.0176,0.4776,0.4561,-2.15,-4.5,5,False,0.055,0.11,False,False
+DALSEA,Dak Prescott: 2+ touchdowns,yes,td,Dak Prescott,DAL,KXNFLTD-26DEC07DALSEA-DALDPRESCOTT4-2,0.015,0.02,0.0014,0.0214,0.0087,-1.26,-59.09,6,True,0.3,-0.63,False,False
+DALSEA,No · Dak Prescott: 2+ touchdowns,no,td,Dak Prescott,DAL,KXNFLTD-26DEC07DALSEA-DALDPRESCOTT4-2,0.985,0.99,0.001,0.991,0.9913,0.03,0.03,6,True,0.3,0.63,False,False
+DALSEA,George Pickens: 1+ touchdowns,yes,td,George Pickens,DAL,KXNFLTD-26DEC07DALSEA-DALGPICKENS3-1,0.355,0.36,0.0163,0.3763,0.3455,-3.08,-8.18,7,True,0.0,-0.95,False,False
+DALSEA,No · George Pickens: 1+ touchdowns,no,td,George Pickens,DAL,KXNFLTD-26DEC07DALSEA-DALGPICKENS3-1,0.645,0.65,0.016,0.666,0.6545,-1.15,-1.73,7,True,0.0,0.95,False,False
+DALSEA,Javonte Williams: 3+ touchdowns,yes,td,Javonte Williams,DAL,KXNFLTD-26DEC07DALSEA-DALJWILLIAMS33-3,0.035,0.04,0.0027,0.0427,0.044,0.12,2.92,7,True,0.3,0.9,False,False
+DALSEA,No · Javonte Williams: 3+ touchdowns,no,td,Javonte Williams,DAL,KXNFLTD-26DEC07DALSEA-DALJWILLIAMS33-3,0.965,0.97,0.003,0.973,0.956,-1.7,-1.74,7,True,0.3,-0.9,False,False
+DALSEA,Rashid Shaheed: 3+ touchdowns,yes,td,Rashid Shaheed,SEA,KXNFLTD-26DEC07DALSEA-SEARSHAHEED22-3,0.005,0.01,0.0007,0.0107,0.0039,-0.68,-63.59,6,True,0.3,-0.11,False,False
+DALSEA,Hunter Luepke: 1+ touchdowns,yes,td,Hunter Luepke,DAL,KXNFLTD-26DEC07DALSEA-DALHLUEPKE30-1,0.05,0.06,0.004,0.064,0.0663,0.23,3.58,6,True,0.0,1.63,False,False
+DALSEA,No · Hunter Luepke: 1+ touchdowns,no,td,Hunter Luepke,DAL,KXNFLTD-26DEC07DALSEA-DALHLUEPKE30-1,0.95,0.96,0.003,0.963,0.9337,-2.93,-3.04,6,True,0.0,-1.63,False,False
+DALSEA,Brevyn Spann-Ford: 2+ touchdowns,yes,td,Brevyn Spann-Ford,DAL,KXNFLTD-26DEC07DALSEA-DALBSPANNFORD89-2,0.015,0.02,0.0014,0.0214,0.0131,-0.83,-38.7,6,True,0.3,-0.19,False,False
+DALSEA,No · Brevyn Spann-Ford: 2+ touchdowns,no,td,Brevyn Spann-Ford,DAL,KXNFLTD-26DEC07DALSEA-DALBSPANNFORD89-2,0.985,0.99,0.001,0.991,0.9869,-0.41,-0.41,6,True,0.3,0.19,False,False
+DALSEA,AJ Barner: 1+ touchdowns,yes,td,AJ Barner,SEA,KXNFLTD-26DEC07DALSEA-SEAABARNER88-1,0.315,0.32,0.0155,0.3355,0.3057,-2.98,-8.88,7,True,0.0,-0.93,False,False
+DALSEA,No · AJ Barner: 1+ touchdowns,no,td,AJ Barner,SEA,KXNFLTD-26DEC07DALSEA-SEAABARNER88-1,0.685,0.69,0.015,0.705,0.6943,-1.07,-1.52,7,True,0.0,0.93,False,False
+DALSEA,AJ Barner: 2+ touchdowns,yes,td,AJ Barner,SEA,KXNFLTD-26DEC07DALSEA-SEAABARNER88-2,0.045,0.05,0.0034,0.0534,0.0528,-0.06,-1.12,7,True,0.3,0.78,False,False
+DALSEA,No · AJ Barner: 2+ touchdowns,no,td,AJ Barner,SEA,KXNFLTD-26DEC07DALSEA-SEAABARNER88-2,0.955,0.96,0.003,0.963,0.9472,-1.58,-1.64,7,True,0.3,-0.78,False,False
+DALSEA,Zach Charbonnet: 2+ touchdowns,yes,td,Zach Charbonnet,SEA,KXNFLTD-26DEC07DALSEA-SEAZCHARBONNET26-2,0.235,0.24,0.0129,0.2529,0.2534,0.05,0.18,7,True,0.3,1.84,False,False
+DALSEA,No · Zach Charbonnet: 2+ touchdowns,no,td,Zach Charbonnet,SEA,KXNFLTD-26DEC07DALSEA-SEAZCHARBONNET26-2,0.765,0.77,0.0125,0.7825,0.7466,-3.59,-4.59,7,True,0.3,-1.84,False,False
+DALSEA,Zach Charbonnet: 3+ touchdowns,yes,td,Zach Charbonnet,SEA,KXNFLTD-26DEC07DALSEA-SEAZCHARBONNET26-3,0.055,0.06,0.004,0.064,0.075,1.1,17.2,7,True,0.3,2.0,False,False
+DALSEA,No · Zach Charbonnet: 3+ touchdowns,no,td,Zach Charbonnet,SEA,KXNFLTD-26DEC07DALSEA-SEAZCHARBONNET26-3,0.945,0.95,0.004,0.954,0.925,-2.9,-3.04,7,True,0.3,-2.0,False,False
+DALSEA,Sam Darnold: 1+ touchdowns,yes,td,Sam Darnold,SEA,KXNFLTD-26DEC07DALSEA-SEASDARNOLD14-1,0.075,0.08,0.0052,0.0852,0.08,-0.52,-6.1,6,True,0.0,0.5,False,False
+DALSEA,No · Sam Darnold: 1+ touchdowns,no,td,Sam Darnold,SEA,KXNFLTD-26DEC07DALSEA-SEASDARNOLD14-1,0.925,0.93,0.005,0.935,0.92,-1.5,-1.6,6,True,0.0,-0.5,False,False
+DALSEA,Tory Horton: 2+ touchdowns,yes,td,Tory Horton,SEA,KXNFLTD-26DEC07DALSEA-SEATHORTON15-2,0.005,0.01,0.0007,0.0107,0.008,-0.27,-25.46,6,True,0.3,0.3,False,False
+DALSEA,Rashid Shaheed: 1+ touchdowns,yes,td,Rashid Shaheed,SEA,KXNFLTD-26DEC07DALSEA-SEARSHAHEED22-1,0.255,0.26,0.0137,0.2737,0.2642,-0.95,-3.47,6,True,0.0,0.92,False,False
+DALSEA,No · Rashid Shaheed: 1+ touchdowns,no,td,Rashid Shaheed,SEA,KXNFLTD-26DEC07DALSEA-SEARSHAHEED22-1,0.745,0.75,0.0138,0.7638,0.7358,-2.8,-3.67,6,True,0.0,-0.92,False,False
+DALSEA,Jaxon Smith-Njigba: 1+ touchdowns,yes,td,Jaxon Smith-Njigba,SEA,KXNFLTD-26DEC07DALSEA-SEAJSMITHNJIGBA11-1,0.605,0.61,0.0169,0.6269,0.6167,-1.01,-1.62,7,True,0.0,1.17,False,False
+DALSEA,No · Jaxon Smith-Njigba: 1+ touchdowns,no,td,Jaxon Smith-Njigba,SEA,KXNFLTD-26DEC07DALSEA-SEAJSMITHNJIGBA11-1,0.395,0.4,0.0168,0.4168,0.3833,-3.35,-8.04,7,True,0.0,-1.17,False,False
+DALSEA,Jaxon Smith-Njigba: 3+ touchdowns,yes,td,Jaxon Smith-Njigba,SEA,KXNFLTD-26DEC07DALSEA-SEAJSMITHNJIGBA11-3,0.055,0.06,0.004,0.064,0.073,0.9,14.12,7,True,0.3,1.8,False,False
+DALSEA,No · Jaxon Smith-Njigba: 3+ touchdowns,no,td,Jaxon Smith-Njigba,SEA,KXNFLTD-26DEC07DALSEA-SEAJSMITHNJIGBA11-3,0.945,0.95,0.004,0.954,0.927,-2.7,-2.83,7,True,0.3,-1.8,False,False
+DALSEA,Ryan Flournoy: 1+ touchdowns,yes,td,Ryan Flournoy,DAL,KXNFLTD-26DEC07DALSEA-DALRFLOURNOY19-1,0.185,0.19,0.011,0.201,0.1942,-0.67,-3.34,6,True,0.0,0.92,False,False
+DALSEA,No · Ryan Flournoy: 1+ touchdowns,no,td,Ryan Flournoy,DAL,KXNFLTD-26DEC07DALSEA-DALRFLOURNOY19-1,0.815,0.82,0.0108,0.8308,0.8058,-2.51,-3.02,6,True,0.0,-0.92,False,False
+DALSEA,Ryan Flournoy: 2+ touchdowns,yes,td,Ryan Flournoy,DAL,KXNFLTD-26DEC07DALSEA-DALRFLOURNOY19-2,0.015,0.02,0.0014,0.0214,0.0203,-0.11,-5.26,6,True,0.3,0.53,False,False
+DALSEA,No · Ryan Flournoy: 2+ touchdowns,no,td,Ryan Flournoy,DAL,KXNFLTD-26DEC07DALSEA-DALRFLOURNOY19-2,0.985,0.99,0.001,0.991,0.9797,-1.13,-1.14,6,True,0.3,-0.53,False,False
+DALSEA,CeeDee Lamb: 1+ touchdowns,yes,td,CeeDee Lamb,DAL,KXNFLTD-26DEC07DALSEA-DALCLAMB88-1,0.455,0.46,0.0176,0.4776,0.4523,-2.53,-5.31,7,True,0.0,-0.27,False,False
+DALSEA,No · CeeDee Lamb: 1+ touchdowns,no,td,CeeDee Lamb,DAL,KXNFLTD-26DEC07DALSEA-DALCLAMB88-1,0.545,0.55,0.0178,0.5678,0.5477,-2.0,-3.53,7,True,0.0,0.27,False,False
+DALSEA,CeeDee Lamb: 2+ touchdowns,yes,td,CeeDee Lamb,DAL,KXNFLTD-26DEC07DALSEA-DALCLAMB88-2,0.105,0.11,0.0069,0.1169,0.1227,0.58,4.94,7,True,0.3,1.77,False,False
+DALSEA,No · CeeDee Lamb: 2+ touchdowns,no,td,CeeDee Lamb,DAL,KXNFLTD-26DEC07DALSEA-DALCLAMB88-2,0.895,0.9,0.0064,0.9064,0.8773,-2.9,-3.2,7,True,0.3,-1.77,False,False
+DALSEA,George Pickens: 2+ touchdowns,yes,td,George Pickens,DAL,KXNFLTD-26DEC07DALSEA-DALGPICKENS3-2,0.065,0.07,0.0046,0.0746,0.0682,-0.64,-8.6,7,True,0.3,0.32,False,False
+DALSEA,No · George Pickens: 2+ touchdowns,no,td,George Pickens,DAL,KXNFLTD-26DEC07DALSEA-DALGPICKENS3-2,0.935,0.94,0.004,0.944,0.9318,-1.22,-1.29,7,True,0.3,-0.32,False,False
+DALSEA,Dak Prescott: 1+ touchdowns,yes,td,Dak Prescott,DAL,KXNFLTD-26DEC07DALSEA-DALDPRESCOTT4-1,0.115,0.12,0.0075,0.1275,0.1283,0.08,0.67,6,True,0.0,1.33,False,False
+DALSEA,No · Dak Prescott: 1+ touchdowns,no,td,Dak Prescott,DAL,KXNFLTD-26DEC07DALSEA-DALDPRESCOTT4-1,0.885,0.89,0.0073,0.8973,0.8717,-2.56,-2.85,6,True,0.0,-1.33,False,False
+DALSEA,Brevyn Spann-Ford: 1+ touchdowns,yes,td,Brevyn Spann-Ford,DAL,KXNFLTD-26DEC07DALSEA-DALBSPANNFORD89-1,0.135,0.14,0.0085,0.1485,0.1571,0.86,5.8,6,True,0.0,2.21,False,False
+DALSEA,No · Brevyn Spann-Ford: 1+ touchdowns,no,td,Brevyn Spann-Ford,DAL,KXNFLTD-26DEC07DALSEA-DALBSPANNFORD89-1,0.865,0.87,0.0082,0.8782,0.8429,-3.52,-4.01,6,True,0.0,-2.21,False,False
+DALSEA,Luke Schoonmaker: 1+ touchdowns,yes,td,Luke Schoonmaker,DAL,KXNFLTD-26DEC07DALSEA-DALLSCHOONMAKER86-1,0.065,0.07,0.0046,0.0746,0.0874,1.29,17.24,6,True,0.0,2.24,False,False
+DALSEA,No · Luke Schoonmaker: 1+ touchdowns,no,td,Luke Schoonmaker,DAL,KXNFLTD-26DEC07DALSEA-DALLSCHOONMAKER86-1,0.935,0.94,0.004,0.944,0.9126,-3.14,-3.33,6,True,0.0,-2.24,False,False
+DALSEA,Velus Jones Jr.: 1+ touchdowns,yes,td,Velus Jones Jr.,SEA,KXNFLTD-26DEC07DALSEA-SEAVJONES33-1,0.085,0.09,0.0058,0.0958,0.1072,1.14,11.94,5,True,0.0,2.22,False,False
+DALSEA,No · Velus Jones Jr.: 1+ touchdowns,no,td,Velus Jones Jr.,SEA,KXNFLTD-26DEC07DALSEA-SEAVJONES33-1,0.915,0.92,0.006,0.926,0.8928,-3.32,-3.59,5,True,0.0,-2.22,False,False
+DALSEA,Emanuel Wilson: 2+ touchdowns,yes,td,Emanuel Wilson,SEA,KXNFLTD-26DEC07DALSEA-SEAEWILSON23-2,0.03,0.04,0.0027,0.0427,0.0317,-1.1,-25.76,6,True,0.3,0.17,False,False
+DALSEA,No · Emanuel Wilson: 2+ touchdowns,no,td,Emanuel Wilson,SEA,KXNFLTD-26DEC07DALSEA-SEAEWILSON23-2,0.97,0.98,0.002,0.982,0.9683,-1.37,-1.4,6,True,0.3,-0.17,False,False
+DALSEA,George Pickens: 3+ touchdowns,yes,td,George Pickens,DAL,KXNFLTD-26DEC07DALSEA-DALGPICKENS3-3,0.005,0.01,0.0007,0.0107,0.0093,-0.14,-12.99,7,True,0.3,0.43,False,False
+DALSEA,AJ Barner: 3+ touchdowns,yes,td,AJ Barner,SEA,KXNFLTD-26DEC07DALSEA-SEAABARNER88-3,0.005,0.01,0.0007,0.0107,0.0063,-0.44,-41.05,7,True,0.3,0.13,False,False
+DALSEA,Zach Charbonnet: 1+ touchdowns,yes,td,Zach Charbonnet,SEA,KXNFLTD-26DEC07DALSEA-SEAZCHARBONNET26-1,0.615,0.62,0.0169,0.6369,0.6211,-1.58,-2.48,7,True,0.0,0.61,False,False
+DALSEA,No · Zach Charbonnet: 1+ touchdowns,no,td,Zach Charbonnet,SEA,KXNFLTD-26DEC07DALSEA-SEAZCHARBONNET26-1,0.385,0.39,0.0168,0.4068,0.3789,-2.79,-6.85,7,True,0.0,-0.61,False,False
+DALSEA,Tory Horton: 1+ touchdowns,yes,td,Tory Horton,SEA,KXNFLTD-26DEC07DALSEA-SEATHORTON15-1,0.115,0.12,0.0075,0.1275,0.1231,-0.43,-3.39,6,True,0.0,0.81,False,False
+DALSEA,No · Tory Horton: 1+ touchdowns,no,td,Tory Horton,SEA,KXNFLTD-26DEC07DALSEA-SEATHORTON15-1,0.885,0.89,0.0073,0.8973,0.8769,-2.04,-2.28,6,True,0.0,-0.81,False,False
+DALSEA,Cooper Kupp: 1+ touchdowns,yes,td,Cooper Kupp,SEA,KXNFLTD-26DEC07DALSEA-SEACKUPP10-1,0.265,0.27,0.0141,0.2841,0.2668,-1.73,-6.08,6,True,0.0,0.18,False,False
+DALSEA,No · Cooper Kupp: 1+ touchdowns,no,td,Cooper Kupp,SEA,KXNFLTD-26DEC07DALSEA-SEACKUPP10-1,0.735,0.74,0.0138,0.7538,0.7332,-2.06,-2.74,6,True,0.0,-0.18,False,False
+DALSEA,Eric Saubert: 1+ touchdowns,yes,td,Eric Saubert,SEA,KXNFLTD-26DEC07DALSEA-SEAESAUBERT81-1,0.055,0.06,0.004,0.064,0.081,1.7,26.62,6,True,0.0,2.6,False,False
+DALSEA,No · Eric Saubert: 1+ touchdowns,no,td,Eric Saubert,SEA,KXNFLTD-26DEC07DALSEA-SEAESAUBERT81-1,0.945,0.95,0.004,0.954,0.919,-3.5,-3.67,6,True,0.0,-2.6,False,False
+DALSEA,Rashid Shaheed: 2+ touchdowns,yes,td,Rashid Shaheed,SEA,KXNFLTD-26DEC07DALSEA-SEARSHAHEED22-2,0.025,0.03,0.002,0.032,0.0387,0.66,20.67,6,True,0.3,1.37,False,False
+DALSEA,No · Rashid Shaheed: 2+ touchdowns,no,td,Rashid Shaheed,SEA,KXNFLTD-26DEC07DALSEA-SEARSHAHEED22-2,0.975,0.98,0.002,0.982,0.9613,-2.07,-2.1,6,True,0.3,-1.37,False,False
+DALSEA,Jaxon Smith-Njigba: 2+ touchdowns,yes,td,Jaxon Smith-Njigba,SEA,KXNFLTD-26DEC07DALSEA-SEAJSMITHNJIGBA11-2,0.225,0.23,0.0126,0.2426,0.2493,0.67,2.76,7,True,0.3,2.43,False,False
+DALSEA,No · Jaxon Smith-Njigba: 2+ touchdowns,no,td,Jaxon Smith-Njigba,SEA,KXNFLTD-26DEC07DALSEA-SEAJSMITHNJIGBA11-2,0.775,0.78,0.0125,0.7925,0.7507,-4.18,-5.27,7,True,0.3,-2.43,False,False
+DALSEA,CeeDee Lamb: 3+ touchdowns,yes,td,CeeDee Lamb,DAL,KXNFLTD-26DEC07DALSEA-DALCLAMB88-3,0.015,0.02,0.0014,0.0214,0.0234,0.2,9.33,7,True,0.3,0.84,False,False
+DALSEA,No · CeeDee Lamb: 3+ touchdowns,no,td,CeeDee Lamb,DAL,KXNFLTD-26DEC07DALSEA-DALCLAMB88-3,0.985,0.99,0.001,0.991,0.9766,-1.44,-1.45,7,True,0.3,-0.84,False,False
+DALSEA,Javonte Williams: 1+ touchdowns,yes,td,Javonte Williams,DAL,KXNFLTD-26DEC07DALSEA-DALJWILLIAMS33-1,0.535,0.54,0.0178,0.5578,0.5393,-1.84,-3.31,7,True,0.0,0.43,False,False
+DALSEA,No · Javonte Williams: 1+ touchdowns,no,td,Javonte Williams,DAL,KXNFLTD-26DEC07DALSEA-DALJWILLIAMS33-1,0.465,0.47,0.0176,0.4876,0.4607,-2.7,-5.53,7,True,0.0,-0.43,False,False
+DALSEA,Javonte Williams: 2+ touchdowns,yes,td,Javonte Williams,DAL,KXNFLTD-26DEC07DALSEA-DALJWILLIAMS33-2,0.165,0.17,0.01,0.18,0.1824,0.24,1.31,7,True,0.3,1.74,False,False
+DALSEA,No · Javonte Williams: 2+ touchdowns,no,td,Javonte Williams,DAL,KXNFLTD-26DEC07DALSEA-DALJWILLIAMS33-2,0.835,0.84,0.01,0.85,0.8176,-3.24,-3.81,7,True,0.3,-1.74,False,False
+DALSEA,Emanuel Wilson: 1+ touchdowns,yes,td,Emanuel Wilson,SEA,KXNFLTD-26DEC07DALSEA-SEAEWILSON23-1,0.215,0.22,0.0122,0.2322,0.2404,0.82,3.52,6,True,0.0,2.54,False,False
+DALSEA,No · Emanuel Wilson: 1+ touchdowns,no,td,Emanuel Wilson,SEA,KXNFLTD-26DEC07DALSEA-SEAEWILSON23-1,0.785,0.79,0.0117,0.8017,0.7596,-4.21,-5.25,6,True,0.0,-2.54,False,False
+DALSEA,Velus Jones Jr.: 2+ touchdowns,yes,td,Velus Jones Jr.,SEA,KXNFLTD-26DEC07DALSEA-SEAVJONES33-2,0.005,0.01,0.0007,0.0107,0.006,-0.47,-44.06,5,True,0.3,0.1,False,False
+DALSEA,Camden Brown: 1+ touchdowns,yes,td,Camden Brown,DAL,KXNFLTD-26DEC07DALSEA-DALCBROWN80-1,0.045,0.05,0.0034,0.0534,0.0717,1.83,34.34,6,True,0.0,2.67,False,False
+DALSEA,No · Camden Brown: 1+ touchdowns,no,td,Camden Brown,DAL,KXNFLTD-26DEC07DALSEA-DALCBROWN80-1,0.955,0.96,0.003,0.963,0.9283,-3.47,-3.6,6,True,0.0,-2.67,False,False
+DALSEA,Cooper Kupp: 2+ touchdowns,yes,td,Cooper Kupp,SEA,KXNFLTD-26DEC07DALSEA-SEACKUPP10-2,0.035,0.04,0.0027,0.0427,0.0393,-0.34,-7.97,6,True,0.3,0.43,False,False
+DALSEA,No · Cooper Kupp: 2+ touchdowns,no,td,Cooper Kupp,SEA,KXNFLTD-26DEC07DALSEA-SEACKUPP10-2,0.965,0.97,0.003,0.973,0.9607,-1.23,-1.27,6,True,0.3,-0.43,False,False
