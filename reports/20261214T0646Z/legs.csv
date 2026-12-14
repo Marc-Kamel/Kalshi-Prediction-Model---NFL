@@ -1,0 +1,389 @@
+game,leg,side,kind,player,team,ticker,kalshi_prob,ask,fee,all_in,fair_prob,edge_pts,ev_pct,books,one_sided,dist_from_line,edge_vs_mid_pts,passes,combo_leg
+PITJAC,Josh Cameron: 6+ receptions,yes,receptions,Josh Cameron,JAC,KXNFLREC-26DEC14PITJAC-JACJCAMERON19-6,0.115,0.12,0.0075,0.1275,0.1277,0.03,0.2,6,False,0.368,1.27,False,False
+PITJAC,No · Josh Cameron: 6+ receptions,no,receptions,Josh Cameron,JAC,KXNFLREC-26DEC14PITJAC-JACJCAMERON19-6,0.885,0.89,0.0073,0.8973,0.8723,-2.5,-2.79,6,False,0.368,-1.27,False,False
+PITJAC,Pat Freiermuth: 2+ receptions,yes,receptions,Pat Freiermuth,PIT,KXNFLREC-26DEC14PITJAC-PITPFREIERMUTH88-2,0.685,0.69,0.015,0.705,0.6336,-7.14,-10.13,7,False,0.336,-5.14,False,False
+PITJAC,No · Pat Freiermuth: 2+ receptions,no,receptions,Pat Freiermuth,PIT,KXNFLREC-26DEC14PITJAC-PITPFREIERMUTH88-2,0.315,0.32,0.0155,0.3355,0.3664,3.09,9.21,7,False,0.336,5.14,False,False
+PITJAC,Germie Bernard: 5+ receptions,yes,receptions,Germie Bernard,PIT,KXNFLREC-26DEC14PITJAC-PITGBERNARD17-5,0.125,0.13,0.008,0.138,0.1498,1.17,8.5,7,False,0.452,2.48,False,False
+PITJAC,No · Germie Bernard: 5+ receptions,no,receptions,Germie Bernard,PIT,KXNFLREC-26DEC14PITJAC-PITGBERNARD17-5,0.875,0.88,0.0082,0.8882,0.8502,-3.79,-4.27,7,False,0.452,-2.48,False,False
+PITJAC,Germie Bernard: 4+ receptions,yes,receptions,Germie Bernard,PIT,KXNFLREC-26DEC14PITJAC-PITGBERNARD17-4,0.26,0.27,0.0141,0.2841,0.2627,-2.13,-7.52,7,False,0.251,0.27,False,False
+PITJAC,No · Germie Bernard: 4+ receptions,no,receptions,Germie Bernard,PIT,KXNFLREC-26DEC14PITJAC-PITGBERNARD17-4,0.74,0.75,0.0138,0.7638,0.7373,-2.66,-3.48,7,False,0.251,-0.27,False,False
+PITJAC,Germie Bernard: 3+ receptions,yes,receptions,Germie Bernard,PIT,KXNFLREC-26DEC14PITJAC-PITGBERNARD17-3,0.455,0.46,0.0176,0.4776,0.4509,-2.67,-5.59,7,False,0.0,-0.41,False,False
+PITJAC,No · Germie Bernard: 3+ receptions,no,receptions,Germie Bernard,PIT,KXNFLREC-26DEC14PITJAC-PITGBERNARD17-3,0.545,0.55,0.0178,0.5678,0.5491,-1.87,-3.29,7,False,0.0,0.41,False,False
+PITJAC,Germie Bernard: 2+ receptions,yes,receptions,Germie Bernard,PIT,KXNFLREC-26DEC14PITJAC-PITGBERNARD17-2,0.695,0.7,0.015,0.715,0.638,-7.7,-10.77,7,False,0.336,-5.7,False,False
+PITJAC,No · Germie Bernard: 2+ receptions,no,receptions,Germie Bernard,PIT,KXNFLREC-26DEC14PITJAC-PITGBERNARD17-2,0.305,0.31,0.015,0.325,0.362,3.7,11.4,7,False,0.336,5.7,False,False
+PITJAC,Pat Freiermuth: 4+ receptions,yes,receptions,Pat Freiermuth,PIT,KXNFLREC-26DEC14PITJAC-PITPFREIERMUTH88-4,0.235,0.24,0.0129,0.2529,0.255,0.2,0.81,7,False,0.251,2.0,False,False
+PITJAC,No · Pat Freiermuth: 4+ receptions,no,receptions,Pat Freiermuth,PIT,KXNFLREC-26DEC14PITJAC-PITPFREIERMUTH88-4,0.765,0.77,0.0125,0.7825,0.745,-3.75,-4.79,7,False,0.251,-2.0,False,False
+PITJAC,Pat Freiermuth: 5+ receptions,yes,receptions,Pat Freiermuth,PIT,KXNFLREC-26DEC14PITJAC-PITPFREIERMUTH88-5,0.11,0.12,0.0075,0.1275,0.1361,0.87,6.81,7,False,0.452,2.61,False,False
+PITJAC,No · Pat Freiermuth: 5+ receptions,no,receptions,Pat Freiermuth,PIT,KXNFLREC-26DEC14PITJAC-PITPFREIERMUTH88-5,0.89,0.9,0.0064,0.9064,0.8639,-4.25,-4.69,7,False,0.452,-2.61,False,False
+PITJAC,DK Metcalf: 3+ receptions,yes,receptions,DK Metcalf,PIT,KXNFLREC-26DEC14PITJAC-PITDMETCALF4-3,0.65,0.66,0.016,0.676,0.655,-2.1,-3.11,7,False,0.251,0.5,False,True
+PITJAC,No · DK Metcalf: 3+ receptions,no,receptions,DK Metcalf,PIT,KXNFLREC-26DEC14PITJAC-PITDMETCALF4-3,0.35,0.36,0.0163,0.3763,0.345,-3.13,-8.31,7,False,0.251,-0.5,False,False
+PITJAC,DK Metcalf: 4+ receptions,yes,receptions,DK Metcalf,PIT,KXNFLREC-26DEC14PITJAC-PITDMETCALF4-4,0.455,0.46,0.0176,0.4776,0.4521,-2.55,-5.35,7,False,0.0,-0.29,False,False
+PITJAC,No · DK Metcalf: 4+ receptions,no,receptions,DK Metcalf,PIT,KXNFLREC-26DEC14PITJAC-PITDMETCALF4-4,0.545,0.55,0.0178,0.5678,0.5479,-1.98,-3.5,7,False,0.0,0.29,False,False
+PITJAC,DK Metcalf: 5+ receptions,yes,receptions,DK Metcalf,PIT,KXNFLREC-26DEC14PITJAC-PITDMETCALF4-5,0.27,0.28,0.0143,0.2943,0.2933,-0.1,-0.35,7,False,0.201,2.33,False,False
+PITJAC,No · DK Metcalf: 5+ receptions,no,receptions,DK Metcalf,PIT,KXNFLREC-26DEC14PITJAC-PITDMETCALF4-5,0.73,0.74,0.0138,0.7538,0.7067,-4.71,-6.25,7,False,0.201,-2.33,False,False
+PITJAC,DK Metcalf: 6+ receptions,yes,receptions,DK Metcalf,PIT,KXNFLREC-26DEC14PITJAC-PITDMETCALF4-6,0.15,0.16,0.0095,0.1695,0.1818,1.23,7.23,7,False,0.368,3.18,False,False
+PITJAC,No · DK Metcalf: 6+ receptions,no,receptions,DK Metcalf,PIT,KXNFLREC-26DEC14PITJAC-PITDMETCALF4-6,0.85,0.86,0.0091,0.8691,0.8182,-5.09,-5.85,7,False,0.368,-3.18,False,False
+PITJAC,Michael Pittman Jr.: 2+ receptions,yes,receptions,Michael Pittman Jr.,PIT,KXNFLREC-26DEC14PITJAC-PITMPITTMAN11-2,0.435,0.44,0.0173,0.4573,0.4374,-1.99,-4.35,7,False,0.0,0.24,False,False
+PITJAC,No · Michael Pittman Jr.: 2+ receptions,no,receptions,Michael Pittman Jr.,PIT,KXNFLREC-26DEC14PITJAC-PITMPITTMAN11-2,0.565,0.57,0.0176,0.5876,0.5626,-2.5,-4.26,7,False,0.0,-0.24,False,False
+PITJAC,Jaylen Warren: 2+ receptions,yes,receptions,Jaylen Warren,PIT,KXNFLREC-26DEC14PITJAC-PITJWARREN30-2,0.745,0.75,0.0138,0.7638,0.716,-4.79,-6.27,7,False,0.336,-2.9,False,False
+PITJAC,No · Jaylen Warren: 2+ receptions,no,receptions,Jaylen Warren,PIT,KXNFLREC-26DEC14PITJAC-PITJWARREN30-2,0.255,0.26,0.0137,0.2737,0.284,1.04,3.78,7,False,0.336,2.9,False,False
+PITJAC,Jaylen Warren: 3+ receptions,yes,receptions,Jaylen Warren,PIT,KXNFLREC-26DEC14PITJAC-PITJWARREN30-3,0.525,0.53,0.0178,0.5478,0.5299,-1.79,-3.27,7,False,0.0,0.49,False,False
+PITJAC,No · Jaylen Warren: 3+ receptions,no,receptions,Jaylen Warren,PIT,KXNFLREC-26DEC14PITJAC-PITJWARREN30-3,0.475,0.48,0.0175,0.4975,0.4701,-2.74,-5.5,7,False,0.0,-0.49,False,False
+PITJAC,Jaylen Warren: 4+ receptions,yes,receptions,Jaylen Warren,PIT,KXNFLREC-26DEC14PITJAC-PITJWARREN30-4,0.305,0.31,0.015,0.325,0.3836,5.86,18.04,7,False,0.251,7.86,False,False
+PITJAC,No · Jaylen Warren: 4+ receptions,no,receptions,Jaylen Warren,PIT,KXNFLREC-26DEC14PITJAC-PITJWARREN30-4,0.695,0.7,0.015,0.715,0.6164,-9.86,-13.8,7,False,0.251,-7.86,False,False
+PITJAC,Jaylen Warren: 5+ receptions,yes,receptions,Jaylen Warren,PIT,KXNFLREC-26DEC14PITJAC-PITJWARREN30-5,0.17,0.18,0.0104,0.1904,0.2454,5.5,28.89,7,False,0.452,7.54,False,False
+PITJAC,No · Jaylen Warren: 5+ receptions,no,receptions,Jaylen Warren,PIT,KXNFLREC-26DEC14PITJAC-PITJWARREN30-5,0.83,0.84,0.01,0.85,0.7546,-9.54,-11.22,7,False,0.452,-7.54,False,False
+PITJAC,Darnell Washington: 2+ receptions,yes,receptions,Darnell Washington,PIT,KXNFLREC-26DEC14PITJAC-PITDWASHINGTON80-2,0.435,0.44,0.0173,0.4573,0.4214,-3.59,-7.84,7,False,0.0,-1.36,False,False
+PITJAC,No · Darnell Washington: 2+ receptions,no,receptions,Darnell Washington,PIT,KXNFLREC-26DEC14PITJAC-PITDWASHINGTON80-2,0.565,0.57,0.0176,0.5876,0.5786,-0.9,-1.54,7,False,0.0,1.36,False,False
+PITJAC,Jakobi Meyers: 3+ receptions,yes,receptions,Jakobi Meyers,JAC,KXNFLREC-26DEC14PITJAC-JACJMEYERS3-3,0.835,0.84,0.01,0.85,0.8358,-1.42,-1.67,7,False,0.452,0.08,False,True
+PITJAC,No · Jakobi Meyers: 3+ receptions,no,receptions,Jakobi Meyers,JAC,KXNFLREC-26DEC14PITJAC-JACJMEYERS3-3,0.165,0.17,0.01,0.18,0.1642,-1.58,-8.77,7,False,0.452,-0.08,False,False
+PITJAC,Pat Freiermuth: 3+ receptions,yes,receptions,Pat Freiermuth,PIT,KXNFLREC-26DEC14PITJAC-PITPFREIERMUTH88-3,0.445,0.45,0.0177,0.4677,0.4445,-2.32,-4.97,7,False,0.0,-0.05,False,False
+PITJAC,No · Pat Freiermuth: 3+ receptions,no,receptions,Pat Freiermuth,PIT,KXNFLREC-26DEC14PITJAC-PITPFREIERMUTH88-3,0.555,0.56,0.0176,0.5776,0.5555,-2.21,-3.83,7,False,0.0,0.05,False,False
+PITJAC,Josh Cameron: 4+ receptions,yes,receptions,Josh Cameron,JAC,KXNFLREC-26DEC14PITJAC-JACJCAMERON19-4,0.405,0.41,0.0171,0.4271,0.4062,-2.09,-4.89,7,False,0.0,0.12,False,False
+PITJAC,No · Josh Cameron: 4+ receptions,no,receptions,Josh Cameron,JAC,KXNFLREC-26DEC14PITJAC-JACJCAMERON19-4,0.595,0.6,0.0169,0.6169,0.5938,-2.31,-3.74,7,False,0.0,-0.12,False,False
+PITJAC,Nate Boerkircher: 2+ receptions,yes,receptions,Nate Boerkircher,JAC,KXNFLREC-26DEC14PITJAC-JACNBOERKIRCHER87-2,0.335,0.34,0.0159,0.3559,0.3291,-2.68,-7.53,5,False,0.0,-0.59,False,False
+PITJAC,No · Nate Boerkircher: 2+ receptions,no,receptions,Nate Boerkircher,JAC,KXNFLREC-26DEC14PITJAC-JACNBOERKIRCHER87-2,0.665,0.67,0.0157,0.6857,0.6709,-1.48,-2.16,5,False,0.0,0.59,False,True
+PITJAC,Josh Cameron: 2+ receptions,yes,receptions,Josh Cameron,JAC,KXNFLREC-26DEC14PITJAC-JACJCAMERON19-2,0.81,0.82,0.0108,0.8308,0.837,0.62,0.75,7,False,0.588,2.7,False,True
+PITJAC,No · Josh Cameron: 2+ receptions,no,receptions,Josh Cameron,JAC,KXNFLREC-26DEC14PITJAC-JACJCAMERON19-2,0.19,0.2,0.0112,0.2112,0.163,-4.82,-22.83,7,False,0.588,-2.7,False,False
+PITJAC,Jakobi Meyers: 7+ receptions,yes,receptions,Jakobi Meyers,JAC,KXNFLREC-26DEC14PITJAC-JACJMEYERS3-7,0.235,0.25,0.0133,0.2632,0.2544,-0.89,-3.36,7,False,0.31,1.94,False,False
+PITJAC,No · Jakobi Meyers: 7+ receptions,no,receptions,Jakobi Meyers,JAC,KXNFLREC-26DEC14PITJAC-JACJMEYERS3-7,0.765,0.78,0.0125,0.7925,0.7456,-4.69,-5.92,7,False,0.31,-1.94,False,False
+PITJAC,Jakobi Meyers: 5+ receptions,yes,receptions,Jakobi Meyers,JAC,KXNFLREC-26DEC14PITJAC-JACJMEYERS3-5,0.525,0.53,0.0178,0.5478,0.5421,-0.57,-1.03,7,False,0.0,1.71,False,False
+PITJAC,No · Jakobi Meyers: 5+ receptions,no,receptions,Jakobi Meyers,JAC,KXNFLREC-26DEC14PITJAC-JACJMEYERS3-5,0.475,0.48,0.0175,0.4975,0.4579,-3.96,-7.96,7,False,0.0,-1.71,False,False
+PITJAC,Brenton Strange: 3+ receptions,yes,receptions,Brenton Strange,JAC,KXNFLREC-26DEC14PITJAC-JACBSTRANGE85-3,0.63,0.64,0.0167,0.6567,0.6357,-2.1,-3.19,7,False,0.251,0.57,False,True
+PITJAC,No · Brenton Strange: 3+ receptions,no,receptions,Brenton Strange,JAC,KXNFLREC-26DEC14PITJAC-JACBSTRANGE85-3,0.37,0.38,0.0165,0.3965,0.3643,-3.22,-8.13,7,False,0.251,-0.57,False,False
+PITJAC,Brenton Strange: 2+ receptions,yes,receptions,Brenton Strange,JAC,KXNFLREC-26DEC14PITJAC-JACBSTRANGE85-2,0.835,0.84,0.01,0.85,0.8471,-0.29,-0.34,7,False,0.588,1.21,False,True
+PITJAC,No · Brenton Strange: 2+ receptions,no,receptions,Brenton Strange,JAC,KXNFLREC-26DEC14PITJAC-JACBSTRANGE85-2,0.165,0.17,0.01,0.18,0.1529,-2.71,-15.06,7,False,0.588,-1.21,False,False
+PITJAC,Brenton Strange: 5+ receptions,yes,receptions,Brenton Strange,JAC,KXNFLREC-26DEC14PITJAC-JACBSTRANGE85-5,0.245,0.25,0.0133,0.2632,0.2644,0.11,0.42,7,False,0.201,1.94,False,False
+PITJAC,No · Brenton Strange: 5+ receptions,no,receptions,Brenton Strange,JAC,KXNFLREC-26DEC14PITJAC-JACBSTRANGE85-5,0.755,0.76,0.0131,0.7731,0.7356,-3.74,-4.84,7,False,0.201,-1.94,False,False
+PITJAC,Brenton Strange: 6+ receptions,yes,receptions,Brenton Strange,JAC,KXNFLREC-26DEC14PITJAC-JACBSTRANGE85-6,0.135,0.14,0.0085,0.1485,0.1613,1.29,8.67,7,False,0.368,2.63,False,False
+PITJAC,No · Brenton Strange: 6+ receptions,no,receptions,Brenton Strange,JAC,KXNFLREC-26DEC14PITJAC-JACBSTRANGE85-6,0.865,0.87,0.0082,0.8782,0.8387,-3.95,-4.5,7,False,0.368,-2.63,False,False
+PITJAC,Brian Thomas Jr.: 2+ receptions,yes,receptions,Brian Thomas Jr.,JAC,KXNFLREC-26DEC14PITJAC-JACBTHOMAS7-2,0.455,0.46,0.0176,0.4776,0.4729,-0.47,-0.99,7,False,0.0,1.79,False,False
+PITJAC,No · Brian Thomas Jr.: 2+ receptions,no,receptions,Brian Thomas Jr.,JAC,KXNFLREC-26DEC14PITJAC-JACBTHOMAS7-2,0.545,0.55,0.0178,0.5678,0.5271,-4.07,-7.16,7,False,0.0,-1.79,False,False
+PITJAC,Jakobi Meyers: 4+ receptions,yes,receptions,Jakobi Meyers,JAC,KXNFLREC-26DEC14PITJAC-JACJMEYERS3-4,0.68,0.69,0.015,0.705,0.6897,-1.53,-2.18,7,False,0.201,0.97,False,True
+PITJAC,No · Jakobi Meyers: 4+ receptions,no,receptions,Jakobi Meyers,JAC,KXNFLREC-26DEC14PITJAC-JACJMEYERS3-4,0.32,0.33,0.0157,0.3457,0.3103,-3.53,-10.22,7,False,0.201,-0.97,False,False
+PITJAC,Travis Hunter: 2+ receptions,yes,receptions,Travis Hunter,JAC,KXNFLREC-26DEC14PITJAC-JACTHUNTER12-2,0.555,0.56,0.0176,0.5776,0.5656,-1.21,-2.09,7,False,0.0,1.06,False,False
+PITJAC,No · Travis Hunter: 2+ receptions,no,receptions,Travis Hunter,JAC,KXNFLREC-26DEC14PITJAC-JACTHUNTER12-2,0.445,0.45,0.0177,0.4677,0.4344,-3.33,-7.12,7,False,0.0,-1.06,False,False
+PITJAC,Josh Cameron: 5+ receptions,yes,receptions,Josh Cameron,JAC,KXNFLREC-26DEC14PITJAC-JACJCAMERON19-5,0.22,0.23,0.0126,0.2426,0.2519,0.94,3.87,7,False,0.201,3.19,False,False
+PITJAC,No · Josh Cameron: 5+ receptions,no,receptions,Josh Cameron,JAC,KXNFLREC-26DEC14PITJAC-JACJCAMERON19-5,0.78,0.79,0.0117,0.8017,0.7481,-5.36,-6.69,7,False,0.201,-3.19,False,False
+PITJAC,Jakobi Meyers: 6+ receptions,yes,receptions,Jakobi Meyers,JAC,KXNFLREC-26DEC14PITJAC-JACJMEYERS3-6,0.365,0.37,0.0167,0.3867,0.383,-0.37,-0.95,7,False,0.167,1.8,False,False
+PITJAC,No · Jakobi Meyers: 6+ receptions,no,receptions,Jakobi Meyers,JAC,KXNFLREC-26DEC14PITJAC-JACJMEYERS3-6,0.635,0.64,0.0167,0.6567,0.617,-3.97,-6.04,7,False,0.167,-1.8,False,False
+PITJAC,DK Metcalf: 2+ receptions,yes,receptions,DK Metcalf,PIT,KXNFLREC-26DEC14PITJAC-PITDMETCALF4-2,0.84,0.85,0.0091,0.8591,0.8452,-1.39,-1.62,7,False,0.588,0.52,False,True
+PITJAC,No · DK Metcalf: 2+ receptions,no,receptions,DK Metcalf,PIT,KXNFLREC-26DEC14PITJAC-PITDMETCALF4-2,0.16,0.17,0.01,0.18,0.1548,-2.52,-14.0,7,False,0.588,-0.52,False,False
+PITJAC,Brenton Strange: 4+ receptions,yes,receptions,Brenton Strange,JAC,KXNFLREC-26DEC14PITJAC-JACBSTRANGE85-4,0.415,0.42,0.0174,0.4374,0.4291,-0.83,-1.9,7,False,0.0,1.41,False,False
+PITJAC,No · Brenton Strange: 4+ receptions,no,receptions,Brenton Strange,JAC,KXNFLREC-26DEC14PITJAC-JACBSTRANGE85-4,0.585,0.59,0.0175,0.6075,0.5709,-3.66,-6.02,7,False,0.0,-1.41,False,False
+PITJAC,Josh Cameron: 3+ receptions,yes,receptions,Josh Cameron,JAC,KXNFLREC-26DEC14PITJAC-JACJCAMERON19-3,0.595,0.6,0.0169,0.6169,0.6126,-0.43,-0.69,7,False,0.251,1.76,False,False
+PITJAC,No · Josh Cameron: 3+ receptions,no,receptions,Josh Cameron,JAC,KXNFLREC-26DEC14PITJAC-JACJCAMERON19-3,0.405,0.41,0.0171,0.4271,0.3874,-3.97,-9.29,7,False,0.251,-1.76,False,False
+PITJAC,Travis Hunter: 30+ receiving yards,yes,rec_yds,Travis Hunter,JAC,KXNFLRECYDS-26DEC14PITJAC-JACTHUNTER12-30,0.235,0.24,0.0129,0.2529,0.3255,7.26,28.7,8,False,0.677,9.05,False,False
+PITJAC,No · Travis Hunter: 30+ receiving yards,no,rec_yds,Travis Hunter,JAC,KXNFLRECYDS-26DEC14PITJAC-JACTHUNTER12-30,0.765,0.77,0.0125,0.7825,0.6745,-10.8,-13.8,8,False,0.677,-9.05,False,False
+PITJAC,Nate Boerkircher: 20+ receiving yards,yes,rec_yds,Nate Boerkircher,JAC,KXNFLRECYDS-26DEC14PITJAC-JACNBOERKIRCHER87-20,0.295,0.3,0.0148,0.3148,0.2754,-3.95,-12.54,6,False,0.669,-1.96,False,False
+PITJAC,No · Nate Boerkircher: 20+ receiving yards,no,rec_yds,Nate Boerkircher,JAC,KXNFLRECYDS-26DEC14PITJAC-JACNBOERKIRCHER87-20,0.705,0.71,0.015,0.725,0.7246,-0.04,-0.05,6,False,0.669,1.96,False,True
+PITJAC,Nate Boerkircher: 25+ receiving yards,yes,rec_yds,Nate Boerkircher,JAC,KXNFLRECYDS-26DEC14PITJAC-JACNBOERKIRCHER87-25,0.22,0.23,0.0126,0.2426,0.2054,-3.71,-15.3,6,False,0.887,-1.46,False,False
+PITJAC,No · Nate Boerkircher: 25+ receiving yards,no,rec_yds,Nate Boerkircher,JAC,KXNFLRECYDS-26DEC14PITJAC-JACNBOERKIRCHER87-25,0.78,0.79,0.0117,0.8017,0.7946,-0.71,-0.89,6,False,0.887,1.46,False,True
+PITJAC,Josh Cameron: 60+ receiving yards,yes,rec_yds,Josh Cameron,JAC,KXNFLRECYDS-26DEC14PITJAC-JACJCAMERON19-60,0.24,0.25,0.0133,0.2632,0.2399,-2.33,-8.86,8,False,0.452,-0.01,False,False
+PITJAC,No · Josh Cameron: 60+ receiving yards,no,rec_yds,Josh Cameron,JAC,KXNFLRECYDS-26DEC14PITJAC-JACJCAMERON19-60,0.76,0.77,0.0125,0.7825,0.7601,-2.24,-2.87,8,False,0.452,0.01,False,True
+PITJAC,Travis Hunter: 10+ receiving yards,yes,rec_yds,Travis Hunter,JAC,KXNFLRECYDS-26DEC14PITJAC-JACTHUNTER12-10,0.6,0.61,0.0169,0.6269,0.5691,-5.78,-9.22,8,False,0.389,-3.09,False,False
+PITJAC,No · Travis Hunter: 10+ receiving yards,no,rec_yds,Travis Hunter,JAC,KXNFLRECYDS-26DEC14PITJAC-JACTHUNTER12-10,0.4,0.41,0.0171,0.4271,0.4309,0.38,0.9,8,False,0.389,3.09,False,False
+PITJAC,Jakobi Meyers: 120+ receiving yards,yes,rec_yds,Jakobi Meyers,JAC,KXNFLRECYDS-26DEC14PITJAC-JACJMEYERS3-120,0.055,0.06,0.004,0.064,0.0491,-1.49,-23.3,8,False,0.793,-0.59,False,False
+PITJAC,No · Jakobi Meyers: 120+ receiving yards,no,rec_yds,Jakobi Meyers,JAC,KXNFLRECYDS-26DEC14PITJAC-JACJMEYERS3-120,0.945,0.95,0.004,0.954,0.9509,-0.31,-0.32,8,False,0.793,0.59,False,True
+PITJAC,Jakobi Meyers: 130+ receiving yards,yes,rec_yds,Jakobi Meyers,JAC,KXNFLRECYDS-26DEC14PITJAC-JACJMEYERS3-130,0.035,0.05,0.0034,0.0534,0.0295,-2.39,-44.71,8,False,0.873,-0.55,False,False
+PITJAC,No · Jakobi Meyers: 130+ receiving yards,no,rec_yds,Jakobi Meyers,JAC,KXNFLRECYDS-26DEC14PITJAC-JACJMEYERS3-130,0.965,0.98,0.002,0.982,0.9705,-1.15,-1.17,8,False,0.873,0.55,False,True
+PITJAC,Brenton Strange: 50+ receiving yards,yes,rec_yds,Brenton Strange,JAC,KXNFLRECYDS-26DEC14PITJAC-JACBSTRANGE85-50,0.265,0.27,0.0141,0.2841,0.2564,-2.76,-9.72,8,False,0.381,-0.86,False,False
+PITJAC,No · Brenton Strange: 50+ receiving yards,no,rec_yds,Brenton Strange,JAC,KXNFLRECYDS-26DEC14PITJAC-JACBSTRANGE85-50,0.735,0.74,0.0138,0.7538,0.7436,-1.03,-1.37,8,False,0.381,0.86,False,True
+PITJAC,Brenton Strange: 60+ receiving yards,yes,rec_yds,Brenton Strange,JAC,KXNFLRECYDS-26DEC14PITJAC-JACBSTRANGE85-60,0.17,0.18,0.0104,0.1904,0.165,-2.53,-13.31,8,False,0.562,-0.5,False,False
+PITJAC,No · Brenton Strange: 60+ receiving yards,no,rec_yds,Brenton Strange,JAC,KXNFLRECYDS-26DEC14PITJAC-JACBSTRANGE85-60,0.83,0.84,0.01,0.85,0.835,-1.5,-1.77,8,False,0.562,0.5,False,True
+PITJAC,Germie Bernard: 15+ receiving yards,yes,rec_yds,Germie Bernard,PIT,KXNFLRECYDS-26DEC14PITJAC-PITGBERNARD17-15,0.615,0.62,0.0169,0.6369,0.5976,-3.93,-6.17,8,False,0.28,-1.74,False,False
+PITJAC,No · Germie Bernard: 15+ receiving yards,no,rec_yds,Germie Bernard,PIT,KXNFLRECYDS-26DEC14PITJAC-PITGBERNARD17-15,0.385,0.39,0.0168,0.4068,0.4024,-0.44,-1.08,8,False,0.28,1.74,False,False
+PITJAC,Darnell Washington: 25+ receiving yards,yes,rec_yds,Darnell Washington,PIT,KXNFLRECYDS-26DEC14PITJAC-PITDWASHINGTON80-25,0.26,0.27,0.0141,0.2841,0.2723,-1.17,-4.13,8,False,0.636,1.23,False,False
+PITJAC,No · Darnell Washington: 25+ receiving yards,no,rec_yds,Darnell Washington,PIT,KXNFLRECYDS-26DEC14PITJAC-PITDWASHINGTON80-25,0.74,0.75,0.0138,0.7638,0.7277,-3.62,-4.74,8,False,0.636,-1.23,False,False
+PITJAC,Brenton Strange: 30+ receiving yards,yes,rec_yds,Brenton Strange,JAC,KXNFLRECYDS-26DEC14PITJAC-JACBSTRANGE85-30,0.555,0.56,0.0176,0.5776,0.5626,-1.5,-2.6,8,False,0.123,0.76,False,False
+PITJAC,No · Brenton Strange: 30+ receiving yards,no,rec_yds,Brenton Strange,JAC,KXNFLRECYDS-26DEC14PITJAC-JACBSTRANGE85-30,0.445,0.45,0.0177,0.4677,0.4374,-3.04,-6.49,8,False,0.123,-0.76,False,False
+PITJAC,Jakobi Meyers: 30+ receiving yards,yes,rec_yds,Jakobi Meyers,JAC,KXNFLRECYDS-26DEC14PITJAC-JACJMEYERS3-30,0.765,0.77,0.0125,0.7825,0.7832,0.07,0.09,8,False,0.58,1.82,False,True
+PITJAC,No · Jakobi Meyers: 30+ receiving yards,no,rec_yds,Jakobi Meyers,JAC,KXNFLRECYDS-26DEC14PITJAC-JACJMEYERS3-30,0.235,0.24,0.0129,0.2529,0.2168,-3.61,-14.27,8,False,0.58,-1.82,False,False
+PITJAC,Darnell Washington: 10+ receiving yards,yes,rec_yds,Darnell Washington,PIT,KXNFLRECYDS-26DEC14PITJAC-PITDWASHINGTON80-10,0.555,0.56,0.0176,0.5776,0.5706,-0.71,-1.22,8,False,0.251,1.56,False,False
+PITJAC,No · Darnell Washington: 10+ receiving yards,no,rec_yds,Darnell Washington,PIT,KXNFLRECYDS-26DEC14PITJAC-PITDWASHINGTON80-10,0.445,0.45,0.0177,0.4677,0.4294,-3.83,-8.19,8,False,0.251,-1.56,False,False
+PITJAC,Pat Freiermuth: 20+ receiving yards,yes,rec_yds,Pat Freiermuth,PIT,KXNFLRECYDS-26DEC14PITJAC-PITPFREIERMUTH88-20,0.52,0.53,0.0178,0.5478,0.5265,-2.13,-3.88,8,False,0.048,0.65,False,False
+PITJAC,No · Pat Freiermuth: 20+ receiving yards,no,rec_yds,Pat Freiermuth,PIT,KXNFLRECYDS-26DEC14PITJAC-PITPFREIERMUTH88-20,0.48,0.49,0.0175,0.5075,0.4735,-3.4,-6.7,8,False,0.048,-0.65,False,False
+PITJAC,Brenton Strange: 70+ receiving yards,yes,rec_yds,Brenton Strange,JAC,KXNFLRECYDS-26DEC14PITJAC-JACBSTRANGE85-70,0.105,0.12,0.0075,0.1275,0.0989,-2.86,-22.41,8,False,0.715,-0.61,False,False
+PITJAC,No · Brenton Strange: 70+ receiving yards,no,rec_yds,Brenton Strange,JAC,KXNFLRECYDS-26DEC14PITJAC-JACBSTRANGE85-70,0.895,0.91,0.006,0.916,0.9011,-1.49,-1.63,8,False,0.715,0.61,False,True
+PITJAC,Darnell Washington: 15+ receiving yards,yes,rec_yds,Darnell Washington,PIT,KXNFLRECYDS-26DEC14PITJAC-PITDWASHINGTON80-15,0.455,0.46,0.0176,0.4776,0.4519,-2.57,-5.38,8,False,0.138,-0.31,False,False
+PITJAC,No · Darnell Washington: 15+ receiving yards,no,rec_yds,Darnell Washington,PIT,KXNFLRECYDS-26DEC14PITJAC-PITDWASHINGTON80-15,0.545,0.55,0.0178,0.5678,0.5481,-1.97,-3.47,8,False,0.138,0.31,False,False
+PITJAC,Pat Freiermuth: 30+ receiving yards,yes,rec_yds,Pat Freiermuth,PIT,KXNFLRECYDS-26DEC14PITJAC-PITPFREIERMUTH88-30,0.325,0.33,0.0157,0.3457,0.3519,0.63,1.81,8,False,0.35,2.69,False,False
+PITJAC,No · Pat Freiermuth: 30+ receiving yards,no,rec_yds,Pat Freiermuth,PIT,KXNFLRECYDS-26DEC14PITJAC-PITPFREIERMUTH88-30,0.675,0.68,0.0157,0.6957,0.6481,-4.76,-6.85,8,False,0.35,-2.69,False,False
+PITJAC,Germie Bernard: 40+ receiving yards,yes,rec_yds,Germie Bernard,PIT,KXNFLRECYDS-26DEC14PITJAC-PITGBERNARD17-40,0.215,0.22,0.0122,0.2322,0.2294,-0.28,-1.21,8,False,0.681,1.44,False,False
+PITJAC,No · Germie Bernard: 40+ receiving yards,no,rec_yds,Germie Bernard,PIT,KXNFLRECYDS-26DEC14PITJAC-PITGBERNARD17-40,0.785,0.79,0.0117,0.8017,0.7706,-3.11,-3.88,8,False,0.681,-1.44,False,False
+PITJAC,Germie Bernard: 10+ receiving yards,yes,rec_yds,Germie Bernard,PIT,KXNFLRECYDS-26DEC14PITJAC-PITGBERNARD17-10,0.705,0.71,0.015,0.725,0.7073,-1.77,-2.44,8,False,0.669,0.23,False,True
+PITJAC,No · Germie Bernard: 10+ receiving yards,no,rec_yds,Germie Bernard,PIT,KXNFLRECYDS-26DEC14PITJAC-PITGBERNARD17-10,0.295,0.3,0.0148,0.3148,0.2927,-2.21,-7.03,8,False,0.669,-0.23,False,False
+PITJAC,Germie Bernard: 20+ receiving yards,yes,rec_yds,Germie Bernard,PIT,KXNFLRECYDS-26DEC14PITJAC-PITGBERNARD17-20,0.515,0.52,0.0179,0.5379,0.5052,-3.27,-6.07,8,False,0.0,-0.98,False,False
+PITJAC,No · Germie Bernard: 20+ receiving yards,no,rec_yds,Germie Bernard,PIT,KXNFLRECYDS-26DEC14PITJAC-PITGBERNARD17-20,0.485,0.49,0.0175,0.5075,0.4948,-1.27,-2.51,8,False,0.0,0.98,False,False
+PITJAC,Germie Bernard: 25+ receiving yards,yes,rec_yds,Germie Bernard,PIT,KXNFLRECYDS-26DEC14PITJAC-PITGBERNARD17-25,0.425,0.43,0.0174,0.4474,0.4246,-2.28,-5.09,8,False,0.218,-0.04,False,False
+PITJAC,No · Germie Bernard: 25+ receiving yards,no,rec_yds,Germie Bernard,PIT,KXNFLRECYDS-26DEC14PITJAC-PITGBERNARD17-25,0.575,0.58,0.0171,0.5971,0.5754,-2.17,-3.63,8,False,0.218,0.04,False,False
+PITJAC,Germie Bernard: 30+ receiving yards,yes,rec_yds,Germie Bernard,PIT,KXNFLRECYDS-26DEC14PITJAC-PITGBERNARD17-30,0.345,0.35,0.0161,0.3661,0.3517,-1.44,-3.92,8,False,0.397,0.67,False,False
+PITJAC,No · Germie Bernard: 30+ receiving yards,no,rec_yds,Germie Bernard,PIT,KXNFLRECYDS-26DEC14PITJAC-PITGBERNARD17-30,0.655,0.66,0.016,0.676,0.6483,-2.77,-4.1,8,False,0.397,-0.67,False,False
+PITJAC,Pat Freiermuth: 10+ receiving yards,yes,rec_yds,Pat Freiermuth,PIT,KXNFLRECYDS-26DEC14PITJAC-PITPFREIERMUTH88-10,0.72,0.73,0.0138,0.7438,0.7457,0.19,0.25,8,False,0.717,2.57,False,True
+PITJAC,No · Pat Freiermuth: 10+ receiving yards,no,rec_yds,Pat Freiermuth,PIT,KXNFLRECYDS-26DEC14PITJAC-PITPFREIERMUTH88-10,0.28,0.29,0.0147,0.3047,0.2543,-5.04,-16.55,8,False,0.717,-2.57,False,False
+PITJAC,Pat Freiermuth: 15+ receiving yards,yes,rec_yds,Pat Freiermuth,PIT,KXNFLRECYDS-26DEC14PITJAC-PITPFREIERMUTH88-15,0.61,0.62,0.0169,0.6369,0.6453,0.84,1.33,8,False,0.327,3.53,False,True
+PITJAC,No · Pat Freiermuth: 15+ receiving yards,no,rec_yds,Pat Freiermuth,PIT,KXNFLRECYDS-26DEC14PITJAC-PITPFREIERMUTH88-15,0.39,0.4,0.0168,0.4168,0.3547,-6.21,-14.9,8,False,0.327,-3.53,False,False
+PITJAC,Pat Freiermuth: 25+ receiving yards,yes,rec_yds,Pat Freiermuth,PIT,KXNFLRECYDS-26DEC14PITJAC-PITPFREIERMUTH88-25,0.41,0.42,0.0174,0.4374,0.4308,-0.65,-1.5,8,False,0.171,2.08,False,False
+PITJAC,No · Pat Freiermuth: 25+ receiving yards,no,rec_yds,Pat Freiermuth,PIT,KXNFLRECYDS-26DEC14PITJAC-PITPFREIERMUTH88-25,0.59,0.6,0.0169,0.6169,0.5692,-4.77,-7.74,8,False,0.171,-2.08,False,False
+PITJAC,Pat Freiermuth: 40+ receiving yards,yes,rec_yds,Pat Freiermuth,PIT,KXNFLRECYDS-26DEC14PITJAC-PITPFREIERMUTH88-40,0.195,0.2,0.0112,0.2112,0.2198,0.86,4.06,8,False,0.633,2.48,False,False
+PITJAC,No · Pat Freiermuth: 40+ receiving yards,no,rec_yds,Pat Freiermuth,PIT,KXNFLRECYDS-26DEC14PITJAC-PITPFREIERMUTH88-40,0.805,0.81,0.0108,0.8208,0.7802,-4.06,-4.95,8,False,0.633,-2.48,False,False
+PITJAC,Pat Freiermuth: 50+ receiving yards,yes,rec_yds,Pat Freiermuth,PIT,KXNFLRECYDS-26DEC14PITJAC-PITPFREIERMUTH88-50,0.115,0.12,0.0075,0.1275,0.1299,0.24,1.91,6,False,0.854,1.49,False,False
+PITJAC,No · Pat Freiermuth: 50+ receiving yards,no,rec_yds,Pat Freiermuth,PIT,KXNFLRECYDS-26DEC14PITJAC-PITPFREIERMUTH88-50,0.885,0.89,0.0073,0.8973,0.8701,-2.72,-3.03,6,False,0.854,-1.49,False,False
+PITJAC,DK Metcalf: 15+ receiving yards,yes,rec_yds,DK Metcalf,PIT,KXNFLRECYDS-26DEC14PITJAC-PITDMETCALF4-15,0.82,0.83,0.01,0.84,0.84,0.0,0.0,8,False,1.009,2.0,False,True
+PITJAC,No · DK Metcalf: 15+ receiving yards,no,rec_yds,DK Metcalf,PIT,KXNFLRECYDS-26DEC14PITJAC-PITDMETCALF4-15,0.18,0.19,0.011,0.201,0.16,-4.1,-20.39,8,False,1.009,-2.0,False,False
+PITJAC,DK Metcalf: 20+ receiving yards,yes,rec_yds,DK Metcalf,PIT,KXNFLRECYDS-26DEC14PITJAC-PITDMETCALF4-20,0.765,0.78,0.0125,0.7925,0.7843,-0.82,-1.03,8,False,0.729,1.93,False,True
+PITJAC,No · DK Metcalf: 20+ receiving yards,no,rec_yds,DK Metcalf,PIT,KXNFLRECYDS-26DEC14PITJAC-PITDMETCALF4-20,0.235,0.25,0.0133,0.2632,0.2157,-4.76,-18.07,8,False,0.729,-1.93,False,False
+PITJAC,DK Metcalf: 25+ receiving yards,yes,rec_yds,DK Metcalf,PIT,KXNFLRECYDS-26DEC14PITJAC-PITDMETCALF4-25,0.71,0.72,0.0146,0.7346,0.7177,-1.69,-2.3,8,False,0.511,0.77,False,True
+PITJAC,No · DK Metcalf: 25+ receiving yards,no,rec_yds,DK Metcalf,PIT,KXNFLRECYDS-26DEC14PITJAC-PITDMETCALF4-25,0.29,0.3,0.0148,0.3148,0.2823,-3.26,-10.35,8,False,0.511,-0.77,False,False
+PITJAC,DK Metcalf: 30+ receiving yards,yes,rec_yds,DK Metcalf,PIT,KXNFLRECYDS-26DEC14PITJAC-PITDMETCALF4-30,0.645,0.65,0.016,0.666,0.6557,-1.03,-1.55,8,False,0.332,1.07,False,True
+PITJAC,No · DK Metcalf: 30+ receiving yards,no,rec_yds,DK Metcalf,PIT,KXNFLRECYDS-26DEC14PITJAC-PITDMETCALF4-30,0.355,0.36,0.0163,0.3763,0.3443,-3.2,-8.5,8,False,0.332,-1.07,False,False
+PITJAC,DK Metcalf: 40+ receiving yards,yes,rec_yds,DK Metcalf,PIT,KXNFLRECYDS-26DEC14PITJAC-PITDMETCALF4-40,0.52,0.53,0.0178,0.5478,0.5231,-2.47,-4.5,8,False,0.048,0.31,False,False
+PITJAC,No · DK Metcalf: 40+ receiving yards,no,rec_yds,DK Metcalf,PIT,KXNFLRECYDS-26DEC14PITJAC-PITDMETCALF4-40,0.48,0.49,0.0175,0.5075,0.4769,-3.06,-6.03,8,False,0.048,-0.31,False,False
+PITJAC,DK Metcalf: 50+ receiving yards,yes,rec_yds,DK Metcalf,PIT,KXNFLRECYDS-26DEC14PITJAC-PITDMETCALF4-50,0.385,0.39,0.0168,0.4068,0.3989,-0.79,-1.93,8,False,0.172,1.39,False,False
+PITJAC,No · DK Metcalf: 50+ receiving yards,no,rec_yds,DK Metcalf,PIT,KXNFLRECYDS-26DEC14PITJAC-PITDMETCALF4-50,0.615,0.62,0.0169,0.6369,0.6011,-3.58,-5.62,8,False,0.172,-1.39,False,False
+PITJAC,DK Metcalf: 80+ receiving yards,yes,rec_yds,DK Metcalf,PIT,KXNFLRECYDS-26DEC14PITJAC-PITDMETCALF4-80,0.145,0.15,0.0089,0.1589,0.1539,-0.5,-3.17,8,False,0.639,0.89,False,False
+PITJAC,No · DK Metcalf: 80+ receiving yards,no,rec_yds,DK Metcalf,PIT,KXNFLRECYDS-26DEC14PITJAC-PITDMETCALF4-80,0.855,0.86,0.0091,0.8691,0.8461,-2.3,-2.65,8,False,0.639,-0.89,False,False
+PITJAC,DK Metcalf: 100+ receiving yards,yes,rec_yds,DK Metcalf,PIT,KXNFLRECYDS-26DEC14PITJAC-PITDMETCALF4-100,0.055,0.07,0.0046,0.0746,0.0699,-0.47,-6.26,8,False,0.861,1.49,False,False
+PITJAC,No · DK Metcalf: 100+ receiving yards,no,rec_yds,DK Metcalf,PIT,KXNFLRECYDS-26DEC14PITJAC-PITDMETCALF4-100,0.945,0.96,0.003,0.963,0.9301,-3.29,-3.42,8,False,0.861,-1.49,False,False
+PITJAC,DK Metcalf: 110+ receiving yards,yes,rec_yds,DK Metcalf,PIT,KXNFLRECYDS-26DEC14PITJAC-PITDMETCALF4-110,0.045,0.05,0.0034,0.0534,0.0342,-1.91,-35.89,2,False,0.956,-1.08,False,False
+PITJAC,No · DK Metcalf: 110+ receiving yards,no,rec_yds,DK Metcalf,PIT,KXNFLRECYDS-26DEC14PITJAC-PITDMETCALF4-110,0.955,0.96,0.003,0.963,0.9658,0.28,0.29,2,False,0.956,1.08,False,True
+PITJAC,Darnell Washington: 20+ receiving yards,yes,rec_yds,Darnell Washington,PIT,KXNFLRECYDS-26DEC14PITJAC-PITDWASHINGTON80-20,0.355,0.36,0.0163,0.3763,0.3577,-1.86,-4.93,8,False,0.418,0.27,False,False
+PITJAC,No · Darnell Washington: 20+ receiving yards,no,rec_yds,Darnell Washington,PIT,KXNFLRECYDS-26DEC14PITJAC-PITDWASHINGTON80-20,0.645,0.65,0.016,0.666,0.6423,-2.37,-3.56,8,False,0.418,-0.27,False,False
+PITJAC,Travis Hunter: 15+ receiving yards,yes,rec_yds,Travis Hunter,JAC,KXNFLRECYDS-26DEC14PITJAC-JACTHUNTER12-15,0.495,0.5,0.0175,0.5175,0.5035,-1.4,-2.7,8,False,0.0,0.85,False,False
+PITJAC,No · Travis Hunter: 15+ receiving yards,no,rec_yds,Travis Hunter,JAC,KXNFLRECYDS-26DEC14PITJAC-JACTHUNTER12-15,0.505,0.51,0.0179,0.5279,0.4965,-3.14,-5.95,8,False,0.0,-0.85,False,False
+PITJAC,Michael Pittman Jr.: 30+ receiving yards,yes,rec_yds,Michael Pittman Jr.,PIT,KXNFLRECYDS-26DEC14PITJAC-PITMPITTMAN11-30,0.215,0.22,0.0122,0.2322,0.348,11.58,49.88,8,False,0.815,13.3,False,False
+PITJAC,No · Michael Pittman Jr.: 30+ receiving yards,no,rec_yds,Michael Pittman Jr.,PIT,KXNFLRECYDS-26DEC14PITJAC-PITMPITTMAN11-30,0.785,0.79,0.0117,0.8017,0.652,-14.97,-18.68,8,False,0.815,-13.3,False,False
+PITJAC,Michael Pittman Jr.: 15+ receiving yards,yes,rec_yds,Michael Pittman Jr.,PIT,KXNFLRECYDS-26DEC14PITJAC-PITMPITTMAN11-15,0.455,0.46,0.0176,0.4776,0.4797,0.2,0.43,8,False,0.138,2.47,False,False
+PITJAC,No · Michael Pittman Jr.: 15+ receiving yards,no,rec_yds,Michael Pittman Jr.,PIT,KXNFLRECYDS-26DEC14PITJAC-PITMPITTMAN11-15,0.545,0.55,0.0178,0.5678,0.5203,-4.74,-8.35,8,False,0.138,-2.47,False,False
+PITJAC,Michael Pittman Jr.: 10+ receiving yards,yes,rec_yds,Michael Pittman Jr.,PIT,KXNFLRECYDS-26DEC14PITJAC-PITMPITTMAN11-10,0.585,0.59,0.0175,0.6075,0.5277,-7.98,-13.14,8,False,0.251,-5.73,False,False
+PITJAC,No · Michael Pittman Jr.: 10+ receiving yards,no,rec_yds,Michael Pittman Jr.,PIT,KXNFLRECYDS-26DEC14PITJAC-PITMPITTMAN11-10,0.415,0.42,0.0174,0.4374,0.4723,3.49,7.99,8,False,0.251,5.73,False,False
+PITJAC,Michael Pittman Jr.: 25+ receiving yards,yes,rec_yds,Michael Pittman Jr.,PIT,KXNFLRECYDS-26DEC14PITJAC-PITMPITTMAN11-25,0.265,0.27,0.0141,0.2841,0.3879,10.38,36.55,8,False,0.636,12.29,False,False
+PITJAC,No · Michael Pittman Jr.: 25+ receiving yards,no,rec_yds,Michael Pittman Jr.,PIT,KXNFLRECYDS-26DEC14PITJAC-PITMPITTMAN11-25,0.735,0.74,0.0138,0.7538,0.6121,-14.17,-18.8,8,False,0.636,-12.29,False,False
+PITJAC,Michael Pittman Jr.: 20+ receiving yards,yes,rec_yds,Michael Pittman Jr.,PIT,KXNFLRECYDS-26DEC14PITJAC-PITMPITTMAN11-20,0.345,0.35,0.0161,0.3661,0.4356,6.95,18.99,8,False,0.418,9.06,False,False
+PITJAC,No · Michael Pittman Jr.: 20+ receiving yards,no,rec_yds,Michael Pittman Jr.,PIT,KXNFLRECYDS-26DEC14PITJAC-PITMPITTMAN11-20,0.655,0.66,0.016,0.676,0.5644,-11.16,-16.51,8,False,0.418,-9.06,False,False
+PITJAC,DK Metcalf: 60+ receiving yards,yes,rec_yds,DK Metcalf,PIT,KXNFLRECYDS-26DEC14PITJAC-PITDMETCALF4-60,0.285,0.3,0.0148,0.3148,0.2987,-1.62,-5.14,8,False,0.353,1.37,False,False
+PITJAC,No · DK Metcalf: 60+ receiving yards,no,rec_yds,DK Metcalf,PIT,KXNFLRECYDS-26DEC14PITJAC-PITDMETCALF4-60,0.715,0.73,0.0138,0.7438,0.7013,-4.25,-5.71,8,False,0.353,-1.37,False,False
+PITJAC,Nate Boerkircher: 15+ receiving yards,yes,rec_yds,Nate Boerkircher,JAC,KXNFLRECYDS-26DEC14PITJAC-JACNBOERKIRCHER87-15,0.385,0.39,0.0168,0.4068,0.3864,-2.04,-5.02,6,False,0.389,0.14,False,False
+PITJAC,No · Nate Boerkircher: 15+ receiving yards,no,rec_yds,Nate Boerkircher,JAC,KXNFLRECYDS-26DEC14PITJAC-JACNBOERKIRCHER87-15,0.615,0.62,0.0169,0.6369,0.6136,-2.33,-3.65,6,False,0.389,-0.14,False,False
+PITJAC,Nate Boerkircher: 10+ receiving yards,yes,rec_yds,Nate Boerkircher,JAC,KXNFLRECYDS-26DEC14PITJAC-JACNBOERKIRCHER87-10,0.485,0.49,0.0175,0.5075,0.5114,0.39,0.78,6,False,0.091,2.64,False,False
+PITJAC,No · Nate Boerkircher: 10+ receiving yards,no,rec_yds,Nate Boerkircher,JAC,KXNFLRECYDS-26DEC14PITJAC-JACNBOERKIRCHER87-10,0.515,0.52,0.0179,0.5379,0.4886,-4.93,-9.17,6,False,0.091,-2.64,False,False
+PITJAC,Josh Cameron: 10+ receiving yards,yes,rec_yds,Josh Cameron,JAC,KXNFLRECYDS-26DEC14PITJAC-JACJCAMERON19-10,0.865,0.87,0.0082,0.8782,0.8665,-1.17,-1.34,8,False,1.299,0.15,False,True
+PITJAC,No · Josh Cameron: 10+ receiving yards,no,rec_yds,Josh Cameron,JAC,KXNFLRECYDS-26DEC14PITJAC-JACJCAMERON19-10,0.135,0.14,0.0085,0.1485,0.1335,-1.49,-10.04,8,False,1.299,-0.15,False,False
+PITJAC,Josh Cameron: 15+ receiving yards,yes,rec_yds,Josh Cameron,JAC,KXNFLRECYDS-26DEC14PITJAC-JACJCAMERON19-15,0.8,0.81,0.0108,0.8208,0.811,-0.98,-1.2,8,False,0.91,1.1,False,True
+PITJAC,No · Josh Cameron: 15+ receiving yards,no,rec_yds,Josh Cameron,JAC,KXNFLRECYDS-26DEC14PITJAC-JACJCAMERON19-15,0.2,0.21,0.0117,0.2217,0.189,-3.27,-14.75,8,False,0.91,-1.1,False,False
+PITJAC,Josh Cameron: 40+ receiving yards,yes,rec_yds,Josh Cameron,JAC,KXNFLRECYDS-26DEC14PITJAC-JACJCAMERON19-40,0.485,0.49,0.0175,0.5075,0.4668,-4.07,-8.02,8,False,0.051,-1.82,False,False
+PITJAC,No · Josh Cameron: 40+ receiving yards,no,rec_yds,Josh Cameron,JAC,KXNFLRECYDS-26DEC14PITJAC-JACJCAMERON19-40,0.515,0.52,0.0179,0.5379,0.5332,-0.47,-0.88,8,False,0.051,1.82,False,False
+PITJAC,Josh Cameron: 30+ receiving yards,yes,rec_yds,Josh Cameron,JAC,KXNFLRECYDS-26DEC14PITJAC-JACJCAMERON19-30,0.595,0.6,0.0169,0.6169,0.5996,-1.73,-2.81,8,False,0.233,0.46,False,False
+PITJAC,No · Josh Cameron: 30+ receiving yards,no,rec_yds,Josh Cameron,JAC,KXNFLRECYDS-26DEC14PITJAC-JACJCAMERON19-30,0.405,0.41,0.0171,0.4271,0.4004,-2.66,-6.24,8,False,0.233,-0.46,False,False
+PITJAC,Josh Cameron: 25+ receiving yards,yes,rec_yds,Josh Cameron,JAC,KXNFLRECYDS-26DEC14PITJAC-JACJCAMERON19-25,0.66,0.67,0.0157,0.6857,0.6817,-0.4,-0.59,8,False,0.412,2.17,False,True
+PITJAC,No · Josh Cameron: 25+ receiving yards,no,rec_yds,Josh Cameron,JAC,KXNFLRECYDS-26DEC14PITJAC-JACJCAMERON19-25,0.34,0.35,0.0161,0.3661,0.3183,-4.77,-13.04,8,False,0.412,-2.17,False,False
+PITJAC,Josh Cameron: 70+ receiving yards,yes,rec_yds,Josh Cameron,JAC,KXNFLRECYDS-26DEC14PITJAC-JACJCAMERON19-70,0.165,0.18,0.0104,0.1904,0.1614,-2.9,-15.21,8,False,0.605,-0.36,False,False
+PITJAC,No · Josh Cameron: 70+ receiving yards,no,rec_yds,Josh Cameron,JAC,KXNFLRECYDS-26DEC14PITJAC-JACJCAMERON19-70,0.835,0.85,0.0091,0.8591,0.8386,-2.05,-2.39,8,False,0.605,0.36,False,True
+PITJAC,Josh Cameron: 80+ receiving yards,yes,rec_yds,Josh Cameron,JAC,KXNFLRECYDS-26DEC14PITJAC-JACJCAMERON19-80,0.13,0.14,0.0085,0.1485,0.1034,-4.51,-30.36,8,False,0.738,-2.66,False,False
+PITJAC,No · Josh Cameron: 80+ receiving yards,no,rec_yds,Josh Cameron,JAC,KXNFLRECYDS-26DEC14PITJAC-JACJCAMERON19-80,0.87,0.88,0.0082,0.8882,0.8966,0.84,0.95,8,False,0.738,2.66,False,True
+PITJAC,Josh Cameron: 90+ receiving yards,yes,rec_yds,Josh Cameron,JAC,KXNFLRECYDS-26DEC14PITJAC-JACJCAMERON19-90,0.075,0.08,0.0052,0.0852,0.0676,-1.76,-20.67,8,False,0.855,-0.74,False,False
+PITJAC,No · Josh Cameron: 90+ receiving yards,no,rec_yds,Josh Cameron,JAC,KXNFLRECYDS-26DEC14PITJAC-JACJCAMERON19-90,0.925,0.93,0.005,0.935,0.9324,-0.26,-0.28,8,False,0.855,0.74,False,True
+PITJAC,Travis Hunter: 25+ receiving yards,yes,rec_yds,Travis Hunter,JAC,KXNFLRECYDS-26DEC14PITJAC-JACTHUNTER12-25,0.305,0.31,0.015,0.325,0.3808,5.58,17.18,8,False,0.498,7.58,False,False
+PITJAC,No · Travis Hunter: 25+ receiving yards,no,rec_yds,Travis Hunter,JAC,KXNFLRECYDS-26DEC14PITJAC-JACTHUNTER12-25,0.695,0.7,0.015,0.715,0.6192,-9.58,-13.4,8,False,0.498,-7.58,False,False
+PITJAC,Jakobi Meyers: 20+ receiving yards,yes,rec_yds,Jakobi Meyers,JAC,KXNFLRECYDS-26DEC14PITJAC-JACJMEYERS3-20,0.865,0.87,0.0082,0.8782,0.8819,0.37,0.42,8,False,0.978,1.69,False,True
+PITJAC,No · Jakobi Meyers: 20+ receiving yards,no,rec_yds,Jakobi Meyers,JAC,KXNFLRECYDS-26DEC14PITJAC-JACJMEYERS3-20,0.135,0.14,0.0085,0.1485,0.1181,-3.03,-20.42,8,False,0.978,-1.69,False,False
+PITJAC,Jakobi Meyers: 25+ receiving yards,yes,rec_yds,Jakobi Meyers,JAC,KXNFLRECYDS-26DEC14PITJAC-JACJMEYERS3-25,0.82,0.83,0.01,0.84,0.8389,-0.11,-0.13,8,False,0.76,1.89,False,True
+PITJAC,No · Jakobi Meyers: 25+ receiving yards,no,rec_yds,Jakobi Meyers,JAC,KXNFLRECYDS-26DEC14PITJAC-JACJMEYERS3-25,0.18,0.19,0.011,0.201,0.1611,-3.99,-19.86,8,False,0.76,-1.89,False,False
+PITJAC,Jakobi Meyers: 50+ receiving yards,yes,rec_yds,Jakobi Meyers,JAC,KXNFLRECYDS-26DEC14PITJAC-JACJMEYERS3-50,0.565,0.57,0.0176,0.5876,0.5498,-3.79,-6.44,8,False,0.076,-1.52,False,False
+PITJAC,No · Jakobi Meyers: 50+ receiving yards,no,rec_yds,Jakobi Meyers,JAC,KXNFLRECYDS-26DEC14PITJAC-JACJMEYERS3-50,0.435,0.44,0.0173,0.4573,0.4502,-0.71,-1.54,8,False,0.076,1.52,False,False
+PITJAC,Jakobi Meyers: 40+ receiving yards,yes,rec_yds,Jakobi Meyers,JAC,KXNFLRECYDS-26DEC14PITJAC-JACJMEYERS3-40,0.655,0.66,0.016,0.676,0.6757,-0.03,-0.05,8,False,0.297,2.07,False,True
+PITJAC,No · Jakobi Meyers: 40+ receiving yards,no,rec_yds,Jakobi Meyers,JAC,KXNFLRECYDS-26DEC14PITJAC-JACJMEYERS3-40,0.345,0.35,0.0161,0.3661,0.3243,-4.17,-11.4,8,False,0.297,-2.07,False,False
+PITJAC,Jakobi Meyers: 80+ receiving yards,yes,rec_yds,Jakobi Meyers,JAC,KXNFLRECYDS-26DEC14PITJAC-JACJMEYERS3-80,0.24,0.25,0.0133,0.2632,0.2484,-1.49,-5.65,8,False,0.39,0.84,False,False
+PITJAC,No · Jakobi Meyers: 80+ receiving yards,no,rec_yds,Jakobi Meyers,JAC,KXNFLRECYDS-26DEC14PITJAC-JACJMEYERS3-80,0.76,0.77,0.0125,0.7825,0.7516,-3.09,-3.95,8,False,0.39,-0.84,False,False
+PITJAC,Jakobi Meyers: 110+ receiving yards,yes,rec_yds,Jakobi Meyers,JAC,KXNFLRECYDS-26DEC14PITJAC-JACJMEYERS3-110,0.08,0.09,0.0058,0.0958,0.0904,-0.54,-5.63,8,False,0.707,1.04,False,False
+PITJAC,No · Jakobi Meyers: 110+ receiving yards,no,rec_yds,Jakobi Meyers,JAC,KXNFLRECYDS-26DEC14PITJAC-JACJMEYERS3-110,0.92,0.93,0.005,0.935,0.9096,-2.54,-2.71,8,False,0.707,-1.04,False,False
+PITJAC,Jakobi Meyers: 100+ receiving yards,yes,rec_yds,Jakobi Meyers,JAC,KXNFLRECYDS-26DEC14PITJAC-JACJMEYERS3-100,0.135,0.14,0.0085,0.1485,0.1329,-1.55,-10.47,8,False,0.612,-0.21,False,False
+PITJAC,No · Jakobi Meyers: 100+ receiving yards,no,rec_yds,Jakobi Meyers,JAC,KXNFLRECYDS-26DEC14PITJAC-JACJMEYERS3-100,0.865,0.87,0.0082,0.8782,0.8671,-1.11,-1.26,8,False,0.612,0.21,False,True
+PITJAC,Jakobi Meyers: 90+ receiving yards,yes,rec_yds,Jakobi Meyers,JAC,KXNFLRECYDS-26DEC14PITJAC-JACJMEYERS3-90,0.165,0.18,0.0104,0.1904,0.1838,-0.66,-3.46,8,False,0.507,1.88,False,False
+PITJAC,No · Jakobi Meyers: 90+ receiving yards,no,rec_yds,Jakobi Meyers,JAC,KXNFLRECYDS-26DEC14PITJAC-JACJMEYERS3-90,0.835,0.85,0.0091,0.8591,0.8162,-4.29,-4.99,8,False,0.507,-1.88,False,False
+PITJAC,Brenton Strange: 10+ receiving yards,yes,rec_yds,Brenton Strange,JAC,KXNFLRECYDS-26DEC14PITJAC-JACBSTRANGE85-10,0.86,0.87,0.0082,0.8782,0.888,0.98,1.12,8,False,1.19,2.8,False,True
+PITJAC,No · Brenton Strange: 10+ receiving yards,no,rec_yds,Brenton Strange,JAC,KXNFLRECYDS-26DEC14PITJAC-JACBSTRANGE85-10,0.14,0.15,0.0089,0.1589,0.112,-4.69,-29.54,8,False,1.19,-2.8,False,False
+PITJAC,Brenton Strange: 25+ receiving yards,yes,rec_yds,Brenton Strange,JAC,KXNFLRECYDS-26DEC14PITJAC-JACBSTRANGE85-25,0.63,0.64,0.0167,0.6567,0.6508,-0.58,-0.89,8,False,0.302,2.08,False,True
+PITJAC,No · Brenton Strange: 25+ receiving yards,no,rec_yds,Brenton Strange,JAC,KXNFLRECYDS-26DEC14PITJAC-JACBSTRANGE85-25,0.37,0.38,0.0165,0.3965,0.3492,-4.74,-11.94,8,False,0.302,-2.08,False,False
+PITJAC,Brenton Strange: 20+ receiving yards,yes,rec_yds,Brenton Strange,JAC,KXNFLRECYDS-26DEC14PITJAC-JACBSTRANGE85-20,0.715,0.72,0.0146,0.7346,0.736,0.14,0.19,8,False,0.521,2.1,False,True
+PITJAC,No · Brenton Strange: 20+ receiving yards,no,rec_yds,Brenton Strange,JAC,KXNFLRECYDS-26DEC14PITJAC-JACBSTRANGE85-20,0.285,0.29,0.0147,0.3047,0.264,-4.07,-13.35,8,False,0.521,-2.1,False,False
+PITJAC,Brenton Strange: 80+ receiving yards,yes,rec_yds,Brenton Strange,JAC,KXNFLRECYDS-26DEC14PITJAC-JACBSTRANGE85-80,0.065,0.07,0.0046,0.0746,0.0552,-1.93,-25.92,8,False,0.847,-0.98,False,False
+PITJAC,No · Brenton Strange: 80+ receiving yards,no,rec_yds,Brenton Strange,JAC,KXNFLRECYDS-26DEC14PITJAC-JACBSTRANGE85-80,0.935,0.94,0.004,0.944,0.9448,0.08,0.08,8,False,0.847,0.98,False,True
+PITJAC,Brian Thomas Jr.: 10+ receiving yards,yes,rec_yds,Brian Thomas Jr.,JAC,KXNFLRECYDS-26DEC14PITJAC-JACBTHOMAS7-10,0.61,0.62,0.0169,0.6369,0.6396,0.27,0.42,8,False,0.452,2.96,False,True
+PITJAC,No · Brian Thomas Jr.: 10+ receiving yards,no,rec_yds,Brian Thomas Jr.,JAC,KXNFLRECYDS-26DEC14PITJAC-JACBTHOMAS7-10,0.39,0.4,0.0168,0.4168,0.3604,-5.64,-13.52,8,False,0.452,-2.96,False,False
+PITJAC,Brian Thomas Jr.: 20+ receiving yards,yes,rec_yds,Brian Thomas Jr.,JAC,KXNFLRECYDS-26DEC14PITJAC-JACBTHOMAS7-20,0.415,0.44,0.0173,0.4573,0.4256,-3.17,-6.93,8,False,0.217,1.06,False,False
+PITJAC,No · Brian Thomas Jr.: 20+ receiving yards,no,rec_yds,Brian Thomas Jr.,JAC,KXNFLRECYDS-26DEC14PITJAC-JACBTHOMAS7-20,0.585,0.61,0.0169,0.6269,0.5744,-5.25,-8.37,8,False,0.217,-1.06,False,False
+PITJAC,Brian Thomas Jr.: 15+ receiving yards,yes,rec_yds,Brian Thomas Jr.,JAC,KXNFLRECYDS-26DEC14PITJAC-JACBTHOMAS7-15,0.525,0.53,0.0178,0.5478,0.5269,-2.08,-3.8,8,False,0.063,0.19,False,False
+PITJAC,No · Brian Thomas Jr.: 15+ receiving yards,no,rec_yds,Brian Thomas Jr.,JAC,KXNFLRECYDS-26DEC14PITJAC-JACBTHOMAS7-15,0.475,0.48,0.0175,0.4975,0.4731,-2.44,-4.91,8,False,0.063,-0.19,False,False
+PITJAC,Brian Thomas Jr.: 25+ receiving yards,yes,rec_yds,Brian Thomas Jr.,JAC,KXNFLRECYDS-26DEC14PITJAC-JACBTHOMAS7-25,0.34,0.35,0.0161,0.3661,0.3416,-2.45,-6.69,8,False,0.435,0.16,False,False
+PITJAC,No · Brian Thomas Jr.: 25+ receiving yards,no,rec_yds,Brian Thomas Jr.,JAC,KXNFLRECYDS-26DEC14PITJAC-JACBTHOMAS7-25,0.66,0.67,0.0157,0.6857,0.6584,-2.73,-3.98,8,False,0.435,-0.16,False,False
+PITJAC,Brian Thomas Jr.: 30+ receiving yards,yes,rec_yds,Brian Thomas Jr.,JAC,KXNFLRECYDS-26DEC14PITJAC-JACBTHOMAS7-30,0.275,0.29,0.0147,0.3047,0.2617,-4.3,-14.11,8,False,0.614,-1.33,False,False
+PITJAC,No · Brian Thomas Jr.: 30+ receiving yards,no,rec_yds,Brian Thomas Jr.,JAC,KXNFLRECYDS-26DEC14PITJAC-JACBTHOMAS7-30,0.725,0.74,0.0138,0.7538,0.7383,-1.56,-2.06,8,False,0.614,1.33,False,True
+PITJAC,Jaylen Warren: 25+ receiving yards,yes,rec_yds,Jaylen Warren,PIT,KXNFLRECYDS-26DEC14PITJAC-PITJWARREN30-25,0.335,0.36,0.0163,0.3763,0.3721,-0.42,-1.12,8,False,0.268,3.71,False,False
+PITJAC,No · Jaylen Warren: 25+ receiving yards,no,rec_yds,Jaylen Warren,PIT,KXNFLRECYDS-26DEC14PITJAC-PITJWARREN30-25,0.665,0.69,0.015,0.705,0.6279,-7.71,-10.94,8,False,0.268,-3.71,False,False
+PITJAC,Jaylen Warren: 20+ receiving yards,yes,rec_yds,Jaylen Warren,PIT,KXNFLRECYDS-26DEC14PITJAC-PITJWARREN30-20,0.475,0.48,0.0175,0.4975,0.4711,-2.64,-5.31,8,False,0.05,-0.39,False,False
+PITJAC,No · Jaylen Warren: 20+ receiving yards,no,rec_yds,Jaylen Warren,PIT,KXNFLRECYDS-26DEC14PITJAC-PITJWARREN30-20,0.525,0.53,0.0178,0.5478,0.5289,-1.89,-3.44,8,False,0.05,0.39,False,False
+PITJAC,Jaylen Warren: 40+ receiving yards,yes,rec_yds,Jaylen Warren,PIT,KXNFLRECYDS-26DEC14PITJAC-PITJWARREN30-40,0.145,0.16,0.0095,0.1695,0.1532,-1.63,-9.62,8,False,0.731,0.82,False,False
+PITJAC,No · Jaylen Warren: 40+ receiving yards,no,rec_yds,Jaylen Warren,PIT,KXNFLRECYDS-26DEC14PITJAC-PITJWARREN30-40,0.855,0.87,0.0082,0.8782,0.8468,-3.14,-3.57,8,False,0.731,-0.82,False,False
+PITJAC,Jakobi Meyers: 60+ receiving yards,yes,rec_yds,Jakobi Meyers,JAC,KXNFLRECYDS-26DEC14PITJAC-JACJMEYERS3-60,0.43,0.44,0.0173,0.4573,0.4331,-2.42,-5.29,8,False,0.104,0.31,False,False
+PITJAC,No · Jakobi Meyers: 60+ receiving yards,no,rec_yds,Jakobi Meyers,JAC,KXNFLRECYDS-26DEC14PITJAC-JACJMEYERS3-60,0.57,0.58,0.0171,0.5971,0.5669,-3.01,-5.05,8,False,0.104,-0.31,False,False
+PITJAC,Jaylen Warren: 10+ receiving yards,yes,rec_yds,Jaylen Warren,PIT,KXNFLRECYDS-26DEC14PITJAC-PITJWARREN30-10,0.685,0.7,0.015,0.715,0.7126,-0.24,-0.33,8,False,0.619,2.76,False,True
+PITJAC,No · Jaylen Warren: 10+ receiving yards,no,rec_yds,Jaylen Warren,PIT,KXNFLRECYDS-26DEC14PITJAC-PITJWARREN30-10,0.315,0.33,0.0157,0.3457,0.2874,-5.83,-16.87,8,False,0.619,-2.76,False,False
+PITJAC,Jaylen Warren: 30+ receiving yards,yes,rec_yds,Jaylen Warren,PIT,KXNFLRECYDS-26DEC14PITJAC-PITJWARREN30-30,0.265,0.28,0.0143,0.2943,0.2814,-1.29,-4.38,8,False,0.447,1.64,False,False
+PITJAC,No · Jaylen Warren: 30+ receiving yards,no,rec_yds,Jaylen Warren,PIT,KXNFLRECYDS-26DEC14PITJAC-PITJWARREN30-30,0.735,0.75,0.0138,0.7638,0.7186,-4.52,-5.92,8,False,0.447,-1.64,False,False
+PITJAC,DK Metcalf: 70+ receiving yards,yes,rec_yds,DK Metcalf,PIT,KXNFLRECYDS-26DEC14PITJAC-PITDMETCALF4-70,0.2,0.21,0.0117,0.2217,0.2176,-0.41,-1.86,8,False,0.506,1.76,False,False
+PITJAC,No · DK Metcalf: 70+ receiving yards,no,rec_yds,DK Metcalf,PIT,KXNFLRECYDS-26DEC14PITJAC-PITDMETCALF4-70,0.8,0.81,0.0108,0.8208,0.7824,-3.84,-4.68,8,False,0.506,-1.76,False,False
+PITJAC,DK Metcalf: 90+ receiving yards,yes,rec_yds,DK Metcalf,PIT,KXNFLRECYDS-26DEC14PITJAC-PITDMETCALF4-90,0.095,0.1,0.0063,0.1063,0.1021,-0.42,-3.92,8,False,0.756,0.71,False,False
+PITJAC,No · DK Metcalf: 90+ receiving yards,no,rec_yds,DK Metcalf,PIT,KXNFLRECYDS-26DEC14PITJAC-PITDMETCALF4-90,0.905,0.91,0.006,0.916,0.8979,-1.81,-1.98,8,False,0.756,-0.71,False,False
+PITJAC,Germie Bernard: 50+ receiving yards,yes,rec_yds,Germie Bernard,PIT,KXNFLRECYDS-26DEC14PITJAC-PITGBERNARD17-50,0.135,0.14,0.0085,0.1485,0.1541,0.57,3.82,2,False,0.902,1.91,False,False
+PITJAC,No · Germie Bernard: 50+ receiving yards,no,rec_yds,Germie Bernard,PIT,KXNFLRECYDS-26DEC14PITJAC-PITGBERNARD17-50,0.865,0.87,0.0082,0.8782,0.8459,-3.23,-3.68,2,False,0.902,-1.91,False,False
+PITJAC,Josh Cameron: 20+ receiving yards,yes,rec_yds,Josh Cameron,JAC,KXNFLRECYDS-26DEC14PITJAC-JACJCAMERON19-20,0.735,0.74,0.0138,0.7538,0.7476,-0.62,-0.83,8,False,0.63,1.26,False,True
+PITJAC,No · Josh Cameron: 20+ receiving yards,no,rec_yds,Josh Cameron,JAC,KXNFLRECYDS-26DEC14PITJAC-JACJCAMERON19-20,0.265,0.27,0.0141,0.2841,0.2524,-3.17,-11.14,8,False,0.63,-1.26,False,False
+PITJAC,Brenton Strange: 40+ receiving yards,yes,rec_yds,Brenton Strange,JAC,KXNFLRECYDS-26DEC14PITJAC-JACBSTRANGE85-40,0.39,0.4,0.0168,0.4168,0.3921,-2.47,-5.93,8,False,0.16,0.21,False,False
+PITJAC,No · Brenton Strange: 40+ receiving yards,no,rec_yds,Brenton Strange,JAC,KXNFLRECYDS-26DEC14PITJAC-JACBSTRANGE85-40,0.61,0.62,0.0169,0.6369,0.6079,-2.9,-4.55,8,False,0.16,-0.21,False,False
+PITJAC,Brenton Strange: 15+ receiving yards,yes,rec_yds,Brenton Strange,JAC,KXNFLRECYDS-26DEC14PITJAC-JACBSTRANGE85-15,0.795,0.8,0.0117,0.8117,0.816,0.44,0.54,8,False,0.8,2.1,False,True
+PITJAC,No · Brenton Strange: 15+ receiving yards,no,rec_yds,Brenton Strange,JAC,KXNFLRECYDS-26DEC14PITJAC-JACBSTRANGE85-15,0.205,0.21,0.0117,0.2217,0.184,-3.77,-17.02,8,False,0.8,-2.1,False,False
+PITJAC,Jakobi Meyers: 70+ receiving yards,yes,rec_yds,Jakobi Meyers,JAC,KXNFLRECYDS-26DEC14PITJAC-JACJMEYERS3-70,0.33,0.34,0.0159,0.3559,0.3383,-1.76,-4.95,8,False,0.257,0.83,False,False
+PITJAC,No · Jakobi Meyers: 70+ receiving yards,no,rec_yds,Jakobi Meyers,JAC,KXNFLRECYDS-26DEC14PITJAC-JACJMEYERS3-70,0.67,0.68,0.0157,0.6957,0.6617,-3.4,-4.88,8,False,0.257,-0.83,False,False
+PITJAC,Travis Hunter: 20+ receiving yards,yes,rec_yds,Travis Hunter,JAC,KXNFLRECYDS-26DEC14PITJAC-JACTHUNTER12-20,0.395,0.41,0.0171,0.4271,0.4397,1.27,2.96,8,False,0.28,4.47,False,False
+PITJAC,No · Travis Hunter: 20+ receiving yards,no,rec_yds,Travis Hunter,JAC,KXNFLRECYDS-26DEC14PITJAC-JACTHUNTER12-20,0.605,0.62,0.0169,0.6369,0.5603,-7.66,-12.03,8,False,0.28,-4.47,False,False
+PITJAC,Josh Cameron: 50+ receiving yards,yes,rec_yds,Josh Cameron,JAC,KXNFLRECYDS-26DEC14PITJAC-JACJCAMERON19-50,0.335,0.34,0.0159,0.3559,0.3401,-1.58,-4.44,8,False,0.271,0.51,False,False
+PITJAC,No · Josh Cameron: 50+ receiving yards,no,rec_yds,Josh Cameron,JAC,KXNFLRECYDS-26DEC14PITJAC-JACJCAMERON19-50,0.665,0.67,0.0157,0.6857,0.6599,-2.58,-3.76,8,False,0.271,-0.51,False,False
+PITJAC,Jaylen Warren: 15+ receiving yards,yes,rec_yds,Jaylen Warren,PIT,KXNFLRECYDS-26DEC14PITJAC-PITJWARREN30-15,0.565,0.58,0.0171,0.5971,0.5974,0.03,0.06,8,False,0.23,3.24,False,False
+PITJAC,No · Jaylen Warren: 15+ receiving yards,no,rec_yds,Jaylen Warren,PIT,KXNFLRECYDS-26DEC14PITJAC-PITJWARREN30-15,0.435,0.45,0.0177,0.4677,0.4026,-6.51,-13.92,8,False,0.23,-3.24,False,False
+PITJAC,Darnell Washington: 30+ receiving yards,yes,rec_yds,Darnell Washington,PIT,KXNFLRECYDS-26DEC14PITJAC-PITDWASHINGTON80-30,0.195,0.2,0.0112,0.2112,0.2212,1.0,4.76,7,False,0.815,2.62,False,False
+PITJAC,No · Darnell Washington: 30+ receiving yards,no,rec_yds,Darnell Washington,PIT,KXNFLRECYDS-26DEC14PITJAC-PITDWASHINGTON80-30,0.805,0.81,0.0108,0.8208,0.7788,-4.21,-5.13,7,False,0.815,-2.62,False,False
+PITJAC,Jaylen Warren: 60+ rushing yards,yes,rush_yds,Jaylen Warren,PIT,KXNFLRSHYDS-26DEC14PITJAC-PITJWARREN30-60,0.425,0.43,0.0174,0.4474,0.4154,-3.2,-7.16,8,False,0.086,-0.96,False,False
+PITJAC,No · Jaylen Warren: 60+ rushing yards,no,rush_yds,Jaylen Warren,PIT,KXNFLRSHYDS-26DEC14PITJAC-PITJWARREN30-60,0.575,0.58,0.0171,0.5971,0.5846,-1.24,-2.08,8,False,0.086,0.96,False,False
+PITJAC,Jaylen Warren: 50+ rushing yards,yes,rush_yds,Jaylen Warren,PIT,KXNFLRSHYDS-26DEC14PITJAC-PITJWARREN30-50,0.565,0.57,0.0176,0.5876,0.5558,-3.18,-5.42,8,False,0.094,-0.92,False,False
+PITJAC,No · Jaylen Warren: 50+ rushing yards,no,rush_yds,Jaylen Warren,PIT,KXNFLRSHYDS-26DEC14PITJAC-PITJWARREN30-50,0.435,0.44,0.0173,0.4573,0.4442,-1.31,-2.86,8,False,0.094,0.92,False,False
+PITJAC,Trevor Lawrence: 25+ rushing yards,yes,rush_yds,Trevor Lawrence,JAC,KXNFLRSHYDS-26DEC14PITJAC-JACTLAWRENCE16-25,0.165,0.17,0.01,0.18,0.1884,0.84,4.65,7,False,0.887,2.34,False,False
+PITJAC,No · Trevor Lawrence: 25+ rushing yards,no,rush_yds,Trevor Lawrence,JAC,KXNFLRSHYDS-26DEC14PITJAC-JACTLAWRENCE16-25,0.835,0.84,0.01,0.85,0.8116,-3.84,-4.52,7,False,0.887,-2.34,False,False
+PITJAC,Trevor Lawrence: 15+ rushing yards,yes,rush_yds,Trevor Lawrence,JAC,KXNFLRSHYDS-26DEC14PITJAC-JACTLAWRENCE16-15,0.355,0.36,0.0163,0.3763,0.3616,-1.47,-3.91,7,False,0.389,0.66,False,False
+PITJAC,No · Trevor Lawrence: 15+ rushing yards,no,rush_yds,Trevor Lawrence,JAC,KXNFLRSHYDS-26DEC14PITJAC-JACTLAWRENCE16-15,0.645,0.65,0.016,0.666,0.6384,-2.76,-4.14,7,False,0.389,-0.66,False,False
+PITJAC,Trevor Lawrence: 20+ rushing yards,yes,rush_yds,Trevor Lawrence,JAC,KXNFLRSHYDS-26DEC14PITJAC-JACTLAWRENCE16-20,0.255,0.26,0.0137,0.2737,0.2508,-2.28,-8.35,7,False,0.669,-0.42,False,False
+PITJAC,No · Trevor Lawrence: 20+ rushing yards,no,rush_yds,Trevor Lawrence,JAC,KXNFLRSHYDS-26DEC14PITJAC-JACTLAWRENCE16-20,0.745,0.75,0.0138,0.7638,0.7492,-1.47,-1.92,7,False,0.669,0.42,False,True
+PITJAC,Trevor Lawrence: 10+ rushing yards,yes,rush_yds,Trevor Lawrence,JAC,KXNFLRSHYDS-26DEC14PITJAC-JACTLAWRENCE16-10,0.515,0.52,0.0179,0.5379,0.5224,-1.55,-2.89,7,False,0.0,0.74,False,False
+PITJAC,No · Trevor Lawrence: 10+ rushing yards,no,rush_yds,Trevor Lawrence,JAC,KXNFLRSHYDS-26DEC14PITJAC-JACTLAWRENCE16-10,0.485,0.49,0.0175,0.5075,0.4776,-2.99,-5.88,7,False,0.0,-0.74,False,False
+PITJAC,Jaylen Warren: 40+ rushing yards,yes,rush_yds,Jaylen Warren,PIT,KXNFLRSHYDS-26DEC14PITJAC-PITJWARREN30-40,0.715,0.72,0.0146,0.7346,0.6723,-6.23,-8.48,8,False,0.315,-4.27,False,False
+PITJAC,No · Jaylen Warren: 40+ rushing yards,no,rush_yds,Jaylen Warren,PIT,KXNFLRSHYDS-26DEC14PITJAC-PITJWARREN30-40,0.285,0.29,0.0147,0.3047,0.3277,2.29,7.53,8,False,0.315,4.27,False,False
+PITJAC,Jaylen Warren: 120+ rushing yards,yes,rush_yds,Jaylen Warren,PIT,KXNFLRSHYDS-26DEC14PITJAC-PITJWARREN30-120,0.045,0.05,0.0034,0.0534,0.0304,-2.3,-43.04,8,False,0.775,-1.46,False,False
+PITJAC,No · Jaylen Warren: 120+ rushing yards,no,rush_yds,Jaylen Warren,PIT,KXNFLRSHYDS-26DEC14PITJAC-PITJWARREN30-120,0.955,0.96,0.003,0.963,0.9696,0.66,0.69,8,False,0.775,1.46,False,True
+PITJAC,Jaylen Warren: 90+ rushing yards,yes,rush_yds,Jaylen Warren,PIT,KXNFLRSHYDS-26DEC14PITJAC-PITJWARREN30-90,0.155,0.16,0.0095,0.1695,0.1323,-3.72,-21.95,8,False,0.489,-2.27,False,False
+PITJAC,No · Jaylen Warren: 90+ rushing yards,no,rush_yds,Jaylen Warren,PIT,KXNFLRSHYDS-26DEC14PITJAC-PITJWARREN30-90,0.845,0.85,0.0091,0.8591,0.8677,0.86,1.0,8,False,0.489,2.27,False,True
+PITJAC,Jaylen Warren: 110+ rushing yards,yes,rush_yds,Jaylen Warren,PIT,KXNFLRSHYDS-26DEC14PITJAC-PITJWARREN30-110,0.065,0.07,0.0046,0.0746,0.0494,-2.52,-33.78,8,False,0.689,-1.56,False,False
+PITJAC,No · Jaylen Warren: 110+ rushing yards,no,rush_yds,Jaylen Warren,PIT,KXNFLRSHYDS-26DEC14PITJAC-PITJWARREN30-110,0.935,0.94,0.004,0.944,0.9506,0.66,0.7,8,False,0.689,1.56,False,True
+PITJAC,Jaylen Warren: 70+ rushing yards,yes,rush_yds,Jaylen Warren,PIT,KXNFLRSHYDS-26DEC14PITJAC-PITJWARREN30-70,0.305,0.31,0.015,0.325,0.2953,-2.97,-9.13,8,False,0.239,-0.97,False,False
+PITJAC,No · Jaylen Warren: 70+ rushing yards,no,rush_yds,Jaylen Warren,PIT,KXNFLRSHYDS-26DEC14PITJAC-PITJWARREN30-70,0.695,0.7,0.015,0.715,0.7047,-1.03,-1.44,8,False,0.239,0.97,False,True
+PITJAC,Jaylen Warren: 80+ rushing yards,yes,rush_yds,Jaylen Warren,PIT,KXNFLRSHYDS-26DEC14PITJAC-PITJWARREN30-80,0.215,0.22,0.0122,0.2322,0.2007,-3.16,-13.59,8,False,0.372,-1.43,False,False
+PITJAC,No · Jaylen Warren: 80+ rushing yards,no,rush_yds,Jaylen Warren,PIT,KXNFLRSHYDS-26DEC14PITJAC-PITJWARREN30-80,0.785,0.79,0.0117,0.8017,0.7993,-0.23,-0.29,8,False,0.372,1.43,False,True
+PITJAC,Jaylen Warren: 100+ rushing yards,yes,rush_yds,Jaylen Warren,PIT,KXNFLRSHYDS-26DEC14PITJAC-PITJWARREN30-100,0.105,0.11,0.0069,0.1169,0.0851,-3.18,-27.22,8,False,0.594,-1.99,False,False
+PITJAC,No · Jaylen Warren: 100+ rushing yards,no,rush_yds,Jaylen Warren,PIT,KXNFLRSHYDS-26DEC14PITJAC-PITJWARREN30-100,0.895,0.9,0.0064,0.9064,0.9149,0.86,0.94,8,False,0.594,1.99,False,True
+PITJAC,Jaylen Warren: 130+ rushing yards,yes,rush_yds,Jaylen Warren,PIT,KXNFLRSHYDS-26DEC14PITJAC-PITJWARREN30-130,0.03,0.04,0.0027,0.0427,0.0198,-2.29,-53.64,8,False,0.855,-1.02,False,False
+PITJAC,No · Jaylen Warren: 130+ rushing yards,no,rush_yds,Jaylen Warren,PIT,KXNFLRSHYDS-26DEC14PITJAC-PITJWARREN30-130,0.97,0.98,0.002,0.982,0.9802,-0.18,-0.18,8,False,0.855,1.02,False,True
+PITJAC,Trevor Lawrence: 175+ passing yards,yes,pass_yds,Trevor Lawrence,JAC,KXNFLPASSYDS-26DEC14PITJAC-JACTLAWRENCE16-175,0.785,0.79,0.0117,0.8017,0.7363,-6.53,-8.15,8,False,0.268,-4.87,False,False
+PITJAC,No · Trevor Lawrence: 175+ passing yards,no,pass_yds,Trevor Lawrence,JAC,KXNFLPASSYDS-26DEC14PITJAC-JACTLAWRENCE16-175,0.215,0.22,0.0122,0.2322,0.2637,3.15,13.54,8,False,0.268,4.87,False,False
+PITJAC,Trevor Lawrence: 275+ passing yards,yes,pass_yds,Trevor Lawrence,JAC,KXNFLPASSYDS-26DEC14PITJAC-JACTLAWRENCE16-275,0.245,0.25,0.0133,0.2632,0.2359,-2.73,-10.38,8,False,0.183,-0.91,False,False
+PITJAC,No · Trevor Lawrence: 275+ passing yards,no,pass_yds,Trevor Lawrence,JAC,KXNFLPASSYDS-26DEC14PITJAC-JACTLAWRENCE16-275,0.755,0.76,0.0131,0.7731,0.7641,-0.9,-1.16,8,False,0.183,0.91,False,True
+PITJAC,Trevor Lawrence: 200+ passing yards,yes,pass_yds,Trevor Lawrence,JAC,KXNFLPASSYDS-26DEC14PITJAC-JACTLAWRENCE16-200,0.665,0.67,0.0157,0.6857,0.6247,-6.1,-8.9,8,False,0.135,-4.03,False,False
+PITJAC,No · Trevor Lawrence: 200+ passing yards,no,pass_yds,Trevor Lawrence,JAC,KXNFLPASSYDS-26DEC14PITJAC-JACTLAWRENCE16-200,0.335,0.34,0.0159,0.3559,0.3753,1.94,5.47,8,False,0.135,4.03,False,False
+PITJAC,Trevor Lawrence: 225+ passing yards,yes,pass_yds,Trevor Lawrence,JAC,KXNFLPASSYDS-26DEC14PITJAC-JACTLAWRENCE16-225,0.515,0.52,0.0179,0.5379,0.4993,-3.86,-7.17,8,False,0.018,-1.57,False,False
+PITJAC,No · Trevor Lawrence: 225+ passing yards,no,pass_yds,Trevor Lawrence,JAC,KXNFLPASSYDS-26DEC14PITJAC-JACTLAWRENCE16-225,0.485,0.49,0.0175,0.5075,0.5007,-0.68,-1.35,8,False,0.018,1.57,False,False
+PITJAC,Trevor Lawrence: 250+ passing yards,yes,pass_yds,Trevor Lawrence,JAC,KXNFLPASSYDS-26DEC14PITJAC-JACTLAWRENCE16-250,0.365,0.37,0.0167,0.3867,0.3659,-2.08,-5.38,8,False,0.088,0.09,False,False
+PITJAC,No · Trevor Lawrence: 250+ passing yards,no,pass_yds,Trevor Lawrence,JAC,KXNFLPASSYDS-26DEC14PITJAC-JACTLAWRENCE16-250,0.635,0.64,0.0167,0.6567,0.6341,-2.25,-3.43,8,False,0.088,-0.09,False,False
+PITJAC,Trevor Lawrence: 300+ passing yards,yes,pass_yds,Trevor Lawrence,JAC,KXNFLPASSYDS-26DEC14PITJAC-JACTLAWRENCE16-300,0.145,0.15,0.0089,0.1589,0.1398,-1.91,-12.02,8,False,0.27,-0.52,False,False
+PITJAC,No · Trevor Lawrence: 300+ passing yards,no,pass_yds,Trevor Lawrence,JAC,KXNFLPASSYDS-26DEC14PITJAC-JACTLAWRENCE16-300,0.855,0.86,0.0091,0.8691,0.8602,-0.89,-1.03,8,False,0.27,0.52,False,True
+PITJAC,Mason Rudolph: 125+ passing yards,yes,pass_yds,Mason Rudolph,PIT,KXNFLPASSYDS-26DEC14PITJAC-PITMRUDOLPH2-125,0.805,0.81,0.0108,0.8208,0.6691,-15.18,-18.49,8,False,0.38,-13.59,False,False
+PITJAC,No · Mason Rudolph: 125+ passing yards,no,pass_yds,Mason Rudolph,PIT,KXNFLPASSYDS-26DEC14PITJAC-PITMRUDOLPH2-125,0.195,0.2,0.0112,0.2112,0.3309,11.97,56.69,8,False,0.38,13.59,False,False
+PITJAC,Mason Rudolph: 175+ passing yards,yes,pass_yds,Mason Rudolph,PIT,KXNFLPASSYDS-26DEC14PITJAC-PITMRUDOLPH2-175,0.535,0.54,0.0178,0.5578,0.5139,-4.39,-7.86,8,False,0.045,-2.11,False,False
+PITJAC,No · Mason Rudolph: 175+ passing yards,no,pass_yds,Mason Rudolph,PIT,KXNFLPASSYDS-26DEC14PITJAC-PITMRUDOLPH2-175,0.465,0.47,0.0176,0.4876,0.4861,-0.15,-0.32,8,False,0.045,2.11,False,False
+PITJAC,Mason Rudolph: 200+ passing yards,yes,pass_yds,Mason Rudolph,PIT,KXNFLPASSYDS-26DEC14PITJAC-PITMRUDOLPH2-200,0.375,0.38,0.0165,0.3965,0.4231,2.65,6.69,8,False,0.089,4.81,False,False
+PITJAC,No · Mason Rudolph: 200+ passing yards,no,pass_yds,Mason Rudolph,PIT,KXNFLPASSYDS-26DEC14PITJAC-PITMRUDOLPH2-200,0.625,0.63,0.0167,0.6467,0.5769,-6.97,-10.78,8,False,0.089,-4.81,False,False
+PITJAC,Mason Rudolph: 225+ passing yards,yes,pass_yds,Mason Rudolph,PIT,KXNFLPASSYDS-26DEC14PITJAC-PITMRUDOLPH2-225,0.245,0.25,0.0133,0.2632,0.3284,6.52,24.76,8,False,0.206,8.34,False,False
+PITJAC,No · Mason Rudolph: 225+ passing yards,no,pass_yds,Mason Rudolph,PIT,KXNFLPASSYDS-26DEC14PITJAC-PITMRUDOLPH2-225,0.755,0.76,0.0131,0.7731,0.6716,-10.15,-13.13,8,False,0.206,-8.34,False,False
+PITJAC,Trevor Lawrence: 150+ passing yards,yes,pass_yds,Trevor Lawrence,JAC,KXNFLPASSYDS-26DEC14PITJAC-JACTLAWRENCE16-150,0.865,0.87,0.0082,0.8782,0.8277,-5.05,-5.75,8,False,0.422,-3.73,False,False
+PITJAC,No · Trevor Lawrence: 150+ passing yards,no,pass_yds,Trevor Lawrence,JAC,KXNFLPASSYDS-26DEC14PITJAC-JACTLAWRENCE16-150,0.135,0.14,0.0085,0.1485,0.1723,2.38,16.06,8,False,0.422,3.73,False,False
+PITJAC,Mason Rudolph: 150+ passing yards,yes,pass_yds,Mason Rudolph,PIT,KXNFLPASSYDS-26DEC14PITJAC-PITMRUDOLPH2-150,0.685,0.69,0.015,0.705,0.5955,-10.95,-15.53,8,False,0.198,-8.95,False,False
+PITJAC,No · Mason Rudolph: 150+ passing yards,no,pass_yds,Mason Rudolph,PIT,KXNFLPASSYDS-26DEC14PITJAC-PITMRUDOLPH2-150,0.315,0.32,0.0155,0.3355,0.4045,6.9,20.56,8,False,0.198,8.95,False,False
+PITJAC,Jaylen Warren: 100+ rushing and receiving yards combined,yes,rr_yds,Jaylen Warren,PIT,KXNFLRRYDS-26DEC14PITJAC-PITJWARREN30-100,0.26,0.27,0.0141,0.2841,0.2138,-7.03,-24.74,5,False,0.273,-4.62,False,False
+PITJAC,No · Jaylen Warren: 100+ rushing and receiving yards combined,no,rr_yds,Jaylen Warren,PIT,KXNFLRRYDS-26DEC14PITJAC-PITJWARREN30-100,0.74,0.75,0.0138,0.7638,0.7862,2.24,2.93,5,False,0.273,4.62,True,True
+PITJAC,Jaylen Warren: 130+ rushing and receiving yards combined,yes,rr_yds,Jaylen Warren,PIT,KXNFLRRYDS-26DEC14PITJAC-PITJWARREN30-130,0.09,0.1,0.0063,0.1063,0.0498,-5.65,-53.14,5,False,0.534,-4.02,False,False
+PITJAC,No · Jaylen Warren: 130+ rushing and receiving yards combined,no,rr_yds,Jaylen Warren,PIT,KXNFLRRYDS-26DEC14PITJAC-PITJWARREN30-130,0.91,0.92,0.006,0.926,0.9502,2.42,2.61,5,False,0.534,4.02,False,True
+PITJAC,Jaylen Warren: 80+ rushing and receiving yards combined,yes,rr_yds,Jaylen Warren,PIT,KXNFLRRYDS-26DEC14PITJAC-PITJWARREN30-80,0.46,0.47,0.0176,0.4876,0.4506,-3.7,-7.59,5,False,0.051,-0.94,False,False
+PITJAC,No · Jaylen Warren: 80+ rushing and receiving yards combined,no,rr_yds,Jaylen Warren,PIT,KXNFLRRYDS-26DEC14PITJAC-PITJWARREN30-80,0.54,0.55,0.0178,0.5678,0.5494,-1.84,-3.24,5,False,0.051,0.94,False,False
+PITJAC,Brian Thomas Jr.: 1+ touchdowns,yes,td,Brian Thomas Jr.,JAC,KXNFLTD-26DEC14PITJAC-JACBTHOMAS7-1,0.125,0.13,0.008,0.138,0.1354,-0.26,-1.89,7,True,0.0,1.04,False,False
+PITJAC,No · Brian Thomas Jr.: 1+ touchdowns,no,td,Brian Thomas Jr.,JAC,KXNFLTD-26DEC14PITJAC-JACBTHOMAS7-1,0.875,0.88,0.0082,0.8882,0.8646,-2.36,-2.66,7,True,0.0,-1.04,False,False
+PITJAC,Trevor Lawrence: 2+ touchdowns,yes,td,Trevor Lawrence,JAC,KXNFLTD-26DEC14PITJAC-JACTLAWRENCE16-2,0.015,0.02,0.0014,0.0214,0.0112,-1.02,-47.65,7,True,0.3,-0.38,False,False
+PITJAC,No · Trevor Lawrence: 2+ touchdowns,no,td,Trevor Lawrence,JAC,KXNFLTD-26DEC14PITJAC-JACTLAWRENCE16-2,0.985,0.99,0.001,0.991,0.9888,-0.22,-0.22,7,True,0.3,0.38,False,False
+PITJAC,Travis Hunter: 2+ touchdowns,yes,td,Travis Hunter,JAC,KXNFLTD-26DEC14PITJAC-JACTHUNTER12-2,0.015,0.02,0.0014,0.0214,0.0101,-1.12,-52.59,7,True,0.3,-0.49,False,False
+PITJAC,No · Travis Hunter: 2+ touchdowns,no,td,Travis Hunter,JAC,KXNFLTD-26DEC14PITJAC-JACTHUNTER12-2,0.985,0.99,0.001,0.991,0.9899,-0.11,-0.11,7,True,0.3,0.49,False,False
+PITJAC,Michael Pittman Jr.: 2+ touchdowns,yes,td,Michael Pittman Jr.,PIT,KXNFLTD-26DEC14PITJAC-PITMPITTMAN11-2,0.005,0.01,0.0007,0.0107,0.0045,-0.62,-58.07,7,True,0.3,-0.05,False,False
+PITJAC,Darnell Washington: 1+ touchdowns,yes,td,Darnell Washington,PIT,KXNFLTD-26DEC14PITJAC-PITDWASHINGTON80-1,0.115,0.12,0.0075,0.1275,0.1109,-1.66,-12.99,7,True,0.0,-0.41,False,False
+PITJAC,No · Darnell Washington: 1+ touchdowns,no,td,Darnell Washington,PIT,KXNFLTD-26DEC14PITJAC-PITDWASHINGTON80-1,0.885,0.89,0.0073,0.8973,0.8891,-0.82,-0.91,7,True,0.0,0.41,False,False
+PITJAC,Chris Rodriguez Jr.: 1+ touchdowns,yes,td,Chris Rodriguez Jr.,JAC,KXNFLTD-26DEC14PITJAC-JACCRODRIGUEZ24-1,0.155,0.16,0.0095,0.1695,0.1622,-0.73,-4.31,7,True,0.0,0.72,False,False
+PITJAC,No · Chris Rodriguez Jr.: 1+ touchdowns,no,td,Chris Rodriguez Jr.,JAC,KXNFLTD-26DEC14PITJAC-JACCRODRIGUEZ24-1,0.845,0.85,0.0091,0.8591,0.8378,-2.13,-2.48,7,True,0.0,-0.72,False,False
+PITJAC,Chris Rodriguez Jr.: 2+ touchdowns,yes,td,Chris Rodriguez Jr.,JAC,KXNFLTD-26DEC14PITJAC-JACCRODRIGUEZ24-2,0.015,0.02,0.0014,0.0214,0.0145,-0.68,-31.99,7,True,0.3,-0.05,False,False
+PITJAC,No · Chris Rodriguez Jr.: 2+ touchdowns,no,td,Chris Rodriguez Jr.,JAC,KXNFLTD-26DEC14PITJAC-JACCRODRIGUEZ24-2,0.985,0.99,0.001,0.991,0.9855,-0.55,-0.56,7,True,0.3,0.05,False,False
+PITJAC,Jakobi Meyers: 2+ touchdowns,yes,td,Jakobi Meyers,JAC,KXNFLTD-26DEC14PITJAC-JACJMEYERS3-2,0.065,0.07,0.0046,0.0746,0.0675,-0.71,-9.54,7,True,0.3,0.25,False,False
+PITJAC,No · Jakobi Meyers: 2+ touchdowns,no,td,Jakobi Meyers,JAC,KXNFLTD-26DEC14PITJAC-JACJMEYERS3-2,0.935,0.94,0.004,0.944,0.9325,-1.15,-1.21,7,True,0.3,-0.25,False,False
+PITJAC,Darnell Washington: 2+ touchdowns,yes,td,Darnell Washington,PIT,KXNFLTD-26DEC14PITJAC-PITDWASHINGTON80-2,0.005,0.01,0.0007,0.0107,0.0066,-0.41,-38.71,7,True,0.3,0.16,False,False
+PITJAC,Roman Wilson: 1+ touchdowns,yes,td,Roman Wilson,PIT,KXNFLTD-26DEC14PITJAC-PITRWILSON14-1,0.055,0.06,0.004,0.064,0.0676,0.36,5.65,6,True,0.0,1.26,False,False
+PITJAC,No · Roman Wilson: 1+ touchdowns,no,td,Roman Wilson,PIT,KXNFLTD-26DEC14PITJAC-PITRWILSON14-1,0.945,0.95,0.004,0.954,0.9324,-2.16,-2.26,6,True,0.0,-1.26,False,False
+PITJAC,Jakobi Meyers: 3+ touchdowns,yes,td,Jakobi Meyers,JAC,KXNFLTD-26DEC14PITJAC-JACJMEYERS3-3,0.005,0.01,0.0007,0.0107,0.0092,-0.15,-14.48,7,True,0.3,0.42,False,False
+PITJAC,Jaylen Warren: 3+ touchdowns,yes,td,Jaylen Warren,PIT,KXNFLTD-26DEC14PITJAC-PITJWARREN30-3,0.005,0.01,0.0007,0.0107,0.007,-0.37,-35.0,7,True,0.3,0.2,False,False
+PITJAC,Nate Boerkircher: 1+ touchdowns,yes,td,Nate Boerkircher,JAC,KXNFLTD-26DEC14PITJAC-JACNBOERKIRCHER87-1,0.1,0.11,0.0069,0.1169,0.1163,-0.06,-0.52,6,True,0.0,1.63,False,False
+PITJAC,No · Nate Boerkircher: 1+ touchdowns,no,td,Nate Boerkircher,JAC,KXNFLTD-26DEC14PITJAC-JACNBOERKIRCHER87-1,0.9,0.91,0.006,0.916,0.8837,-3.23,-3.52,6,True,0.0,-1.63,False,False
+PITJAC,Josh Cameron: 1+ touchdowns,yes,td,Josh Cameron,JAC,KXNFLTD-26DEC14PITJAC-JACJCAMERON19-1,0.215,0.22,0.0122,0.2322,0.2146,-1.76,-7.58,7,True,0.0,-0.04,False,False
+PITJAC,No · Josh Cameron: 1+ touchdowns,no,td,Josh Cameron,JAC,KXNFLTD-26DEC14PITJAC-JACJCAMERON19-1,0.785,0.79,0.0117,0.8017,0.7854,-1.63,-2.03,7,True,0.0,0.04,False,False
+PITJAC,Travis Hunter: 1+ touchdowns,yes,td,Travis Hunter,JAC,KXNFLTD-26DEC14PITJAC-JACTHUNTER12-1,0.125,0.13,0.008,0.138,0.1369,-0.12,-0.84,7,True,0.0,1.19,False,False
+PITJAC,No · Travis Hunter: 1+ touchdowns,no,td,Travis Hunter,JAC,KXNFLTD-26DEC14PITJAC-JACTHUNTER12-1,0.875,0.88,0.0082,0.8882,0.8631,-2.51,-2.82,7,True,0.0,-1.19,False,False
+PITJAC,Trevor Lawrence: 1+ touchdowns,yes,td,Trevor Lawrence,JAC,KXNFLTD-26DEC14PITJAC-JACTLAWRENCE16-1,0.145,0.15,0.0089,0.1589,0.1446,-1.44,-9.05,7,True,0.0,-0.04,False,False
+PITJAC,No · Trevor Lawrence: 1+ touchdowns,no,td,Trevor Lawrence,JAC,KXNFLTD-26DEC14PITJAC-JACTLAWRENCE16-1,0.855,0.86,0.0091,0.8691,0.8554,-1.36,-1.57,7,True,0.0,0.04,False,False
+PITJAC,Jakobi Meyers: 1+ touchdowns,yes,td,Jakobi Meyers,JAC,KXNFLTD-26DEC14PITJAC-JACJMEYERS3-1,0.335,0.34,0.0159,0.3559,0.344,-1.19,-3.34,7,True,0.0,0.9,False,False
+PITJAC,No · Jakobi Meyers: 1+ touchdowns,no,td,Jakobi Meyers,JAC,KXNFLTD-26DEC14PITJAC-JACJMEYERS3-1,0.665,0.67,0.0157,0.6857,0.656,-2.97,-4.33,7,True,0.0,-0.9,False,False
+PITJAC,Brian Thomas Jr.: 2+ touchdowns,yes,td,Brian Thomas Jr.,JAC,KXNFLTD-26DEC14PITJAC-JACBTHOMAS7-2,0.015,0.02,0.0014,0.0214,0.0098,-1.16,-54.19,7,True,0.3,-0.52,False,False
+PITJAC,No · Brian Thomas Jr.: 2+ touchdowns,no,td,Brian Thomas Jr.,JAC,KXNFLTD-26DEC14PITJAC-JACBTHOMAS7-2,0.985,0.99,0.001,0.991,0.9902,-0.08,-0.08,7,True,0.3,0.52,False,False
+PITJAC,Germie Bernard: 2+ touchdowns,yes,td,Germie Bernard,PIT,KXNFLTD-26DEC14PITJAC-PITGBERNARD17-2,0.015,0.02,0.0014,0.0214,0.0091,-1.23,-57.61,7,True,0.3,-0.59,False,False
+PITJAC,No · Germie Bernard: 2+ touchdowns,no,td,Germie Bernard,PIT,KXNFLTD-26DEC14PITJAC-PITGBERNARD17-2,0.985,0.99,0.001,0.991,0.9909,-0.01,-0.01,7,True,0.3,0.59,False,False
+PITJAC,Pat Freiermuth: 1+ touchdowns,yes,td,Pat Freiermuth,PIT,KXNFLTD-26DEC14PITJAC-PITPFREIERMUTH88-1,0.155,0.16,0.0095,0.1695,0.1474,-2.21,-13.03,7,True,0.0,-0.76,False,False
+PITJAC,No · Pat Freiermuth: 1+ touchdowns,no,td,Pat Freiermuth,PIT,KXNFLTD-26DEC14PITJAC-PITPFREIERMUTH88-1,0.845,0.85,0.0091,0.8591,0.8526,-0.65,-0.76,7,True,0.0,0.76,False,False
+PITJAC,Pat Freiermuth: 2+ touchdowns,yes,td,Pat Freiermuth,PIT,KXNFLTD-26DEC14PITJAC-PITPFREIERMUTH88-2,0.015,0.02,0.0014,0.0214,0.0117,-0.97,-45.47,7,True,0.3,-0.33,False,False
+PITJAC,No · Pat Freiermuth: 2+ touchdowns,no,td,Pat Freiermuth,PIT,KXNFLTD-26DEC14PITJAC-PITPFREIERMUTH88-2,0.985,0.99,0.001,0.991,0.9883,-0.27,-0.27,7,True,0.3,0.33,False,False
+PITJAC,Max Hurleman: 1+ touchdowns,yes,td,Max Hurleman,PIT,KXNFLTD-26DEC14PITJAC-PITMHURLEMAN84-1,0.065,0.07,0.0046,0.0746,0.074,-0.06,-0.83,6,True,0.0,0.9,False,False
+PITJAC,No · Max Hurleman: 1+ touchdowns,no,td,Max Hurleman,PIT,KXNFLTD-26DEC14PITJAC-PITMHURLEMAN84-1,0.935,0.94,0.004,0.944,0.926,-1.8,-1.9,6,True,0.0,-0.9,False,False
+PITJAC,Michael Pittman Jr.: 1+ touchdowns,yes,td,Michael Pittman Jr.,PIT,KXNFLTD-26DEC14PITJAC-PITMPITTMAN11-1,0.085,0.09,0.0058,0.0958,0.0913,-0.45,-4.7,7,True,0.0,0.63,False,False
+PITJAC,No · Michael Pittman Jr.: 1+ touchdowns,no,td,Michael Pittman Jr.,PIT,KXNFLTD-26DEC14PITJAC-PITMPITTMAN11-1,0.915,0.92,0.006,0.926,0.9087,-1.73,-1.86,7,True,0.0,-0.63,False,False
+PITJAC,Mason Rudolph: 1+ touchdowns,yes,td,Mason Rudolph,PIT,KXNFLTD-26DEC14PITJAC-PITMRUDOLPH2-1,0.055,0.06,0.004,0.064,0.0556,-0.84,-13.15,6,True,0.0,0.06,False,False
+PITJAC,No · Mason Rudolph: 1+ touchdowns,no,td,Mason Rudolph,PIT,KXNFLTD-26DEC14PITJAC-PITMRUDOLPH2-1,0.945,0.95,0.004,0.954,0.9444,-0.96,-1.0,6,True,0.0,-0.06,False,False
+PITJAC,Jaylen Warren: 1+ touchdowns,yes,td,Jaylen Warren,PIT,KXNFLTD-26DEC14PITJAC-PITJWARREN30-1,0.315,0.32,0.0155,0.3355,0.3157,-1.98,-5.9,7,True,0.0,0.07,False,False
+PITJAC,No · Jaylen Warren: 1+ touchdowns,no,td,Jaylen Warren,PIT,KXNFLTD-26DEC14PITJAC-PITJWARREN30-1,0.685,0.69,0.015,0.705,0.6843,-2.07,-2.93,7,True,0.0,-0.07,False,False
+PITJAC,Jaylen Warren: 2+ touchdowns,yes,td,Jaylen Warren,PIT,KXNFLTD-26DEC14PITJAC-PITJWARREN30-2,0.055,0.06,0.004,0.064,0.0563,-0.76,-11.94,7,True,0.3,0.13,False,False
+PITJAC,No · Jaylen Warren: 2+ touchdowns,no,td,Jaylen Warren,PIT,KXNFLTD-26DEC14PITJAC-PITJWARREN30-2,0.945,0.95,0.004,0.954,0.9437,-1.03,-1.08,7,True,0.3,-0.13,False,False
+PITJAC,Ameer Abdullah: 2+ touchdowns,yes,td,Ameer Abdullah,JAC,KXNFLTD-26DEC14PITJAC-JACAABDULLAH20-2,0.015,0.02,0.0014,0.0214,0.0204,-0.1,-4.71,7,True,0.3,0.54,False,False
+PITJAC,No · Ameer Abdullah: 2+ touchdowns,no,td,Ameer Abdullah,JAC,KXNFLTD-26DEC14PITJAC-JACAABDULLAH20-2,0.985,0.99,0.001,0.991,0.9796,-1.14,-1.15,7,True,0.3,-0.54,False,False
+PITJAC,Ameer Abdullah: 3+ touchdowns,yes,td,Ameer Abdullah,JAC,KXNFLTD-26DEC14PITJAC-JACAABDULLAH20-3,0.005,0.01,0.0007,0.0107,0.0017,-0.9,-83.79,7,True,0.3,-0.33,False,False
+PITJAC,Ameer Abdullah: 1+ touchdowns,yes,td,Ameer Abdullah,JAC,KXNFLTD-26DEC14PITJAC-JACAABDULLAH20-1,0.165,0.17,0.01,0.18,0.1839,0.39,2.18,7,True,0.0,1.89,False,False
+PITJAC,No · Ameer Abdullah: 1+ touchdowns,no,td,Ameer Abdullah,JAC,KXNFLTD-26DEC14PITJAC-JACAABDULLAH20-1,0.835,0.84,0.01,0.85,0.8161,-3.39,-3.99,7,True,0.0,-1.89,False,False
+PITJAC,J.K. Dobbins: 2+ touchdowns,yes,td,J.K. Dobbins,JAC,KXNFLTD-26DEC14PITJAC-JACJDOBBINS27-2,0.005,0.01,0.0007,0.0107,0.0072,-0.35,-33.02,6,True,0.3,0.22,False,False
+PITJAC,Josh Cameron: 2+ touchdowns,yes,td,Josh Cameron,JAC,KXNFLTD-26DEC14PITJAC-JACJCAMERON19-2,0.025,0.03,0.002,0.032,0.0251,-0.7,-21.71,7,True,0.3,0.01,False,False
+PITJAC,No · Josh Cameron: 2+ touchdowns,no,td,Josh Cameron,JAC,KXNFLTD-26DEC14PITJAC-JACJCAMERON19-2,0.975,0.98,0.002,0.982,0.9749,-0.71,-0.72,7,True,0.3,-0.01,False,False
+PITJAC,Brenton Strange: 1+ touchdowns,yes,td,Brenton Strange,JAC,KXNFLTD-26DEC14PITJAC-JACBSTRANGE85-1,0.195,0.2,0.0112,0.2112,0.2078,-0.34,-1.6,7,True,0.0,1.28,False,False
+PITJAC,No · Brenton Strange: 1+ touchdowns,no,td,Brenton Strange,JAC,KXNFLTD-26DEC14PITJAC-JACBSTRANGE85-1,0.805,0.81,0.0108,0.8208,0.7922,-2.87,-3.49,7,True,0.0,-1.28,False,False
+PITJAC,Tanner Koziol: 1+ touchdowns,yes,td,Tanner Koziol,JAC,KXNFLTD-26DEC14PITJAC-JACTKOZIOL88-1,0.04,0.05,0.0034,0.0534,0.058,0.46,8.63,6,True,0.0,1.8,False,False
+PITJAC,No · Tanner Koziol: 1+ touchdowns,no,td,Tanner Koziol,JAC,KXNFLTD-26DEC14PITJAC-JACTKOZIOL88-1,0.96,0.97,0.003,0.973,0.942,-3.1,-3.18,6,True,0.0,-1.8,False,False
+PITJAC,CJ Williams: 1+ touchdowns,yes,td,CJ Williams,JAC,KXNFLTD-26DEC14PITJAC-JACCWILLIAMS18-1,0.04,0.05,0.0034,0.0534,0.06,0.66,12.37,5,True,0.0,2.0,False,False
+PITJAC,No · CJ Williams: 1+ touchdowns,no,td,CJ Williams,JAC,KXNFLTD-26DEC14PITJAC-JACCWILLIAMS18-1,0.96,0.97,0.003,0.973,0.94,-3.3,-3.39,5,True,0.0,-2.0,False,False
+PITJAC,Quintin Morris: 1+ touchdowns,yes,td,Quintin Morris,JAC,KXNFLTD-26DEC14PITJAC-JACQMORRIS80-1,0.04,0.05,0.0034,0.0534,0.0632,0.99,18.49,5,True,0.0,2.32,False,False
+PITJAC,No · Quintin Morris: 1+ touchdowns,no,td,Quintin Morris,JAC,KXNFLTD-26DEC14PITJAC-JACQMORRIS80-1,0.96,0.97,0.003,0.973,0.9368,-3.62,-3.72,5,True,0.0,-2.32,False,False
+PITJAC,DK Metcalf: 1+ touchdowns,yes,td,DK Metcalf,PIT,KXNFLTD-26DEC14PITJAC-PITDMETCALF4-1,0.205,0.21,0.0117,0.2217,0.2113,-1.04,-4.67,7,True,0.0,0.63,False,False
+PITJAC,No · DK Metcalf: 1+ touchdowns,no,td,DK Metcalf,PIT,KXNFLTD-26DEC14PITJAC-PITDMETCALF4-1,0.795,0.8,0.0117,0.8117,0.7887,-2.3,-2.84,7,True,0.0,-0.63,False,False
+PITJAC,Nate Boerkircher: 2+ touchdowns,yes,td,Nate Boerkircher,JAC,KXNFLTD-26DEC14PITJAC-JACNBOERKIRCHER87-2,0.015,0.02,0.0014,0.0214,0.0071,-1.43,-67.0,6,True,0.3,-0.79,False,False
+PITJAC,No · Nate Boerkircher: 2+ touchdowns,no,td,Nate Boerkircher,JAC,KXNFLTD-26DEC14PITJAC-JACNBOERKIRCHER87-2,0.985,0.99,0.001,0.991,0.9929,0.19,0.2,6,True,0.3,0.79,False,False
+PITJAC,Brenton Strange: 2+ touchdowns,yes,td,Brenton Strange,JAC,KXNFLTD-26DEC14PITJAC-JACBSTRANGE85-2,0.025,0.03,0.002,0.032,0.0235,-0.86,-26.78,7,True,0.3,-0.15,False,False
+PITJAC,No · Brenton Strange: 2+ touchdowns,no,td,Brenton Strange,JAC,KXNFLTD-26DEC14PITJAC-JACBSTRANGE85-2,0.975,0.98,0.002,0.982,0.9765,-0.55,-0.56,7,True,0.3,0.15,False,False
+PITJAC,J.K. Dobbins: 1+ touchdowns,yes,td,J.K. Dobbins,JAC,KXNFLTD-26DEC14PITJAC-JACJDOBBINS27-1,0.095,0.1,0.0063,0.1063,0.1122,0.59,5.58,6,True,0.0,1.72,False,False
+PITJAC,No · J.K. Dobbins: 1+ touchdowns,no,td,J.K. Dobbins,JAC,KXNFLTD-26DEC14PITJAC-JACJDOBBINS27-1,0.905,0.91,0.006,0.916,0.8878,-2.82,-3.08,6,True,0.0,-1.72,False,False
+PITJAC,Germie Bernard: 1+ touchdowns,yes,td,Germie Bernard,PIT,KXNFLTD-26DEC14PITJAC-PITGBERNARD17-1,0.12,0.13,0.008,0.138,0.129,-0.9,-6.54,7,True,0.0,0.9,False,False
+PITJAC,No · Germie Bernard: 1+ touchdowns,no,td,Germie Bernard,PIT,KXNFLTD-26DEC14PITJAC-PITGBERNARD17-1,0.88,0.89,0.0073,0.8973,0.871,-2.63,-2.93,7,True,0.0,-0.9,False,False
+PITJAC,DK Metcalf: 2+ touchdowns,yes,td,DK Metcalf,PIT,KXNFLTD-26DEC14PITJAC-PITDMETCALF4-2,0.025,0.03,0.002,0.032,0.0243,-0.78,-24.2,7,True,0.3,-0.07,False,False
+PITJAC,No · DK Metcalf: 2+ touchdowns,no,td,DK Metcalf,PIT,KXNFLTD-26DEC14PITJAC-PITDMETCALF4-2,0.975,0.98,0.002,0.982,0.9757,-0.63,-0.64,7,True,0.3,0.07,False,False
