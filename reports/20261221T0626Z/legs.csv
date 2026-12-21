@@ -1,0 +1,449 @@
+game,leg,side,kind,player,team,ticker,kalshi_prob,ask,fee,all_in,fair_prob,edge_pts,ev_pct,books,one_sided,dist_from_line,edge_vs_mid_pts,passes,combo_leg
+NEKC,Kenneth Walker III: 3+ receptions,yes,receptions,Kenneth Walker III,KC,KXNFLREC-26DEC21NEKC-KCKWALKER9-3,0.535,0.54,0.0178,0.5578,0.5282,-2.96,-5.31,7,False,0.0,-0.68,False,False
+NEKC,No · Kenneth Walker III: 3+ receptions,no,receptions,Kenneth Walker III,KC,KXNFLREC-26DEC21NEKC-KCKWALKER9-3,0.465,0.47,0.0176,0.4876,0.4718,-1.58,-3.23,7,False,0.0,0.68,False,False
+NEKC,Rhamondre Stevenson: 3+ receptions,yes,receptions,Rhamondre Stevenson,NE,KXNFLREC-26DEC21NEKC-NERSTEVENSON38-3,0.625,0.63,0.0167,0.6467,0.6018,-4.48,-6.93,5,False,0.251,-2.32,False,False
+NEKC,No · Rhamondre Stevenson: 3+ receptions,no,receptions,Rhamondre Stevenson,NE,KXNFLREC-26DEC21NEKC-NERSTEVENSON38-3,0.375,0.38,0.0165,0.3965,0.3982,0.16,0.41,5,False,0.251,2.32,False,False
+NEKC,Eli Raridon: 4+ receptions,yes,receptions,Eli Raridon,NE,KXNFLREC-26DEC21NEKC-NEERARIDON82-4,0.2,0.22,0.0122,0.2322,0.2099,-2.23,-9.59,5,False,0.251,0.99,False,False
+NEKC,No · Eli Raridon: 4+ receptions,no,receptions,Eli Raridon,NE,KXNFLREC-26DEC21NEKC-NEERARIDON82-4,0.8,0.82,0.0108,0.8308,0.7901,-4.08,-4.91,5,False,0.251,-0.99,False,False
+NEKC,Eli Raridon: 5+ receptions,yes,receptions,Eli Raridon,NE,KXNFLREC-26DEC21NEKC-NEERARIDON82-5,0.09,0.12,0.0075,0.1275,0.1001,-2.73,-21.44,5,False,0.452,1.01,False,False
+NEKC,No · Eli Raridon: 5+ receptions,no,receptions,Eli Raridon,NE,KXNFLREC-26DEC21NEKC-NEERARIDON82-5,0.91,0.94,0.004,0.944,0.8999,-4.41,-4.68,5,False,0.452,-1.01,False,False
+NEKC,Travis Kelce: 3+ receptions,yes,receptions,Travis Kelce,KC,KXNFLREC-26DEC21NEKC-KCTKELCE87-3,0.72,0.73,0.0138,0.7438,0.6848,-5.9,-7.93,7,False,0.251,-3.52,False,False
+NEKC,No · Travis Kelce: 3+ receptions,no,receptions,Travis Kelce,KC,KXNFLREC-26DEC21NEKC-KCTKELCE87-3,0.28,0.29,0.0147,0.3047,0.3152,1.05,3.43,7,False,0.251,3.52,False,False
+NEKC,Rashee Rice: 2+ receptions,yes,receptions,Rashee Rice,KC,KXNFLREC-26DEC21NEKC-KCRRICE4-2,0.825,0.84,0.01,0.85,0.8436,-0.64,-0.76,7,False,0.588,1.86,False,True
+NEKC,No · Rashee Rice: 2+ receptions,no,receptions,Rashee Rice,KC,KXNFLREC-26DEC21NEKC-KCRRICE4-2,0.175,0.19,0.011,0.201,0.1564,-4.45,-22.16,7,False,0.588,-1.86,False,False
+NEKC,Hunter Henry: 2+ receptions,yes,receptions,Hunter Henry,NE,KXNFLREC-26DEC21NEKC-NEHHENRY85-2,0.755,0.78,0.0125,0.7925,0.793,0.05,0.06,7,False,0.336,3.8,False,True
+NEKC,No · Hunter Henry: 2+ receptions,no,receptions,Hunter Henry,NE,KXNFLREC-26DEC21NEKC-NEHHENRY85-2,0.245,0.27,0.0141,0.2841,0.207,-7.7,-27.11,7,False,0.336,-3.8,False,False
+NEKC,Hunter Henry: 5+ receptions,yes,receptions,Hunter Henry,NE,KXNFLREC-26DEC21NEKC-NEHHENRY85-5,0.17,0.19,0.011,0.201,0.2841,8.32,41.39,7,False,0.452,11.41,False,False
+NEKC,No · Hunter Henry: 5+ receptions,no,receptions,Hunter Henry,NE,KXNFLREC-26DEC21NEKC-NEHHENRY85-5,0.83,0.85,0.0091,0.8591,0.7159,-14.32,-16.67,7,False,0.452,-11.41,False,False
+NEKC,Mack Hollins: 5+ receptions,yes,receptions,Mack Hollins,NE,KXNFLREC-26DEC21NEKC-NEMHOLLINS13-5,0.185,0.21,0.0117,0.2217,0.2881,6.64,29.95,7,False,0.452,10.31,False,False
+NEKC,No · Mack Hollins: 5+ receptions,no,receptions,Mack Hollins,NE,KXNFLREC-26DEC21NEKC-NEMHOLLINS13-5,0.815,0.84,0.01,0.85,0.7119,-13.81,-16.25,7,False,0.452,-10.31,False,False
+NEKC,Rhamondre Stevenson: 2+ receptions,yes,receptions,Rhamondre Stevenson,NE,KXNFLREC-26DEC21NEKC-NERSTEVENSON38-2,0.82,0.84,0.01,0.85,0.7982,-5.18,-6.1,5,False,0.588,-2.18,False,False
+NEKC,No · Rhamondre Stevenson: 2+ receptions,no,receptions,Rhamondre Stevenson,NE,KXNFLREC-26DEC21NEKC-NERSTEVENSON38-2,0.18,0.2,0.0112,0.2112,0.2018,-0.94,-4.43,5,False,0.588,2.18,False,False
+NEKC,Rhamondre Stevenson: 5+ receptions,yes,receptions,Rhamondre Stevenson,NE,KXNFLREC-26DEC21NEKC-NERSTEVENSON38-5,0.24,0.26,0.0137,0.2737,0.3052,3.16,11.53,5,False,0.201,6.52,False,False
+NEKC,No · Rhamondre Stevenson: 5+ receptions,no,receptions,Rhamondre Stevenson,NE,KXNFLREC-26DEC21NEKC-NERSTEVENSON38-5,0.76,0.78,0.0125,0.7925,0.6948,-9.77,-12.33,5,False,0.201,-6.52,False,False
+NEKC,Kenneth Walker III: 2+ receptions,yes,receptions,Kenneth Walker III,KC,KXNFLREC-26DEC21NEKC-KCKWALKER9-2,0.74,0.76,0.0131,0.7731,0.714,-5.9,-7.64,7,False,0.336,-2.6,False,False
+NEKC,No · Kenneth Walker III: 2+ receptions,no,receptions,Kenneth Walker III,KC,KXNFLREC-26DEC21NEKC-KCKWALKER9-2,0.26,0.28,0.0143,0.2943,0.286,-0.83,-2.83,7,False,0.336,2.6,False,False
+NEKC,Cyrus Allen: 2+ receptions,yes,receptions,Cyrus Allen,KC,KXNFLREC-26DEC21NEKC-KCCALLEN13-2,0.435,0.44,0.0173,0.4573,0.4562,-0.11,-0.24,7,False,0.0,2.12,False,False
+NEKC,No · Cyrus Allen: 2+ receptions,no,receptions,Cyrus Allen,KC,KXNFLREC-26DEC21NEKC-KCCALLEN13-2,0.565,0.57,0.0176,0.5876,0.5438,-4.38,-7.45,7,False,0.0,-2.12,False,False
+NEKC,Josh Downs: 3+ receptions,yes,receptions,Josh Downs,KC,KXNFLREC-26DEC21NEKC-KCJDOWNS2-3,0.755,0.76,0.0131,0.7731,0.7632,-0.99,-1.28,7,False,0.251,0.82,False,True
+NEKC,No · Josh Downs: 3+ receptions,no,receptions,Josh Downs,KC,KXNFLREC-26DEC21NEKC-KCJDOWNS2-3,0.245,0.25,0.0133,0.2632,0.2368,-2.64,-10.03,7,False,0.251,-0.82,False,False
+NEKC,Josh Downs: 2+ receptions,yes,receptions,Josh Downs,KC,KXNFLREC-26DEC21NEKC-KCJDOWNS2-2,0.89,0.92,0.006,0.926,0.8489,-7.71,-8.33,4,False,0.588,-4.11,False,False
+NEKC,No · Josh Downs: 2+ receptions,no,receptions,Josh Downs,KC,KXNFLREC-26DEC21NEKC-KCJDOWNS2-2,0.11,0.14,0.0085,0.1485,0.1511,0.27,1.79,4,False,0.588,4.11,False,False
+NEKC,Josh Downs: 4+ receptions,yes,receptions,Josh Downs,KC,KXNFLREC-26DEC21NEKC-KCJDOWNS2-4,0.575,0.58,0.0171,0.5971,0.5917,-0.53,-0.89,7,False,0.0,1.67,False,False
+NEKC,No · Josh Downs: 4+ receptions,no,receptions,Josh Downs,KC,KXNFLREC-26DEC21NEKC-KCJDOWNS2-4,0.425,0.43,0.0174,0.4474,0.4083,-3.91,-8.74,7,False,0.0,-1.67,False,False
+NEKC,Josh Downs: 5+ receptions,yes,receptions,Josh Downs,KC,KXNFLREC-26DEC21NEKC-KCJDOWNS2-5,0.385,0.39,0.0168,0.4068,0.3982,-0.86,-2.12,7,False,0.201,1.32,False,False
+NEKC,No · Josh Downs: 5+ receptions,no,receptions,Josh Downs,KC,KXNFLREC-26DEC21NEKC-KCJDOWNS2-5,0.615,0.62,0.0169,0.6369,0.6018,-3.51,-5.5,7,False,0.201,-1.32,False,False
+NEKC,Josh Downs: 7+ receptions,yes,receptions,Josh Downs,KC,KXNFLREC-26DEC21NEKC-KCJDOWNS2-7,0.12,0.15,0.0089,0.1589,0.1316,-2.73,-17.2,3,False,0.511,1.16,False,False
+NEKC,No · Josh Downs: 7+ receptions,no,receptions,Josh Downs,KC,KXNFLREC-26DEC21NEKC-KCJDOWNS2-7,0.88,0.91,0.006,0.916,0.8684,-4.76,-5.2,3,False,0.511,-1.16,False,False
+NEKC,Emmett Johnson: 2+ receptions,yes,receptions,Emmett Johnson,KC,KXNFLREC-26DEC21NEKC-KCEJOHNSON10-2,0.55,0.56,0.0176,0.5776,0.5571,-2.06,-3.56,7,False,0.0,0.71,False,False
+NEKC,No · Emmett Johnson: 2+ receptions,no,receptions,Emmett Johnson,KC,KXNFLREC-26DEC21NEKC-KCEJOHNSON10-2,0.45,0.46,0.0176,0.4776,0.4429,-3.47,-7.27,7,False,0.0,-0.71,False,False
+NEKC,Travis Kelce: 2+ receptions,yes,receptions,Travis Kelce,KC,KXNFLREC-26DEC21NEKC-KCTKELCE87-2,0.875,0.89,0.0073,0.8973,0.85,-4.73,-5.27,7,False,0.588,-2.5,False,False
+NEKC,No · Travis Kelce: 2+ receptions,no,receptions,Travis Kelce,KC,KXNFLREC-26DEC21NEKC-KCTKELCE87-2,0.125,0.14,0.0085,0.1485,0.15,0.16,1.06,7,False,0.588,2.5,False,False
+NEKC,Travis Kelce: 6+ receptions,yes,receptions,Travis Kelce,KC,KXNFLREC-26DEC21NEKC-KCTKELCE87-6,0.195,0.22,0.0122,0.2322,0.2087,-2.35,-10.13,7,False,0.368,1.37,False,False
+NEKC,No · Travis Kelce: 6+ receptions,no,receptions,Travis Kelce,KC,KXNFLREC-26DEC21NEKC-KCTKELCE87-6,0.805,0.83,0.01,0.84,0.7913,-4.87,-5.8,7,False,0.368,-1.37,False,False
+NEKC,Travis Kelce: 5+ receptions,yes,receptions,Travis Kelce,KC,KXNFLREC-26DEC21NEKC-KCTKELCE87-5,0.355,0.36,0.0163,0.3763,0.3349,-4.14,-11.0,7,False,0.201,-2.01,False,False
+NEKC,No · Travis Kelce: 5+ receptions,no,receptions,Travis Kelce,KC,KXNFLREC-26DEC21NEKC-KCTKELCE87-5,0.645,0.65,0.016,0.666,0.6651,-0.09,-0.13,7,False,0.201,2.01,False,True
+NEKC,Travis Kelce: 4+ receptions,yes,receptions,Travis Kelce,KC,KXNFLREC-26DEC21NEKC-KCTKELCE87-4,0.545,0.55,0.0178,0.5678,0.5371,-3.06,-5.4,7,False,0.0,-0.79,False,False
+NEKC,No · Travis Kelce: 4+ receptions,no,receptions,Travis Kelce,KC,KXNFLREC-26DEC21NEKC-KCTKELCE87-4,0.455,0.46,0.0176,0.4776,0.4629,-1.48,-3.09,7,False,0.0,0.79,False,False
+NEKC,Rashee Rice: 3+ receptions,yes,receptions,Rashee Rice,KC,KXNFLREC-26DEC21NEKC-KCRRICE4-3,0.62,0.63,0.0167,0.6467,0.6391,-0.76,-1.17,7,False,0.251,1.91,False,True
+NEKC,No · Rashee Rice: 3+ receptions,no,receptions,Rashee Rice,KC,KXNFLREC-26DEC21NEKC-KCRRICE4-3,0.38,0.39,0.0168,0.4068,0.3609,-4.59,-11.29,7,False,0.251,-1.91,False,False
+NEKC,Rashee Rice: 5+ receptions,yes,receptions,Rashee Rice,KC,KXNFLREC-26DEC21NEKC-KCRRICE4-5,0.25,0.27,0.0141,0.2841,0.2698,-1.42,-5.01,7,False,0.201,1.98,False,False
+NEKC,No · Rashee Rice: 5+ receptions,no,receptions,Rashee Rice,KC,KXNFLREC-26DEC21NEKC-KCRRICE4-5,0.75,0.77,0.0125,0.7825,0.7302,-5.23,-6.69,7,False,0.201,-1.98,False,False
+NEKC,Rashee Rice: 6+ receptions,yes,receptions,Rashee Rice,KC,KXNFLREC-26DEC21NEKC-KCRRICE4-6,0.135,0.16,0.0095,0.1695,0.1617,-0.79,-4.64,7,False,0.368,2.67,False,False
+NEKC,No · Rashee Rice: 6+ receptions,no,receptions,Rashee Rice,KC,KXNFLREC-26DEC21NEKC-KCRRICE4-6,0.865,0.89,0.0073,0.8973,0.8383,-5.89,-6.57,7,False,0.368,-2.67,False,False
+NEKC,Kenneth Walker III: 5+ receptions,yes,receptions,Kenneth Walker III,KC,KXNFLREC-26DEC21NEKC-KCKWALKER9-5,0.155,0.18,0.0104,0.1904,0.2418,5.14,27.0,7,False,0.452,8.68,False,False
+NEKC,No · Kenneth Walker III: 5+ receptions,no,receptions,Kenneth Walker III,KC,KXNFLREC-26DEC21NEKC-KCKWALKER9-5,0.845,0.87,0.0082,0.8782,0.7582,-11.99,-13.66,7,False,0.452,-8.68,False,False
+NEKC,Xavier Worthy: 2+ receptions,yes,receptions,Xavier Worthy,KC,KXNFLREC-26DEC21NEKC-KCXWORTHY1-2,0.395,0.4,0.0168,0.4168,0.3736,-4.32,-10.37,7,False,0.0,-2.14,False,False
+NEKC,No · Xavier Worthy: 2+ receptions,no,receptions,Xavier Worthy,KC,KXNFLREC-26DEC21NEKC-KCXWORTHY1-2,0.605,0.61,0.0169,0.6269,0.6264,-0.05,-0.07,7,False,0.0,2.14,False,True
+NEKC,Romeo Doubs: 2+ receptions,yes,receptions,Romeo Doubs,NE,KXNFLREC-26DEC21NEKC-NERDOUBS87-2,0.705,0.72,0.0146,0.7346,0.6709,-6.37,-8.67,7,False,0.336,-3.41,False,False
+NEKC,No · Romeo Doubs: 2+ receptions,no,receptions,Romeo Doubs,NE,KXNFLREC-26DEC21NEKC-NERDOUBS87-2,0.295,0.31,0.015,0.325,0.3291,0.41,1.25,7,False,0.336,3.41,False,False
+NEKC,Romeo Doubs: 3+ receptions,yes,receptions,Romeo Doubs,NE,KXNFLREC-26DEC21NEKC-NERDOUBS87-3,0.47,0.48,0.0175,0.4975,0.4778,-1.97,-3.97,7,False,0.0,0.78,False,False
+NEKC,No · Romeo Doubs: 3+ receptions,no,receptions,Romeo Doubs,NE,KXNFLREC-26DEC21NEKC-NERDOUBS87-3,0.53,0.54,0.0178,0.5578,0.5222,-3.55,-6.37,7,False,0.0,-0.78,False,False
+NEKC,Romeo Doubs: 4+ receptions,yes,receptions,Romeo Doubs,NE,KXNFLREC-26DEC21NEKC-NERDOUBS87-4,0.27,0.29,0.0147,0.3047,0.3044,-0.03,-0.09,7,False,0.251,3.44,False,False
+NEKC,No · Romeo Doubs: 4+ receptions,no,receptions,Romeo Doubs,NE,KXNFLREC-26DEC21NEKC-NERDOUBS87-4,0.73,0.75,0.0138,0.7638,0.6956,-6.83,-8.94,7,False,0.251,-3.44,False,False
+NEKC,Romeo Doubs: 5+ receptions,yes,receptions,Romeo Doubs,NE,KXNFLREC-26DEC21NEKC-NERDOUBS87-5,0.14,0.17,0.01,0.18,0.1904,1.04,5.78,7,False,0.452,5.04,False,False
+NEKC,No · Romeo Doubs: 5+ receptions,no,receptions,Romeo Doubs,NE,KXNFLREC-26DEC21NEKC-NERDOUBS87-5,0.86,0.89,0.0073,0.8973,0.8096,-8.77,-9.77,7,False,0.452,-5.04,False,False
+NEKC,Mack Hollins: 2+ receptions,yes,receptions,Mack Hollins,NE,KXNFLREC-26DEC21NEKC-NEMHOLLINS13-2,0.755,0.77,0.0125,0.7825,0.7694,-1.31,-1.67,7,False,0.336,1.44,False,True
+NEKC,No · Mack Hollins: 2+ receptions,no,receptions,Mack Hollins,NE,KXNFLREC-26DEC21NEKC-NEMHOLLINS13-2,0.245,0.26,0.0137,0.2737,0.2306,-4.31,-15.75,7,False,0.336,-1.44,False,False
+NEKC,Mack Hollins: 4+ receptions,yes,receptions,Mack Hollins,NE,KXNFLREC-26DEC21NEKC-NEMHOLLINS13-4,0.335,0.35,0.0161,0.3661,0.4304,6.44,17.58,7,False,0.251,9.54,False,False
+NEKC,No · Mack Hollins: 4+ receptions,no,receptions,Mack Hollins,NE,KXNFLREC-26DEC21NEKC-NEMHOLLINS13-4,0.665,0.68,0.0157,0.6957,0.5696,-12.61,-18.13,7,False,0.251,-9.54,False,False
+NEKC,Eli Raridon: 2+ receptions,yes,receptions,Eli Raridon,NE,KXNFLREC-26DEC21NEKC-NEERARIDON82-2,0.61,0.62,0.0169,0.6369,0.5911,-4.58,-7.19,7,False,0.336,-1.89,False,False
+NEKC,No · Eli Raridon: 2+ receptions,no,receptions,Eli Raridon,NE,KXNFLREC-26DEC21NEKC-NEERARIDON82-2,0.39,0.4,0.0168,0.4168,0.4089,-0.79,-1.89,7,False,0.336,1.89,False,False
+NEKC,Eli Raridon: 3+ receptions,yes,receptions,Eli Raridon,NE,KXNFLREC-26DEC21NEKC-NEERARIDON82-3,0.375,0.38,0.0165,0.3965,0.3836,-1.3,-3.27,5,False,0.0,0.86,False,False
+NEKC,No · Eli Raridon: 3+ receptions,no,receptions,Eli Raridon,NE,KXNFLREC-26DEC21NEKC-NEERARIDON82-3,0.625,0.63,0.0167,0.6467,0.6164,-3.02,-4.67,5,False,0.0,-0.86,False,False
+NEKC,Rhamondre Stevenson: 4+ receptions,yes,receptions,Rhamondre Stevenson,NE,KXNFLREC-26DEC21NEKC-NERSTEVENSON38-4,0.42,0.43,0.0174,0.4474,0.4369,-1.05,-2.35,5,False,0.0,1.69,False,False
+NEKC,No · Rhamondre Stevenson: 4+ receptions,no,receptions,Rhamondre Stevenson,NE,KXNFLREC-26DEC21NEKC-NERSTEVENSON38-4,0.58,0.59,0.0175,0.6075,0.5631,-4.44,-7.3,5,False,0.0,-1.69,False,False
+NEKC,Rashee Rice: 4+ receptions,yes,receptions,Rashee Rice,KC,KXNFLREC-26DEC21NEKC-KCRRICE4-4,0.43,0.44,0.0173,0.4573,0.4218,-3.55,-7.77,7,False,0.0,-0.82,False,False
+NEKC,No · Rashee Rice: 4+ receptions,no,receptions,Rashee Rice,KC,KXNFLREC-26DEC21NEKC-KCRRICE4-4,0.57,0.58,0.0171,0.5971,0.5782,-1.88,-3.15,7,False,0.0,0.82,False,False
+NEKC,Mack Hollins: 3+ receptions,yes,receptions,Mack Hollins,NE,KXNFLREC-26DEC21NEKC-NEMHOLLINS13-3,0.54,0.55,0.0178,0.5678,0.5568,-1.1,-1.93,7,False,0.0,1.68,False,False
+NEKC,No · Mack Hollins: 3+ receptions,no,receptions,Mack Hollins,NE,KXNFLREC-26DEC21NEKC-NEMHOLLINS13-3,0.46,0.47,0.0176,0.4876,0.4432,-4.44,-9.11,7,False,0.0,-1.68,False,False
+NEKC,Josh Downs: 6+ receptions,yes,receptions,Josh Downs,KC,KXNFLREC-26DEC21NEKC-KCJDOWNS2-6,0.225,0.25,0.0133,0.2632,0.2518,-1.15,-4.36,7,False,0.368,2.68,False,False
+NEKC,No · Josh Downs: 6+ receptions,no,receptions,Josh Downs,KC,KXNFLREC-26DEC21NEKC-KCJDOWNS2-6,0.775,0.8,0.0117,0.8117,0.7482,-6.34,-7.82,7,False,0.368,-2.68,False,False
+NEKC,Kenneth Walker III: 4+ receptions,yes,receptions,Kenneth Walker III,KC,KXNFLREC-26DEC21NEKC-KCKWALKER9-4,0.295,0.32,0.0155,0.3355,0.3796,4.41,13.14,7,False,0.251,8.46,False,False
+NEKC,No · Kenneth Walker III: 4+ receptions,no,receptions,Kenneth Walker III,KC,KXNFLREC-26DEC21NEKC-KCKWALKER9-4,0.705,0.73,0.0138,0.7438,0.6204,-12.34,-16.59,7,False,0.251,-8.46,False,False
+NEKC,Rhamondre Stevenson: 6+ receptions,yes,receptions,Rhamondre Stevenson,NE,KXNFLREC-26DEC21NEKC-NERSTEVENSON38-6,0.135,0.15,0.0089,0.1589,0.1878,2.88,18.15,4,False,0.368,5.28,False,False
+NEKC,No · Rhamondre Stevenson: 6+ receptions,no,receptions,Rhamondre Stevenson,NE,KXNFLREC-26DEC21NEKC-NERSTEVENSON38-6,0.865,0.88,0.0082,0.8882,0.8122,-7.6,-8.55,4,False,0.368,-5.28,False,False
+NEKC,Hunter Henry: 3+ receptions,yes,receptions,Hunter Henry,NE,KXNFLREC-26DEC21NEKC-NEHHENRY85-3,0.545,0.55,0.0178,0.5678,0.547,-2.08,-3.66,7,False,0.0,0.2,False,False
+NEKC,No · Hunter Henry: 3+ receptions,no,receptions,Hunter Henry,NE,KXNFLREC-26DEC21NEKC-NEHHENRY85-3,0.455,0.46,0.0176,0.4776,0.453,-2.46,-5.15,7,False,0.0,-0.2,False,False
+NEKC,Noah Gray: 2+ receptions,yes,receptions,Noah Gray,KC,KXNFLREC-26DEC21NEKC-KCNGRAY83-2,0.435,0.44,0.0173,0.4573,0.426,-3.13,-6.84,7,False,0.0,-0.9,False,False
+NEKC,No · Noah Gray: 2+ receptions,no,receptions,Noah Gray,KC,KXNFLREC-26DEC21NEKC-KCNGRAY83-2,0.565,0.57,0.0176,0.5876,0.574,-1.36,-2.32,7,False,0.0,0.9,False,False
+NEKC,Hunter Henry: 4+ receptions,yes,receptions,Hunter Henry,NE,KXNFLREC-26DEC21NEKC-NEHHENRY85-4,0.32,0.34,0.0159,0.3559,0.4375,8.16,22.94,7,False,0.251,11.75,False,False
+NEKC,No · Hunter Henry: 4+ receptions,no,receptions,Hunter Henry,NE,KXNFLREC-26DEC21NEKC-NEHHENRY85-4,0.68,0.7,0.015,0.715,0.5625,-15.25,-21.33,7,False,0.251,-11.75,False,False
+NEKC,Cyrus Allen: 25+ receiving yards,yes,rec_yds,Cyrus Allen,KC,KXNFLRECYDS-26DEC21NEKC-KCCALLEN13-25,0.4,0.41,0.0171,0.4271,0.4231,-0.4,-0.93,8,False,0.218,2.31,False,False
+NEKC,No · Cyrus Allen: 25+ receiving yards,no,rec_yds,Cyrus Allen,KC,KXNFLRECYDS-26DEC21NEKC-KCCALLEN13-25,0.6,0.61,0.0169,0.6269,0.5769,-5.0,-7.98,8,False,0.218,-2.31,False,False
+NEKC,Emmett Johnson: 10+ receiving yards,yes,rec_yds,Emmett Johnson,KC,KXNFLRECYDS-26DEC21NEKC-KCEJOHNSON10-10,0.58,0.6,0.0169,0.6169,0.5466,-7.02,-11.39,8,False,0.323,-3.34,False,False
+NEKC,No · Emmett Johnson: 10+ receiving yards,no,rec_yds,Emmett Johnson,KC,KXNFLRECYDS-26DEC21NEKC-KCEJOHNSON10-10,0.42,0.44,0.0173,0.4573,0.4534,-0.39,-0.86,8,False,0.323,3.34,False,False
+NEKC,Emmett Johnson: 25+ receiving yards,yes,rec_yds,Emmett Johnson,KC,KXNFLRECYDS-26DEC21NEKC-KCEJOHNSON10-25,0.27,0.29,0.0147,0.3047,0.3782,7.35,24.12,8,False,0.565,10.82,False,False
+NEKC,No · Emmett Johnson: 25+ receiving yards,no,rec_yds,Emmett Johnson,KC,KXNFLRECYDS-26DEC21NEKC-KCEJOHNSON10-25,0.73,0.75,0.0138,0.7638,0.6218,-14.21,-18.6,8,False,0.565,-10.82,False,False
+NEKC,Cyrus Allen: 50+ receiving yards,yes,rec_yds,Cyrus Allen,KC,KXNFLRECYDS-26DEC21NEKC-KCCALLEN13-50,0.155,0.18,0.0104,0.1904,0.1656,-2.48,-13.03,2,False,0.902,1.06,False,False
+NEKC,No · Cyrus Allen: 50+ receiving yards,no,rec_yds,Cyrus Allen,KC,KXNFLRECYDS-26DEC21NEKC-KCCALLEN13-50,0.845,0.87,0.0082,0.8782,0.8344,-4.37,-4.98,2,False,0.902,-1.06,False,False
+NEKC,Rhamondre Stevenson: 20+ receiving yards,yes,rec_yds,Rhamondre Stevenson,NE,KXNFLRECYDS-26DEC21NEKC-NERSTEVENSON38-20,0.495,0.5,0.0175,0.5175,0.4814,-3.61,-6.97,6,False,0.05,-1.36,False,False
+NEKC,No · Rhamondre Stevenson: 20+ receiving yards,no,rec_yds,Rhamondre Stevenson,NE,KXNFLRECYDS-26DEC21NEKC-NERSTEVENSON38-20,0.505,0.51,0.0179,0.5279,0.5186,-0.93,-1.77,6,False,0.05,1.36,False,False
+NEKC,Travis Kelce: 20+ receiving yards,yes,rec_yds,Travis Kelce,KC,KXNFLRECYDS-26DEC21NEKC-KCTKELCE87-20,0.8,0.81,0.0108,0.8208,0.8024,-1.84,-2.25,8,False,0.729,0.24,False,True
+NEKC,No · Travis Kelce: 20+ receiving yards,no,rec_yds,Travis Kelce,KC,KXNFLRECYDS-26DEC21NEKC-KCTKELCE87-20,0.2,0.21,0.0117,0.2217,0.1976,-2.41,-10.87,8,False,0.729,-0.24,False,False
+NEKC,Travis Kelce: 40+ receiving yards,yes,rec_yds,Travis Kelce,KC,KXNFLRECYDS-26DEC21NEKC-KCTKELCE87-40,0.535,0.54,0.0178,0.5578,0.5279,-2.98,-5.35,8,False,0.048,-0.71,False,False
+NEKC,No · Travis Kelce: 40+ receiving yards,no,rec_yds,Travis Kelce,KC,KXNFLRECYDS-26DEC21NEKC-KCTKELCE87-40,0.465,0.47,0.0176,0.4876,0.4721,-1.56,-3.19,8,False,0.048,0.71,False,False
+NEKC,Josh Downs: 25+ receiving yards,yes,rec_yds,Josh Downs,KC,KXNFLRECYDS-26DEC21NEKC-KCJDOWNS2-25,0.715,0.72,0.0146,0.7346,0.7124,-2.22,-3.02,8,False,0.511,-0.26,False,False
+NEKC,No · Josh Downs: 25+ receiving yards,no,rec_yds,Josh Downs,KC,KXNFLRECYDS-26DEC21NEKC-KCJDOWNS2-25,0.285,0.29,0.0147,0.3047,0.2876,-1.71,-5.62,8,False,0.511,0.26,False,False
+NEKC,Noah Gray: 15+ receiving yards,yes,rec_yds,Noah Gray,KC,KXNFLRECYDS-26DEC21NEKC-KCNGRAY83-15,0.425,0.45,0.0177,0.4677,0.4217,-4.61,-9.85,7,False,0.298,-0.33,False,False
+NEKC,No · Noah Gray: 15+ receiving yards,no,rec_yds,Noah Gray,KC,KXNFLRECYDS-26DEC21NEKC-KCNGRAY83-15,0.575,0.6,0.0169,0.6169,0.5783,-3.85,-6.25,7,False,0.298,0.33,False,False
+NEKC,Noah Gray: 10+ receiving yards,yes,rec_yds,Noah Gray,KC,KXNFLRECYDS-26DEC21NEKC-KCNGRAY83-10,0.545,0.55,0.0178,0.5678,0.5406,-2.72,-4.78,7,False,0.091,-0.44,False,False
+NEKC,No · Noah Gray: 10+ receiving yards,no,rec_yds,Noah Gray,KC,KXNFLRECYDS-26DEC21NEKC-KCNGRAY83-10,0.455,0.46,0.0176,0.4776,0.4594,-1.82,-3.82,7,False,0.091,0.44,False,False
+NEKC,Noah Gray: 25+ receiving yards,yes,rec_yds,Noah Gray,KC,KXNFLRECYDS-26DEC21NEKC-KCNGRAY83-25,0.245,0.25,0.0133,0.2632,0.2378,-2.54,-9.65,7,False,0.796,-0.72,False,False
+NEKC,No · Noah Gray: 25+ receiving yards,no,rec_yds,Noah Gray,KC,KXNFLRECYDS-26DEC21NEKC-KCNGRAY83-25,0.755,0.76,0.0131,0.7731,0.7622,-1.09,-1.41,7,False,0.796,0.72,False,True
+NEKC,Rashee Rice: 15+ receiving yards,yes,rec_yds,Rashee Rice,KC,KXNFLRECYDS-26DEC21NEKC-KCRRICE4-15,0.775,0.79,0.0117,0.8017,0.8002,-0.15,-0.18,8,False,0.856,2.52,False,True
+NEKC,No · Rashee Rice: 15+ receiving yards,no,rec_yds,Rashee Rice,KC,KXNFLRECYDS-26DEC21NEKC-KCRRICE4-15,0.225,0.24,0.0129,0.2529,0.1998,-5.31,-21.0,8,False,0.856,-2.52,False,False
+NEKC,Mack Hollins: 30+ receiving yards,yes,rec_yds,Mack Hollins,NE,KXNFLRECYDS-26DEC21NEKC-NEMHOLLINS13-30,0.475,0.48,0.0175,0.4975,0.4868,-1.07,-2.16,8,False,0.033,1.18,False,False
+NEKC,No · Mack Hollins: 30+ receiving yards,no,rec_yds,Mack Hollins,NE,KXNFLRECYDS-26DEC21NEKC-NEMHOLLINS13-30,0.525,0.53,0.0178,0.5478,0.5132,-3.45,-6.3,8,False,0.033,-1.18,False,False
+NEKC,Rashee Rice: 20+ receiving yards,yes,rec_yds,Rashee Rice,KC,KXNFLRECYDS-26DEC21NEKC-KCRRICE4-20,0.71,0.73,0.0138,0.7438,0.7274,-1.65,-2.21,8,False,0.577,1.74,False,True
+NEKC,No · Rashee Rice: 20+ receiving yards,no,rec_yds,Rashee Rice,KC,KXNFLRECYDS-26DEC21NEKC-KCRRICE4-20,0.29,0.31,0.015,0.325,0.2726,-5.24,-16.12,8,False,0.577,-1.74,False,False
+NEKC,Rashee Rice: 25+ receiving yards,yes,rec_yds,Rashee Rice,KC,KXNFLRECYDS-26DEC21NEKC-KCRRICE4-25,0.655,0.66,0.016,0.676,0.655,-2.1,-3.1,8,False,0.359,0.0,False,True
+NEKC,No · Rashee Rice: 25+ receiving yards,no,rec_yds,Rashee Rice,KC,KXNFLRECYDS-26DEC21NEKC-KCRRICE4-25,0.345,0.35,0.0161,0.3661,0.345,-2.11,-5.77,8,False,0.359,-0.0,False,False
+NEKC,Travis Kelce: 80+ receiving yards,yes,rec_yds,Travis Kelce,KC,KXNFLRECYDS-26DEC21NEKC-KCTKELCE87-80,0.145,0.15,0.0089,0.1589,0.1236,-3.53,-22.22,8,False,0.639,-2.14,False,False
+NEKC,No · Travis Kelce: 80+ receiving yards,no,rec_yds,Travis Kelce,KC,KXNFLRECYDS-26DEC21NEKC-KCTKELCE87-80,0.855,0.86,0.0091,0.8691,0.8764,0.73,0.84,8,False,0.639,2.14,False,True
+NEKC,Xavier Worthy: 30+ receiving yards,yes,rec_yds,Xavier Worthy,KC,KXNFLRECYDS-26DEC21NEKC-KCXWORTHY1-30,0.28,0.29,0.0147,0.3047,0.3835,7.88,25.87,7,False,0.677,10.35,False,False
+NEKC,No · Xavier Worthy: 30+ receiving yards,no,rec_yds,Xavier Worthy,KC,KXNFLRECYDS-26DEC21NEKC-KCXWORTHY1-30,0.72,0.73,0.0138,0.7438,0.6165,-12.74,-17.12,7,False,0.677,-10.35,False,False
+NEKC,Rashee Rice: 30+ receiving yards,yes,rec_yds,Rashee Rice,KC,KXNFLRECYDS-26DEC21NEKC-KCRRICE4-30,0.575,0.59,0.0175,0.6075,0.5678,-3.97,-6.53,8,False,0.18,-0.72,False,False
+NEKC,No · Rashee Rice: 30+ receiving yards,no,rec_yds,Rashee Rice,KC,KXNFLRECYDS-26DEC21NEKC-KCRRICE4-30,0.425,0.44,0.0173,0.4573,0.4322,-2.51,-5.49,8,False,0.18,0.72,False,False
+NEKC,Cyrus Allen: 15+ receiving yards,yes,rec_yds,Cyrus Allen,KC,KXNFLRECYDS-26DEC21NEKC-KCCALLEN13-15,0.58,0.59,0.0175,0.6075,0.598,-0.95,-1.57,8,False,0.28,1.8,False,False
+NEKC,No · Cyrus Allen: 15+ receiving yards,no,rec_yds,Cyrus Allen,KC,KXNFLRECYDS-26DEC21NEKC-KCCALLEN13-15,0.42,0.43,0.0174,0.4474,0.402,-4.54,-10.14,8,False,0.28,-1.8,False,False
+NEKC,Cyrus Allen: 20+ receiving yards,yes,rec_yds,Cyrus Allen,KC,KXNFLRECYDS-26DEC21NEKC-KCCALLEN13-20,0.495,0.5,0.0175,0.5175,0.5038,-1.37,-2.65,8,False,0.0,0.88,False,False
+NEKC,No · Cyrus Allen: 20+ receiving yards,no,rec_yds,Cyrus Allen,KC,KXNFLRECYDS-26DEC21NEKC-KCCALLEN13-20,0.505,0.51,0.0179,0.5279,0.4962,-3.17,-6.0,8,False,0.0,-0.88,False,False
+NEKC,Josh Downs: 30+ receiving yards,yes,rec_yds,Josh Downs,KC,KXNFLRECYDS-26DEC21NEKC-KCJDOWNS2-30,0.645,0.65,0.016,0.666,0.649,-1.7,-2.55,8,False,0.332,0.4,False,True
+NEKC,No · Josh Downs: 30+ receiving yards,no,rec_yds,Josh Downs,KC,KXNFLRECYDS-26DEC21NEKC-KCJDOWNS2-30,0.355,0.36,0.0163,0.3763,0.351,-2.53,-6.73,8,False,0.332,-0.4,False,False
+NEKC,Josh Downs: 80+ receiving yards,yes,rec_yds,Josh Downs,KC,KXNFLRECYDS-26DEC21NEKC-KCJDOWNS2-80,0.155,0.16,0.0095,0.1695,0.1454,-2.41,-14.23,8,False,0.639,-0.96,False,False
+NEKC,No · Josh Downs: 80+ receiving yards,no,rec_yds,Josh Downs,KC,KXNFLRECYDS-26DEC21NEKC-KCJDOWNS2-80,0.845,0.85,0.0091,0.8591,0.8546,-0.45,-0.52,8,False,0.639,0.96,False,True
+NEKC,Josh Downs: 100+ receiving yards,yes,rec_yds,Josh Downs,KC,KXNFLRECYDS-26DEC21NEKC-KCJDOWNS2-100,0.06,0.08,0.0052,0.0852,0.0651,-2.01,-23.56,7,False,0.861,0.51,False,False
+NEKC,No · Josh Downs: 100+ receiving yards,no,rec_yds,Josh Downs,KC,KXNFLRECYDS-26DEC21NEKC-KCJDOWNS2-100,0.94,0.96,0.003,0.963,0.9349,-2.81,-2.92,7,False,0.861,-0.51,False,False
+NEKC,Emmett Johnson: 15+ receiving yards,yes,rec_yds,Emmett Johnson,KC,KXNFLRECYDS-26DEC21NEKC-KCEJOHNSON10-15,0.475,0.48,0.0175,0.4975,0.4885,-0.9,-1.8,8,False,0.067,1.35,False,False
+NEKC,No · Emmett Johnson: 15+ receiving yards,no,rec_yds,Emmett Johnson,KC,KXNFLRECYDS-26DEC21NEKC-KCEJOHNSON10-15,0.525,0.53,0.0178,0.5478,0.5115,-3.63,-6.63,8,False,0.067,-1.35,False,False
+NEKC,Emmett Johnson: 30+ receiving yards,yes,rec_yds,Emmett Johnson,KC,KXNFLRECYDS-26DEC21NEKC-KCEJOHNSON10-30,0.225,0.24,0.0129,0.2529,0.3284,7.55,29.85,8,False,0.744,10.34,False,False
+NEKC,No · Emmett Johnson: 30+ receiving yards,no,rec_yds,Emmett Johnson,KC,KXNFLRECYDS-26DEC21NEKC-KCEJOHNSON10-30,0.775,0.79,0.0117,0.8017,0.6716,-13.01,-16.23,8,False,0.744,-10.34,False,False
+NEKC,Travis Kelce: 50+ receiving yards,yes,rec_yds,Travis Kelce,KC,KXNFLRECYDS-26DEC21NEKC-KCTKELCE87-50,0.405,0.41,0.0171,0.4271,0.3869,-4.02,-9.41,8,False,0.172,-1.81,False,False
+NEKC,No · Travis Kelce: 50+ receiving yards,no,rec_yds,Travis Kelce,KC,KXNFLRECYDS-26DEC21NEKC-KCTKELCE87-50,0.595,0.6,0.0169,0.6169,0.6131,-0.38,-0.61,8,False,0.172,1.81,False,False
+NEKC,Travis Kelce: 60+ receiving yards,yes,rec_yds,Travis Kelce,KC,KXNFLRECYDS-26DEC21NEKC-KCTKELCE87-60,0.275,0.29,0.0147,0.3047,0.2739,-3.08,-10.1,8,False,0.353,-0.11,False,False
+NEKC,No · Travis Kelce: 60+ receiving yards,no,rec_yds,Travis Kelce,KC,KXNFLRECYDS-26DEC21NEKC-KCTKELCE87-60,0.725,0.74,0.0138,0.7538,0.7261,-2.78,-3.68,8,False,0.353,0.11,False,True
+NEKC,Rashee Rice: 40+ receiving yards,yes,rec_yds,Rashee Rice,KC,KXNFLRECYDS-26DEC21NEKC-KCRRICE4-40,0.435,0.45,0.0177,0.4677,0.4223,-4.55,-9.72,8,False,0.104,-1.27,False,False
+NEKC,No · Rashee Rice: 40+ receiving yards,no,rec_yds,Rashee Rice,KC,KXNFLRECYDS-26DEC21NEKC-KCRRICE4-40,0.565,0.58,0.0171,0.5971,0.5777,-1.93,-3.24,8,False,0.104,1.27,False,False
+NEKC,Romeo Doubs: 15+ receiving yards,yes,rec_yds,Romeo Doubs,NE,KXNFLRECYDS-26DEC21NEKC-NERDOUBS87-15,0.69,0.71,0.015,0.725,0.6802,-4.48,-6.18,8,False,0.644,-0.98,False,False
+NEKC,No · Romeo Doubs: 15+ receiving yards,no,rec_yds,Romeo Doubs,NE,KXNFLRECYDS-26DEC21NEKC-NERDOUBS87-15,0.31,0.33,0.0157,0.3457,0.3198,-2.59,-7.48,8,False,0.644,0.98,False,False
+NEKC,Romeo Doubs: 60+ receiving yards,yes,rec_yds,Romeo Doubs,NE,KXNFLRECYDS-26DEC21NEKC-NERDOUBS87-60,0.155,0.18,0.0104,0.1904,0.1928,0.24,1.27,8,False,0.718,3.78,False,False
+NEKC,No · Romeo Doubs: 60+ receiving yards,no,rec_yds,Romeo Doubs,NE,KXNFLRECYDS-26DEC21NEKC-NERDOUBS87-60,0.845,0.87,0.0082,0.8782,0.8072,-7.1,-8.08,8,False,0.718,-3.78,False,False
+NEKC,Romeo Doubs: 70+ receiving yards,yes,rec_yds,Romeo Doubs,NE,KXNFLRECYDS-26DEC21NEKC-NERDOUBS87-70,0.12,0.13,0.008,0.138,0.129,-0.9,-6.51,5,False,0.871,0.9,False,False
+NEKC,No · Romeo Doubs: 70+ receiving yards,no,rec_yds,Romeo Doubs,NE,KXNFLRECYDS-26DEC21NEKC-NERDOUBS87-70,0.88,0.89,0.0073,0.8973,0.871,-2.63,-2.93,5,False,0.871,-0.9,False,False
+NEKC,Hunter Henry: 20+ receiving yards,yes,rec_yds,Hunter Henry,NE,KXNFLRECYDS-26DEC21NEKC-NEHHENRY85-20,0.62,0.64,0.0167,0.6567,0.6231,-3.36,-5.11,8,False,0.294,0.31,False,True
+NEKC,No · Hunter Henry: 20+ receiving yards,no,rec_yds,Hunter Henry,NE,KXNFLRECYDS-26DEC21NEKC-NEHHENRY85-20,0.38,0.4,0.0168,0.4168,0.3769,-3.99,-9.57,8,False,0.294,-0.31,False,False
+NEKC,Hunter Henry: 40+ receiving yards,yes,rec_yds,Hunter Henry,NE,KXNFLRECYDS-26DEC21NEKC-NEHHENRY85-40,0.29,0.31,0.015,0.325,0.325,0.0,0.01,8,False,0.387,3.5,False,False
+NEKC,No · Hunter Henry: 40+ receiving yards,no,rec_yds,Hunter Henry,NE,KXNFLRECYDS-26DEC21NEKC-NEHHENRY85-40,0.71,0.73,0.0138,0.7438,0.675,-6.89,-9.26,8,False,0.387,-3.5,False,False
+NEKC,Hunter Henry: 60+ receiving yards,yes,rec_yds,Hunter Henry,NE,KXNFLRECYDS-26DEC21NEKC-NEHHENRY85-60,0.11,0.14,0.0085,0.1485,0.142,-0.64,-4.32,8,False,0.788,3.2,False,False
+NEKC,No · Hunter Henry: 60+ receiving yards,no,rec_yds,Hunter Henry,NE,KXNFLRECYDS-26DEC21NEKC-NEHHENRY85-60,0.89,0.92,0.006,0.926,0.858,-6.8,-7.35,8,False,0.788,-3.2,False,False
+NEKC,Mack Hollins: 60+ receiving yards,yes,rec_yds,Mack Hollins,NE,KXNFLRECYDS-26DEC21NEKC-NEMHOLLINS13-60,0.145,0.16,0.0095,0.1695,0.2169,4.74,27.97,8,False,0.718,7.19,False,False
+NEKC,No · Mack Hollins: 60+ receiving yards,no,rec_yds,Mack Hollins,NE,KXNFLRECYDS-26DEC21NEKC-NEMHOLLINS13-60,0.855,0.87,0.0082,0.8782,0.7831,-9.51,-10.83,8,False,0.718,-7.19,False,False
+NEKC,Noah Gray: 20+ receiving yards,yes,rec_yds,Noah Gray,KC,KXNFLRECYDS-26DEC21NEKC-KCNGRAY83-20,0.325,0.33,0.0157,0.3457,0.3131,-3.26,-9.43,7,False,0.578,-1.19,False,False
+NEKC,No · Noah Gray: 20+ receiving yards,no,rec_yds,Noah Gray,KC,KXNFLRECYDS-26DEC21NEKC-KCNGRAY83-20,0.675,0.68,0.0157,0.6957,0.6869,-0.88,-1.27,7,False,0.578,1.19,False,True
+NEKC,Rashee Rice: 50+ receiving yards,yes,rec_yds,Rashee Rice,KC,KXNFLRECYDS-26DEC21NEKC-KCRRICE4-50,0.32,0.33,0.0157,0.3457,0.3002,-4.55,-13.16,8,False,0.325,-1.98,False,False
+NEKC,No · Rashee Rice: 50+ receiving yards,no,rec_yds,Rashee Rice,KC,KXNFLRECYDS-26DEC21NEKC-KCRRICE4-50,0.68,0.69,0.015,0.705,0.6998,-0.52,-0.73,8,False,0.325,1.98,False,True
+NEKC,Cyrus Allen: 10+ receiving yards,yes,rec_yds,Cyrus Allen,KC,KXNFLRECYDS-26DEC21NEKC-KCCALLEN13-10,0.655,0.67,0.0157,0.6857,0.706,2.03,2.97,8,False,0.669,5.1,False,True
+NEKC,No · Cyrus Allen: 10+ receiving yards,no,rec_yds,Cyrus Allen,KC,KXNFLRECYDS-26DEC21NEKC-KCCALLEN13-10,0.345,0.36,0.0163,0.3763,0.294,-8.23,-21.88,8,False,0.669,-5.1,False,False
+NEKC,Cyrus Allen: 30+ receiving yards,yes,rec_yds,Cyrus Allen,KC,KXNFLRECYDS-26DEC21NEKC-KCCALLEN13-30,0.335,0.36,0.0163,0.3763,0.3518,-2.45,-6.52,8,False,0.397,1.68,False,False
+NEKC,No · Cyrus Allen: 30+ receiving yards,no,rec_yds,Cyrus Allen,KC,KXNFLRECYDS-26DEC21NEKC-KCCALLEN13-30,0.665,0.69,0.015,0.705,0.6482,-5.68,-8.05,8,False,0.397,-1.68,False,False
+NEKC,Cyrus Allen: 40+ receiving yards,yes,rec_yds,Cyrus Allen,KC,KXNFLRECYDS-26DEC21NEKC-KCCALLEN13-40,0.225,0.24,0.0129,0.2529,0.231,-2.19,-8.67,8,False,0.681,0.6,False,False
+NEKC,No · Cyrus Allen: 40+ receiving yards,no,rec_yds,Cyrus Allen,KC,KXNFLRECYDS-26DEC21NEKC-KCCALLEN13-40,0.775,0.79,0.0117,0.8017,0.769,-3.27,-4.07,8,False,0.681,-0.6,False,False
+NEKC,Josh Downs: 15+ receiving yards,yes,rec_yds,Josh Downs,KC,KXNFLRECYDS-26DEC21NEKC-KCJDOWNS2-15,0.85,0.86,0.0091,0.8691,0.836,-3.31,-3.81,8,False,1.009,-1.4,False,False
+NEKC,No · Josh Downs: 15+ receiving yards,no,rec_yds,Josh Downs,KC,KXNFLRECYDS-26DEC21NEKC-KCJDOWNS2-15,0.15,0.16,0.0095,0.1695,0.164,-0.55,-3.23,8,False,1.009,1.4,False,False
+NEKC,Josh Downs: 20+ receiving yards,yes,rec_yds,Josh Downs,KC,KXNFLRECYDS-26DEC21NEKC-KCJDOWNS2-20,0.775,0.79,0.0117,0.8017,0.7797,-2.2,-2.74,8,False,0.729,0.47,False,True
+NEKC,No · Josh Downs: 20+ receiving yards,no,rec_yds,Josh Downs,KC,KXNFLRECYDS-26DEC21NEKC-KCJDOWNS2-20,0.225,0.24,0.0129,0.2529,0.2203,-3.26,-12.88,8,False,0.729,-0.47,False,False
+NEKC,Josh Downs: 40+ receiving yards,yes,rec_yds,Josh Downs,KC,KXNFLRECYDS-26DEC21NEKC-KCJDOWNS2-40,0.54,0.55,0.0178,0.5678,0.5161,-5.16,-9.1,8,False,0.048,-2.39,False,False
+NEKC,No · Josh Downs: 40+ receiving yards,no,rec_yds,Josh Downs,KC,KXNFLRECYDS-26DEC21NEKC-KCJDOWNS2-40,0.46,0.47,0.0176,0.4876,0.4839,-0.38,-0.77,8,False,0.048,2.39,False,False
+NEKC,Josh Downs: 50+ receiving yards,yes,rec_yds,Josh Downs,KC,KXNFLRECYDS-26DEC21NEKC-KCJDOWNS2-50,0.415,0.42,0.0174,0.4374,0.3898,-4.76,-10.88,8,False,0.172,-2.52,False,False
+NEKC,No · Josh Downs: 50+ receiving yards,no,rec_yds,Josh Downs,KC,KXNFLRECYDS-26DEC21NEKC-KCJDOWNS2-50,0.585,0.59,0.0175,0.6075,0.6102,0.27,0.44,8,False,0.172,2.52,False,False
+NEKC,Emmett Johnson: 20+ receiving yards,yes,rec_yds,Emmett Johnson,KC,KXNFLRECYDS-26DEC21NEKC-KCEJOHNSON10-20,0.375,0.39,0.0168,0.4068,0.4363,2.95,7.25,8,False,0.346,6.13,False,False
+NEKC,No · Emmett Johnson: 20+ receiving yards,no,rec_yds,Emmett Johnson,KC,KXNFLRECYDS-26DEC21NEKC-KCEJOHNSON10-20,0.625,0.64,0.0167,0.6567,0.5637,-9.29,-14.15,8,False,0.346,-6.13,False,False
+NEKC,Travis Kelce: 15+ receiving yards,yes,rec_yds,Travis Kelce,KC,KXNFLRECYDS-26DEC21NEKC-KCTKELCE87-15,0.865,0.88,0.0082,0.8882,0.8705,-1.77,-1.99,8,False,1.009,0.55,False,True
+NEKC,No · Travis Kelce: 15+ receiving yards,no,rec_yds,Travis Kelce,KC,KXNFLRECYDS-26DEC21NEKC-KCTKELCE87-15,0.135,0.15,0.0089,0.1589,0.1295,-2.94,-18.51,8,False,1.009,-0.55,False,False
+NEKC,Travis Kelce: 70+ receiving yards,yes,rec_yds,Travis Kelce,KC,KXNFLRECYDS-26DEC21NEKC-KCTKELCE87-70,0.195,0.22,0.0122,0.2322,0.1953,-3.69,-15.9,8,False,0.506,0.03,False,False
+NEKC,No · Travis Kelce: 70+ receiving yards,no,rec_yds,Travis Kelce,KC,KXNFLRECYDS-26DEC21NEKC-KCTKELCE87-70,0.805,0.83,0.01,0.84,0.8047,-3.53,-4.2,8,False,0.506,-0.03,False,False
+NEKC,Travis Kelce: 90+ receiving yards,yes,rec_yds,Travis Kelce,KC,KXNFLRECYDS-26DEC21NEKC-KCTKELCE87-90,0.085,0.11,0.0069,0.1169,0.0806,-3.63,-31.02,8,False,0.756,-0.44,False,False
+NEKC,No · Travis Kelce: 90+ receiving yards,no,rec_yds,Travis Kelce,KC,KXNFLRECYDS-26DEC21NEKC-KCTKELCE87-90,0.915,0.94,0.004,0.944,0.9194,-2.46,-2.61,8,False,0.756,0.44,False,True
+NEKC,Rashee Rice: 80+ receiving yards,yes,rec_yds,Rashee Rice,KC,KXNFLRECYDS-26DEC21NEKC-KCRRICE4-80,0.09,0.12,0.0075,0.1275,0.0824,-4.51,-35.35,8,False,0.791,-0.76,False,False
+NEKC,No · Rashee Rice: 80+ receiving yards,no,rec_yds,Rashee Rice,KC,KXNFLRECYDS-26DEC21NEKC-KCRRICE4-80,0.91,0.94,0.004,0.944,0.9176,-2.64,-2.8,8,False,0.791,0.76,False,True
+NEKC,Kenneth Walker III: 15+ receiving yards,yes,rec_yds,Kenneth Walker III,KC,KXNFLRECYDS-26DEC21NEKC-KCKWALKER9-15,0.555,0.57,0.0176,0.5876,0.5708,-1.68,-2.86,8,False,0.177,1.58,False,False
+NEKC,No · Kenneth Walker III: 15+ receiving yards,no,rec_yds,Kenneth Walker III,KC,KXNFLRECYDS-26DEC21NEKC-KCKWALKER9-15,0.445,0.46,0.0176,0.4776,0.4292,-4.85,-10.15,8,False,0.177,-1.58,False,False
+NEKC,Kenneth Walker III: 20+ receiving yards,yes,rec_yds,Kenneth Walker III,KC,KXNFLRECYDS-26DEC21NEKC-KCKWALKER9-20,0.455,0.46,0.0176,0.4776,0.4463,-3.13,-6.56,8,False,0.158,-0.87,False,False
+NEKC,No · Kenneth Walker III: 20+ receiving yards,no,rec_yds,Kenneth Walker III,KC,KXNFLRECYDS-26DEC21NEKC-KCKWALKER9-20,0.545,0.55,0.0178,0.5678,0.5537,-1.4,-2.47,8,False,0.158,0.87,False,False
+NEKC,Kenneth Walker III: 10+ receiving yards,yes,rec_yds,Kenneth Walker III,KC,KXNFLRECYDS-26DEC21NEKC-KCKWALKER9-10,0.675,0.69,0.015,0.705,0.6974,-0.76,-1.08,8,False,0.566,2.24,False,True
+NEKC,No · Kenneth Walker III: 10+ receiving yards,no,rec_yds,Kenneth Walker III,KC,KXNFLRECYDS-26DEC21NEKC-KCKWALKER9-10,0.325,0.34,0.0159,0.3559,0.3026,-5.32,-14.96,8,False,0.566,-2.24,False,False
+NEKC,Kenneth Walker III: 25+ receiving yards,yes,rec_yds,Kenneth Walker III,KC,KXNFLRECYDS-26DEC21NEKC-KCKWALKER9-25,0.335,0.35,0.0161,0.3661,0.3432,-2.29,-6.24,8,False,0.376,0.82,False,False
+NEKC,No · Kenneth Walker III: 25+ receiving yards,no,rec_yds,Kenneth Walker III,KC,KXNFLRECYDS-26DEC21NEKC-KCKWALKER9-25,0.665,0.68,0.0157,0.6957,0.6568,-3.89,-5.6,8,False,0.376,-0.82,False,False
+NEKC,Xavier Worthy: 10+ receiving yards,yes,rec_yds,Xavier Worthy,KC,KXNFLRECYDS-26DEC21NEKC-KCXWORTHY1-10,0.6,0.61,0.0169,0.6269,0.5384,-8.85,-14.12,8,False,0.389,-6.16,False,False
+NEKC,No · Xavier Worthy: 10+ receiving yards,no,rec_yds,Xavier Worthy,KC,KXNFLRECYDS-26DEC21NEKC-KCXWORTHY1-10,0.4,0.41,0.0171,0.4271,0.4616,3.46,8.09,8,False,0.389,6.16,False,False
+NEKC,Xavier Worthy: 15+ receiving yards,yes,rec_yds,Xavier Worthy,KC,KXNFLRECYDS-26DEC21NEKC-KCXWORTHY1-15,0.5,0.51,0.0179,0.5279,0.4982,-2.97,-5.62,8,False,0.0,-0.18,False,False
+NEKC,No · Xavier Worthy: 15+ receiving yards,no,rec_yds,Xavier Worthy,KC,KXNFLRECYDS-26DEC21NEKC-KCXWORTHY1-15,0.5,0.51,0.0179,0.5279,0.5018,-2.61,-4.95,8,False,0.0,0.18,False,False
+NEKC,Romeo Doubs: 20+ receiving yards,yes,rec_yds,Romeo Doubs,NE,KXNFLRECYDS-26DEC21NEKC-NERDOUBS87-20,0.615,0.64,0.0167,0.6567,0.6014,-5.53,-8.42,8,False,0.364,-1.36,False,False
+NEKC,No · Romeo Doubs: 20+ receiving yards,no,rec_yds,Romeo Doubs,NE,KXNFLRECYDS-26DEC21NEKC-NERDOUBS87-20,0.385,0.41,0.0171,0.4271,0.3986,-2.85,-6.66,8,False,0.364,1.36,False,False
+NEKC,Romeo Doubs: 25+ receiving yards,yes,rec_yds,Romeo Doubs,NE,KXNFLRECYDS-26DEC21NEKC-NERDOUBS87-25,0.545,0.55,0.0178,0.5678,0.5337,-3.41,-6.0,8,False,0.146,-1.13,False,False
+NEKC,No · Romeo Doubs: 25+ receiving yards,no,rec_yds,Romeo Doubs,NE,KXNFLRECYDS-26DEC21NEKC-NERDOUBS87-25,0.455,0.46,0.0176,0.4776,0.4663,-1.13,-2.38,8,False,0.146,1.13,False,False
+NEKC,Romeo Doubs: 30+ receiving yards,yes,rec_yds,Romeo Doubs,NE,KXNFLRECYDS-26DEC21NEKC-NERDOUBS87-30,0.475,0.48,0.0175,0.4975,0.4668,-3.07,-6.16,8,False,0.033,-0.82,False,False
+NEKC,No · Romeo Doubs: 30+ receiving yards,no,rec_yds,Romeo Doubs,NE,KXNFLRECYDS-26DEC21NEKC-NERDOUBS87-30,0.525,0.53,0.0178,0.5478,0.5332,-1.46,-2.67,8,False,0.033,0.82,False,False
+NEKC,Romeo Doubs: 40+ receiving yards,yes,rec_yds,Romeo Doubs,NE,KXNFLRECYDS-26DEC21NEKC-NERDOUBS87-40,0.325,0.35,0.0161,0.3661,0.3589,-0.72,-1.96,8,False,0.317,3.39,False,False
+NEKC,No · Romeo Doubs: 40+ receiving yards,no,rec_yds,Romeo Doubs,NE,KXNFLRECYDS-26DEC21NEKC-NERDOUBS87-40,0.675,0.7,0.015,0.715,0.6411,-7.39,-10.34,8,False,0.317,-3.39,False,False
+NEKC,Romeo Doubs: 50+ receiving yards,yes,rec_yds,Romeo Doubs,NE,KXNFLRECYDS-26DEC21NEKC-NERDOUBS87-50,0.215,0.25,0.0133,0.2632,0.2608,-0.25,-0.94,8,False,0.538,4.58,False,False
+NEKC,No · Romeo Doubs: 50+ receiving yards,no,rec_yds,Romeo Doubs,NE,KXNFLRECYDS-26DEC21NEKC-NERDOUBS87-50,0.785,0.82,0.0108,0.8308,0.7392,-9.16,-11.03,8,False,0.538,-4.58,False,False
+NEKC,DeMario Douglas: 20+ receiving yards,yes,rec_yds,DeMario Douglas,NE,KXNFLRECYDS-26DEC21NEKC-NEDDOUGLAS3-20,0.56,0.57,0.0176,0.5876,0.5496,-3.81,-6.48,8,False,0.178,-1.04,False,False
+NEKC,No · DeMario Douglas: 20+ receiving yards,no,rec_yds,DeMario Douglas,NE,KXNFLRECYDS-26DEC21NEKC-NEDDOUGLAS3-20,0.44,0.45,0.0177,0.4677,0.4504,-1.73,-3.7,8,False,0.178,1.04,False,False
+NEKC,DeMario Douglas: 15+ receiving yards,yes,rec_yds,DeMario Douglas,NE,KXNFLRECYDS-26DEC21NEKC-NEDDOUGLAS3-15,0.635,0.65,0.016,0.666,0.632,-3.4,-5.11,8,False,0.458,-0.3,False,False
+NEKC,No · DeMario Douglas: 15+ receiving yards,no,rec_yds,DeMario Douglas,NE,KXNFLRECYDS-26DEC21NEKC-NEDDOUGLAS3-15,0.365,0.38,0.0165,0.3965,0.368,-2.85,-7.19,8,False,0.458,0.3,False,False
+NEKC,DeMario Douglas: 10+ receiving yards,yes,rec_yds,DeMario Douglas,NE,KXNFLRECYDS-26DEC21NEKC-NEDDOUGLAS3-10,0.73,0.75,0.0138,0.7638,0.7322,-3.16,-4.14,8,False,0.847,0.22,False,True
+NEKC,No · DeMario Douglas: 10+ receiving yards,no,rec_yds,DeMario Douglas,NE,KXNFLRECYDS-26DEC21NEKC-NEDDOUGLAS3-10,0.27,0.29,0.0147,0.3047,0.2678,-3.69,-12.12,8,False,0.847,-0.22,False,False
+NEKC,DeMario Douglas: 30+ receiving yards,yes,rec_yds,DeMario Douglas,NE,KXNFLRECYDS-26DEC21NEKC-NEDDOUGLAS3-30,0.37,0.4,0.0168,0.4168,0.404,-1.28,-3.07,8,False,0.219,3.4,False,False
+NEKC,No · DeMario Douglas: 30+ receiving yards,no,rec_yds,DeMario Douglas,NE,KXNFLRECYDS-26DEC21NEKC-NEDDOUGLAS3-30,0.63,0.66,0.016,0.676,0.596,-8.0,-11.84,8,False,0.219,-3.4,False,False
+NEKC,DeMario Douglas: 25+ receiving yards,yes,rec_yds,DeMario Douglas,NE,KXNFLRECYDS-26DEC21NEKC-NEDDOUGLAS3-25,0.46,0.47,0.0176,0.4876,0.468,-1.96,-4.03,8,False,0.04,0.8,False,False
+NEKC,No · DeMario Douglas: 25+ receiving yards,no,rec_yds,DeMario Douglas,NE,KXNFLRECYDS-26DEC21NEKC-NEDDOUGLAS3-25,0.54,0.55,0.0178,0.5678,0.532,-3.58,-6.3,8,False,0.04,-0.8,False,False
+NEKC,DeMario Douglas: 40+ receiving yards,yes,rec_yds,DeMario Douglas,NE,KXNFLRECYDS-26DEC21NEKC-NEDDOUGLAS3-40,0.26,0.27,0.0141,0.2841,0.2786,-0.55,-1.92,8,False,0.503,1.86,False,False
+NEKC,No · DeMario Douglas: 40+ receiving yards,no,rec_yds,DeMario Douglas,NE,KXNFLRECYDS-26DEC21NEKC-NEDDOUGLAS3-40,0.74,0.75,0.0138,0.7638,0.7214,-4.24,-5.56,8,False,0.503,-1.86,False,False
+NEKC,DeMario Douglas: 50+ receiving yards,yes,rec_yds,DeMario Douglas,NE,KXNFLRECYDS-26DEC21NEKC-NEDDOUGLAS3-50,0.16,0.19,0.011,0.201,0.1941,-0.69,-3.44,7,False,0.723,3.41,False,False
+NEKC,No · DeMario Douglas: 50+ receiving yards,no,rec_yds,DeMario Douglas,NE,KXNFLRECYDS-26DEC21NEKC-NEDDOUGLAS3-50,0.84,0.87,0.0082,0.8782,0.8059,-7.22,-8.23,7,False,0.723,-3.41,False,False
+NEKC,Hunter Henry: 25+ receiving yards,yes,rec_yds,Hunter Henry,NE,KXNFLRECYDS-26DEC21NEKC-NEHHENRY85-25,0.555,0.56,0.0176,0.5776,0.5283,-4.93,-8.54,8,False,0.076,-2.67,False,False
+NEKC,No · Hunter Henry: 25+ receiving yards,no,rec_yds,Hunter Henry,NE,KXNFLRECYDS-26DEC21NEKC-NEHHENRY85-25,0.445,0.45,0.0177,0.4677,0.4717,0.4,0.85,8,False,0.076,2.67,False,False
+NEKC,Mack Hollins: 15+ receiving yards,yes,rec_yds,Mack Hollins,NE,KXNFLRECYDS-26DEC21NEKC-NEMHOLLINS13-15,0.715,0.73,0.0138,0.7438,0.6924,-5.14,-6.91,8,False,0.644,-2.26,False,False
+NEKC,No · Mack Hollins: 15+ receiving yards,no,rec_yds,Mack Hollins,NE,KXNFLRECYDS-26DEC21NEKC-NEMHOLLINS13-15,0.285,0.3,0.0148,0.3148,0.3076,-0.73,-2.32,8,False,0.644,2.26,False,False
+NEKC,Mack Hollins: 20+ receiving yards,yes,rec_yds,Mack Hollins,NE,KXNFLRECYDS-26DEC21NEKC-NEMHOLLINS13-20,0.63,0.65,0.016,0.666,0.6178,-4.82,-7.23,8,False,0.364,-1.22,False,False
+NEKC,No · Mack Hollins: 20+ receiving yards,no,rec_yds,Mack Hollins,NE,KXNFLRECYDS-26DEC21NEKC-NEMHOLLINS13-20,0.37,0.39,0.0168,0.4068,0.3822,-2.46,-6.06,8,False,0.364,1.22,False,False
+NEKC,Mack Hollins: 25+ receiving yards,yes,rec_yds,Mack Hollins,NE,KXNFLRECYDS-26DEC21NEKC-NEMHOLLINS13-25,0.55,0.56,0.0176,0.5776,0.5543,-2.33,-4.04,8,False,0.146,0.43,False,False
+NEKC,No · Mack Hollins: 25+ receiving yards,no,rec_yds,Mack Hollins,NE,KXNFLRECYDS-26DEC21NEKC-NEMHOLLINS13-25,0.45,0.46,0.0176,0.4776,0.4457,-3.19,-6.69,8,False,0.146,-0.43,False,False
+NEKC,Mack Hollins: 40+ receiving yards,yes,rec_yds,Mack Hollins,NE,KXNFLRECYDS-26DEC21NEKC-NEMHOLLINS13-40,0.325,0.35,0.0161,0.3661,0.3849,1.89,5.15,8,False,0.317,5.99,False,False
+NEKC,No · Mack Hollins: 40+ receiving yards,no,rec_yds,Mack Hollins,NE,KXNFLRECYDS-26DEC21NEKC-NEMHOLLINS13-40,0.675,0.7,0.015,0.715,0.6151,-9.99,-13.98,8,False,0.317,-5.99,False,False
+NEKC,Mack Hollins: 50+ receiving yards,yes,rec_yds,Mack Hollins,NE,KXNFLRECYDS-26DEC21NEKC-NEMHOLLINS13-50,0.215,0.24,0.0129,0.2529,0.2855,3.26,12.9,8,False,0.538,7.05,False,False
+NEKC,No · Mack Hollins: 50+ receiving yards,no,rec_yds,Mack Hollins,NE,KXNFLRECYDS-26DEC21NEKC-NEMHOLLINS13-50,0.785,0.81,0.0108,0.8208,0.7145,-10.64,-12.96,8,False,0.538,-7.05,False,False
+NEKC,Eli Raridon: 10+ receiving yards,yes,rec_yds,Eli Raridon,NE,KXNFLRECYDS-26DEC21NEKC-NEERARIDON82-10,0.67,0.69,0.015,0.705,0.7125,0.75,1.06,8,False,0.619,4.25,False,True
+NEKC,No · Eli Raridon: 10+ receiving yards,no,rec_yds,Eli Raridon,NE,KXNFLRECYDS-26DEC21NEKC-NEERARIDON82-10,0.33,0.35,0.0161,0.3661,0.2875,-7.86,-21.46,8,False,0.619,-4.25,False,False
+NEKC,Eli Raridon: 25+ receiving yards,yes,rec_yds,Eli Raridon,NE,KXNFLRECYDS-26DEC21NEKC-NEERARIDON82-25,0.35,0.37,0.0167,0.3867,0.3784,-0.82,-2.13,8,False,0.321,2.84,False,False
+NEKC,No · Eli Raridon: 25+ receiving yards,no,rec_yds,Eli Raridon,NE,KXNFLRECYDS-26DEC21NEKC-NEERARIDON82-25,0.65,0.67,0.0157,0.6857,0.6216,-6.42,-9.36,8,False,0.321,-2.84,False,False
+NEKC,Eli Raridon: 30+ receiving yards,yes,rec_yds,Eli Raridon,NE,KXNFLRECYDS-26DEC21NEKC-NEERARIDON82-30,0.285,0.3,0.0148,0.3148,0.2836,-3.12,-9.92,8,False,0.5,-0.14,False,False
+NEKC,No · Eli Raridon: 30+ receiving yards,no,rec_yds,Eli Raridon,NE,KXNFLRECYDS-26DEC21NEKC-NEERARIDON82-30,0.715,0.73,0.0138,0.7438,0.7164,-2.75,-3.69,8,False,0.5,0.14,False,True
+NEKC,Eli Raridon: 40+ receiving yards,yes,rec_yds,Eli Raridon,NE,KXNFLRECYDS-26DEC21NEKC-NEERARIDON82-40,0.165,0.17,0.01,0.18,0.1622,-1.78,-9.88,7,False,0.784,-0.28,False,False
+NEKC,No · Eli Raridon: 40+ receiving yards,no,rec_yds,Eli Raridon,NE,KXNFLRECYDS-26DEC21NEKC-NEERARIDON82-40,0.835,0.84,0.01,0.85,0.8378,-1.22,-1.44,7,False,0.784,0.28,False,True
+NEKC,Rhamondre Stevenson: 15+ receiving yards,yes,rec_yds,Rhamondre Stevenson,NE,KXNFLRECYDS-26DEC21NEKC-NERSTEVENSON38-15,0.59,0.61,0.0169,0.6269,0.6079,-1.9,-3.03,6,False,0.23,1.79,False,False
+NEKC,No · Rhamondre Stevenson: 15+ receiving yards,no,rec_yds,Rhamondre Stevenson,NE,KXNFLRECYDS-26DEC21NEKC-NERSTEVENSON38-15,0.41,0.43,0.0174,0.4474,0.3921,-5.53,-12.36,6,False,0.23,-1.79,False,False
+NEKC,Rhamondre Stevenson: 10+ receiving yards,yes,rec_yds,Rhamondre Stevenson,NE,KXNFLRECYDS-26DEC21NEKC-NERSTEVENSON38-10,0.71,0.72,0.0146,0.7346,0.7193,-1.53,-2.08,6,False,0.619,0.93,False,True
+NEKC,No · Rhamondre Stevenson: 10+ receiving yards,no,rec_yds,Rhamondre Stevenson,NE,KXNFLRECYDS-26DEC21NEKC-NERSTEVENSON38-10,0.29,0.3,0.0148,0.3148,0.2807,-3.42,-10.85,6,False,0.619,-0.93,False,False
+NEKC,Rhamondre Stevenson: 30+ receiving yards,yes,rec_yds,Rhamondre Stevenson,NE,KXNFLRECYDS-26DEC21NEKC-NERSTEVENSON38-30,0.28,0.3,0.0148,0.3148,0.2941,-2.08,-6.59,6,False,0.447,1.41,False,False
+NEKC,No · Rhamondre Stevenson: 30+ receiving yards,no,rec_yds,Rhamondre Stevenson,NE,KXNFLRECYDS-26DEC21NEKC-NERSTEVENSON38-30,0.72,0.74,0.0138,0.7538,0.7059,-4.79,-6.36,6,False,0.447,-1.41,False,False
+NEKC,Rhamondre Stevenson: 40+ receiving yards,yes,rec_yds,Rhamondre Stevenson,NE,KXNFLRECYDS-26DEC21NEKC-NERSTEVENSON38-40,0.16,0.19,0.011,0.201,0.1643,-3.66,-18.22,6,False,0.731,0.43,False,False
+NEKC,No · Rhamondre Stevenson: 40+ receiving yards,no,rec_yds,Rhamondre Stevenson,NE,KXNFLRECYDS-26DEC21NEKC-NERSTEVENSON38-40,0.84,0.87,0.0082,0.8782,0.8357,-4.25,-4.84,6,False,0.731,-0.43,False,False
+NEKC,Eli Raridon: 20+ receiving yards,yes,rec_yds,Eli Raridon,NE,KXNFLRECYDS-26DEC21NEKC-NEERARIDON82-20,0.45,0.47,0.0176,0.4876,0.4722,-1.54,-3.15,8,False,0.103,2.22,False,False
+NEKC,No · Eli Raridon: 20+ receiving yards,no,rec_yds,Eli Raridon,NE,KXNFLRECYDS-26DEC21NEKC-NEERARIDON82-20,0.55,0.57,0.0176,0.5876,0.5278,-5.99,-10.19,8,False,0.103,-2.22,False,False
+NEKC,Kenneth Walker III: 30+ receiving yards,yes,rec_yds,Kenneth Walker III,KC,KXNFLRECYDS-26DEC21NEKC-KCKWALKER9-30,0.265,0.28,0.0143,0.2943,0.2496,-4.47,-15.19,8,False,0.556,-1.54,False,False
+NEKC,No · Kenneth Walker III: 30+ receiving yards,no,rec_yds,Kenneth Walker III,KC,KXNFLRECYDS-26DEC21NEKC-KCKWALKER9-30,0.735,0.75,0.0138,0.7638,0.7504,-1.34,-1.76,8,False,0.556,1.54,False,True
+NEKC,Travis Kelce: 30+ receiving yards,yes,rec_yds,Travis Kelce,KC,KXNFLRECYDS-26DEC21NEKC-KCTKELCE87-30,0.67,0.68,0.0157,0.6957,0.6646,-3.11,-4.47,8,False,0.332,-0.54,False,False
+NEKC,No · Travis Kelce: 30+ receiving yards,no,rec_yds,Travis Kelce,KC,KXNFLRECYDS-26DEC21NEKC-KCTKELCE87-30,0.33,0.34,0.0159,0.3559,0.3354,-2.05,-5.76,8,False,0.332,0.54,False,False
+NEKC,Rashee Rice: 10+ receiving yards,yes,rec_yds,Rashee Rice,KC,KXNFLRECYDS-26DEC21NEKC-KCRRICE4-10,0.85,0.87,0.0082,0.8782,0.8588,-1.93,-2.2,8,False,1.246,0.88,False,True
+NEKC,No · Rashee Rice: 10+ receiving yards,no,rec_yds,Rashee Rice,KC,KXNFLRECYDS-26DEC21NEKC-KCRRICE4-10,0.15,0.17,0.01,0.18,0.1412,-3.88,-21.58,8,False,1.246,-0.88,False,False
+NEKC,Hunter Henry: 10+ receiving yards,yes,rec_yds,Hunter Henry,NE,KXNFLRECYDS-26DEC21NEKC-NEHHENRY85-10,0.785,0.81,0.0108,0.8208,0.7979,-2.29,-2.79,8,False,0.963,1.29,False,True
+NEKC,No · Hunter Henry: 10+ receiving yards,no,rec_yds,Hunter Henry,NE,KXNFLRECYDS-26DEC21NEKC-NEHHENRY85-10,0.215,0.24,0.0129,0.2529,0.2021,-5.08,-20.1,8,False,0.963,-1.29,False,False
+NEKC,Mack Hollins: 10+ receiving yards,yes,rec_yds,Mack Hollins,NE,KXNFLRECYDS-26DEC21NEKC-NEMHOLLINS13-10,0.8,0.81,0.0108,0.8208,0.7695,-5.13,-6.25,8,False,1.033,-3.05,False,False
+NEKC,No · Mack Hollins: 10+ receiving yards,no,rec_yds,Mack Hollins,NE,KXNFLRECYDS-26DEC21NEKC-NEMHOLLINS13-10,0.2,0.21,0.0117,0.2217,0.2305,0.88,3.97,8,False,1.033,3.05,False,False
+NEKC,Hunter Henry: 50+ receiving yards,yes,rec_yds,Hunter Henry,NE,KXNFLRECYDS-26DEC21NEKC-NEHHENRY85-50,0.18,0.2,0.0112,0.2112,0.2191,0.79,3.74,8,False,0.608,3.91,False,False
+NEKC,No · Hunter Henry: 50+ receiving yards,no,rec_yds,Hunter Henry,NE,KXNFLRECYDS-26DEC21NEKC-NEHHENRY85-50,0.82,0.84,0.01,0.85,0.7809,-6.91,-8.13,8,False,0.608,-3.91,False,False
+NEKC,Hunter Henry: 30+ receiving yards,yes,rec_yds,Hunter Henry,NE,KXNFLRECYDS-26DEC21NEKC-NEHHENRY85-30,0.465,0.47,0.0176,0.4876,0.4516,-3.6,-7.38,8,False,0.104,-1.34,False,False
+NEKC,No · Hunter Henry: 30+ receiving yards,no,rec_yds,Hunter Henry,NE,KXNFLRECYDS-26DEC21NEKC-NEHHENRY85-30,0.535,0.54,0.0178,0.5578,0.5484,-0.94,-1.69,8,False,0.104,1.34,False,False
+NEKC,Hunter Henry: 15+ receiving yards,yes,rec_yds,Hunter Henry,NE,KXNFLRECYDS-26DEC21NEKC-NEHHENRY85-15,0.7,0.73,0.0138,0.7438,0.7052,-3.87,-5.2,8,False,0.573,0.52,False,True
+NEKC,No · Hunter Henry: 15+ receiving yards,no,rec_yds,Hunter Henry,NE,KXNFLRECYDS-26DEC21NEKC-NEHHENRY85-15,0.3,0.33,0.0157,0.3457,0.2948,-5.09,-14.71,8,False,0.573,-0.52,False,False
+NEKC,Kenneth Walker III: 40+ receiving yards,yes,rec_yds,Kenneth Walker III,KC,KXNFLRECYDS-26DEC21NEKC-KCKWALKER9-40,0.155,0.16,0.0095,0.1695,0.1326,-3.69,-21.75,8,False,0.839,-2.24,False,False
+NEKC,No · Kenneth Walker III: 40+ receiving yards,no,rec_yds,Kenneth Walker III,KC,KXNFLRECYDS-26DEC21NEKC-KCKWALKER9-40,0.845,0.85,0.0091,0.8591,0.8674,0.83,0.96,8,False,0.839,2.24,False,True
+NEKC,Travis Kelce: 25+ receiving yards,yes,rec_yds,Travis Kelce,KC,KXNFLRECYDS-26DEC21NEKC-KCTKELCE87-25,0.73,0.75,0.0138,0.7638,0.7378,-2.6,-3.41,8,False,0.511,0.78,False,True
+NEKC,No · Travis Kelce: 25+ receiving yards,no,rec_yds,Travis Kelce,KC,KXNFLRECYDS-26DEC21NEKC-KCTKELCE87-25,0.27,0.29,0.0147,0.3047,0.2622,-4.25,-13.95,8,False,0.511,-0.78,False,False
+NEKC,Xavier Worthy: 20+ receiving yards,yes,rec_yds,Xavier Worthy,KC,KXNFLRECYDS-26DEC21NEKC-KCXWORTHY1-20,0.405,0.42,0.0174,0.4374,0.4557,1.83,4.18,8,False,0.28,5.07,False,False
+NEKC,No · Xavier Worthy: 20+ receiving yards,no,rec_yds,Xavier Worthy,KC,KXNFLRECYDS-26DEC21NEKC-KCXWORTHY1-20,0.595,0.61,0.0169,0.6269,0.5443,-8.26,-13.17,8,False,0.28,-5.07,False,False
+NEKC,Rashee Rice: 70+ receiving yards,yes,rec_yds,Rashee Rice,KC,KXNFLRECYDS-26DEC21NEKC-KCRRICE4-70,0.155,0.17,0.01,0.18,0.1362,-4.38,-24.31,8,False,0.658,-1.88,False,False
+NEKC,No · Rashee Rice: 70+ receiving yards,no,rec_yds,Rashee Rice,KC,KXNFLRECYDS-26DEC21NEKC-KCRRICE4-70,0.845,0.86,0.0091,0.8691,0.8638,-0.53,-0.61,8,False,0.658,1.88,False,True
+NEKC,Rashee Rice: 60+ receiving yards,yes,rec_yds,Rashee Rice,KC,KXNFLRECYDS-26DEC21NEKC-KCRRICE4-60,0.215,0.23,0.0126,0.2426,0.2039,-3.87,-15.95,8,False,0.505,-1.11,False,False
+NEKC,No · Rashee Rice: 60+ receiving yards,no,rec_yds,Rashee Rice,KC,KXNFLRECYDS-26DEC21NEKC-KCRRICE4-60,0.785,0.8,0.0117,0.8117,0.7961,-1.55,-1.91,8,False,0.505,1.11,False,True
+NEKC,Josh Downs: 90+ receiving yards,yes,rec_yds,Josh Downs,KC,KXNFLRECYDS-26DEC21NEKC-KCJDOWNS2-90,0.105,0.12,0.0075,0.1275,0.0934,-3.4,-26.71,8,False,0.756,-1.16,False,False
+NEKC,No · Josh Downs: 90+ receiving yards,no,rec_yds,Josh Downs,KC,KXNFLRECYDS-26DEC21NEKC-KCJDOWNS2-90,0.895,0.91,0.006,0.916,0.9066,-0.94,-1.03,8,False,0.756,1.16,False,True
+NEKC,Josh Downs: 60+ receiving yards,yes,rec_yds,Josh Downs,KC,KXNFLRECYDS-26DEC21NEKC-KCJDOWNS2-60,0.29,0.3,0.0148,0.3148,0.2883,-2.65,-8.42,8,False,0.353,-0.17,False,False
+NEKC,No · Josh Downs: 60+ receiving yards,no,rec_yds,Josh Downs,KC,KXNFLRECYDS-26DEC21NEKC-KCJDOWNS2-60,0.71,0.72,0.0146,0.7346,0.7117,-2.3,-3.12,8,False,0.353,0.17,False,True
+NEKC,Josh Downs: 70+ receiving yards,yes,rec_yds,Josh Downs,KC,KXNFLRECYDS-26DEC21NEKC-KCJDOWNS2-70,0.215,0.22,0.0122,0.2322,0.2071,-2.52,-10.84,8,False,0.506,-0.79,False,False
+NEKC,No · Josh Downs: 70+ receiving yards,no,rec_yds,Josh Downs,KC,KXNFLRECYDS-26DEC21NEKC-KCJDOWNS2-70,0.785,0.79,0.0117,0.8017,0.7929,-0.87,-1.09,8,False,0.506,0.79,False,True
+NEKC,Romeo Doubs: 10+ receiving yards,yes,rec_yds,Romeo Doubs,NE,KXNFLRECYDS-26DEC21NEKC-NERDOUBS87-10,0.76,0.77,0.0125,0.7825,0.763,-1.95,-2.49,8,False,1.033,0.3,False,True
+NEKC,No · Romeo Doubs: 10+ receiving yards,no,rec_yds,Romeo Doubs,NE,KXNFLRECYDS-26DEC21NEKC-NERDOUBS87-10,0.24,0.25,0.0133,0.2632,0.237,-2.63,-9.99,8,False,1.033,-0.3,False,False
+NEKC,Eli Raridon: 15+ receiving yards,yes,rec_yds,Eli Raridon,NE,KXNFLRECYDS-26DEC21NEKC-NEERARIDON82-15,0.55,0.56,0.0176,0.5776,0.5936,1.6,2.77,8,False,0.23,4.36,False,False
+NEKC,No · Eli Raridon: 15+ receiving yards,no,rec_yds,Eli Raridon,NE,KXNFLRECYDS-26DEC21NEKC-NEERARIDON82-15,0.45,0.46,0.0176,0.4776,0.4064,-7.12,-14.92,8,False,0.23,-4.36,False,False
+NEKC,Xavier Worthy: 25+ receiving yards,yes,rec_yds,Xavier Worthy,KC,KXNFLRECYDS-26DEC21NEKC-KCXWORTHY1-25,0.33,0.34,0.0159,0.3559,0.4179,6.2,17.43,8,False,0.498,8.79,False,False
+NEKC,No · Xavier Worthy: 25+ receiving yards,no,rec_yds,Xavier Worthy,KC,KXNFLRECYDS-26DEC21NEKC-KCXWORTHY1-25,0.67,0.68,0.0157,0.6957,0.5821,-11.36,-16.33,8,False,0.498,-8.79,False,False
+NEKC,Mack Hollins: 70+ receiving yards,yes,rec_yds,Mack Hollins,NE,KXNFLRECYDS-26DEC21NEKC-NEMHOLLINS13-70,0.1,0.11,0.0069,0.1169,0.1554,3.85,32.93,7,False,0.871,5.54,False,False
+NEKC,No · Mack Hollins: 70+ receiving yards,no,rec_yds,Mack Hollins,NE,KXNFLRECYDS-26DEC21NEKC-NEMHOLLINS13-70,0.9,0.91,0.006,0.916,0.8446,-7.14,-7.79,7,False,0.871,-5.54,False,False
+NEKC,Travis Kelce: 100+ receiving yards,yes,rec_yds,Travis Kelce,KC,KXNFLRECYDS-26DEC21NEKC-KCTKELCE87-100,0.055,0.08,0.0052,0.0852,0.0505,-3.47,-40.77,8,False,0.861,-0.45,False,False
+NEKC,No · Travis Kelce: 100+ receiving yards,no,rec_yds,Travis Kelce,KC,KXNFLRECYDS-26DEC21NEKC-KCTKELCE87-100,0.945,0.97,0.003,0.973,0.9495,-2.35,-2.41,8,False,0.861,0.45,False,True
+NEKC,Rhamondre Stevenson: 25+ receiving yards,yes,rec_yds,Rhamondre Stevenson,NE,KXNFLRECYDS-26DEC21NEKC-NERSTEVENSON38-25,0.355,0.37,0.0167,0.3867,0.3836,-0.3,-0.78,6,False,0.268,2.86,False,False
+NEKC,No · Rhamondre Stevenson: 25+ receiving yards,no,rec_yds,Rhamondre Stevenson,NE,KXNFLRECYDS-26DEC21NEKC-NERSTEVENSON38-25,0.645,0.66,0.016,0.676,0.6164,-5.96,-8.82,6,False,0.268,-2.86,False,False
+NEKC,Kenneth Walker III: 80+ rushing yards,yes,rush_yds,Kenneth Walker III,KC,KXNFLRSHYDS-26DEC21NEKC-KCKWALKER9-80,0.58,0.59,0.0175,0.6075,0.5818,-2.57,-4.24,8,False,0.095,0.18,False,False
+NEKC,No · Kenneth Walker III: 80+ rushing yards,no,rush_yds,Kenneth Walker III,KC,KXNFLRSHYDS-26DEC21NEKC-KCKWALKER9-80,0.42,0.43,0.0174,0.4474,0.4182,-2.91,-6.51,8,False,0.095,-0.18,False,False
+NEKC,Emmett Johnson: 25+ rushing yards,yes,rush_yds,Emmett Johnson,KC,KXNFLRSHYDS-26DEC21NEKC-KCEJOHNSON10-25,0.245,0.25,0.0133,0.2632,0.2322,-3.1,-11.78,8,False,0.636,-1.28,False,False
+NEKC,No · Emmett Johnson: 25+ rushing yards,no,rush_yds,Emmett Johnson,KC,KXNFLRSHYDS-26DEC21NEKC-KCEJOHNSON10-25,0.755,0.76,0.0131,0.7731,0.7678,-0.53,-0.69,8,False,0.636,1.28,False,True
+NEKC,Rhamondre Stevenson: 50+ rushing yards,yes,rush_yds,Rhamondre Stevenson,NE,KXNFLRSHYDS-26DEC21NEKC-NERSTEVENSON38-50,0.515,0.52,0.0179,0.5379,0.516,-2.19,-4.07,7,False,0.039,0.1,False,False
+NEKC,No · Rhamondre Stevenson: 50+ rushing yards,no,rush_yds,Rhamondre Stevenson,NE,KXNFLRSHYDS-26DEC21NEKC-NERSTEVENSON38-50,0.485,0.49,0.0175,0.5075,0.484,-2.35,-4.63,7,False,0.039,-0.1,False,False
+NEKC,Emmett Johnson: 10+ rushing yards,yes,rush_yds,Emmett Johnson,KC,KXNFLRSHYDS-26DEC21NEKC-KCEJOHNSON10-10,0.57,0.58,0.0171,0.5971,0.5828,-1.43,-2.4,8,False,0.251,1.28,False,False
+NEKC,No · Emmett Johnson: 10+ rushing yards,no,rush_yds,Emmett Johnson,KC,KXNFLRSHYDS-26DEC21NEKC-KCEJOHNSON10-10,0.43,0.44,0.0173,0.4573,0.4172,-4.0,-8.75,8,False,0.251,-1.28,False,False
+NEKC,Emmett Johnson: 20+ rushing yards,yes,rush_yds,Emmett Johnson,KC,KXNFLRSHYDS-26DEC21NEKC-KCEJOHNSON10-20,0.33,0.34,0.0159,0.3559,0.3201,-3.58,-10.05,8,False,0.418,-0.99,False,False
+NEKC,No · Emmett Johnson: 20+ rushing yards,no,rush_yds,Emmett Johnson,KC,KXNFLRSHYDS-26DEC21NEKC-KCEJOHNSON10-20,0.67,0.68,0.0157,0.6957,0.6799,-1.58,-2.27,8,False,0.418,0.99,False,True
+NEKC,Emmett Johnson: 15+ rushing yards,yes,rush_yds,Emmett Johnson,KC,KXNFLRSHYDS-26DEC21NEKC-KCEJOHNSON10-15,0.445,0.45,0.0177,0.4677,0.4351,-3.26,-6.97,8,False,0.138,-0.99,False,False
+NEKC,No · Emmett Johnson: 15+ rushing yards,no,rush_yds,Emmett Johnson,KC,KXNFLRSHYDS-26DEC21NEKC-KCEJOHNSON10-15,0.555,0.56,0.0176,0.5776,0.5649,-1.28,-2.21,8,False,0.138,0.99,False,False
+NEKC,Emmett Johnson: 30+ rushing yards,yes,rush_yds,Emmett Johnson,KC,KXNFLRSHYDS-26DEC21NEKC-KCEJOHNSON10-30,0.185,0.19,0.011,0.201,0.1763,-2.47,-12.28,6,False,0.815,-0.87,False,False
+NEKC,No · Emmett Johnson: 30+ rushing yards,no,rush_yds,Emmett Johnson,KC,KXNFLRSHYDS-26DEC21NEKC-KCEJOHNSON10-30,0.815,0.82,0.0108,0.8308,0.8237,-0.71,-0.86,6,False,0.815,0.87,False,True
+NEKC,Kenneth Walker III: 60+ rushing yards,yes,rush_yds,Kenneth Walker III,KC,KXNFLRSHYDS-26DEC21NEKC-KCKWALKER9-60,0.775,0.78,0.0125,0.7925,0.7812,-1.13,-1.42,8,False,0.38,0.62,False,True
+NEKC,No · Kenneth Walker III: 60+ rushing yards,no,rush_yds,Kenneth Walker III,KC,KXNFLRSHYDS-26DEC21NEKC-KCKWALKER9-60,0.225,0.23,0.0126,0.2426,0.2188,-2.38,-9.8,8,False,0.38,-0.62,False,False
+NEKC,Kenneth Walker III: 70+ rushing yards,yes,rush_yds,Kenneth Walker III,KC,KXNFLRSHYDS-26DEC21NEKC-KCKWALKER9-70,0.68,0.69,0.015,0.705,0.6782,-2.68,-3.8,8,False,0.227,-0.18,False,False
+NEKC,No · Kenneth Walker III: 70+ rushing yards,no,rush_yds,Kenneth Walker III,KC,KXNFLRSHYDS-26DEC21NEKC-KCKWALKER9-70,0.32,0.33,0.0157,0.3457,0.3218,-2.39,-6.91,8,False,0.227,0.18,False,False
+NEKC,Kenneth Walker III: 90+ rushing yards,yes,rush_yds,Kenneth Walker III,KC,KXNFLRSHYDS-26DEC21NEKC-KCKWALKER9-90,0.475,0.48,0.0175,0.4975,0.475,-2.25,-4.53,8,False,0.022,-0.0,False,False
+NEKC,No · Kenneth Walker III: 90+ rushing yards,no,rush_yds,Kenneth Walker III,KC,KXNFLRSHYDS-26DEC21NEKC-KCKWALKER9-90,0.525,0.53,0.0178,0.5478,0.525,-2.28,-4.16,8,False,0.022,0.0,False,False
+NEKC,Kenneth Walker III: 110+ rushing yards,yes,rush_yds,Kenneth Walker III,KC,KXNFLRSHYDS-26DEC21NEKC-KCKWALKER9-110,0.27,0.28,0.0143,0.2943,0.3211,2.68,9.12,8,False,0.222,5.11,False,False
+NEKC,No · Kenneth Walker III: 110+ rushing yards,no,rush_yds,Kenneth Walker III,KC,KXNFLRSHYDS-26DEC21NEKC-KCKWALKER9-110,0.73,0.74,0.0138,0.7538,0.6789,-7.5,-9.95,8,False,0.222,-5.11,False,False
+NEKC,Kenneth Walker III: 100+ rushing yards,yes,rush_yds,Kenneth Walker III,KC,KXNFLRSHYDS-26DEC21NEKC-KCKWALKER9-100,0.38,0.39,0.0168,0.4068,0.3897,-1.71,-4.21,8,False,0.127,0.97,False,False
+NEKC,No · Kenneth Walker III: 100+ rushing yards,no,rush_yds,Kenneth Walker III,KC,KXNFLRSHYDS-26DEC21NEKC-KCKWALKER9-100,0.62,0.63,0.0167,0.6467,0.6103,-3.63,-5.62,8,False,0.127,-0.97,False,False
+NEKC,Kenneth Walker III: 120+ rushing yards,yes,rush_yds,Kenneth Walker III,KC,KXNFLRSHYDS-26DEC21NEKC-KCKWALKER9-120,0.185,0.2,0.0112,0.2112,0.2288,1.76,8.32,8,False,0.309,4.38,False,False
+NEKC,No · Kenneth Walker III: 120+ rushing yards,no,rush_yds,Kenneth Walker III,KC,KXNFLRSHYDS-26DEC21NEKC-KCKWALKER9-120,0.815,0.83,0.01,0.84,0.7712,-6.88,-8.19,8,False,0.309,-4.38,False,False
+NEKC,Kenneth Walker III: 130+ rushing yards,yes,rush_yds,Kenneth Walker III,KC,KXNFLRSHYDS-26DEC21NEKC-KCKWALKER9-130,0.14,0.15,0.0089,0.1589,0.1708,1.18,7.43,8,False,0.388,3.08,False,False
+NEKC,No · Kenneth Walker III: 130+ rushing yards,no,rush_yds,Kenneth Walker III,KC,KXNFLRSHYDS-26DEC21NEKC-KCKWALKER9-130,0.86,0.87,0.0082,0.8782,0.8292,-4.89,-5.57,8,False,0.388,-3.08,False,False
+NEKC,Kenneth Walker III: 140+ rushing yards,yes,rush_yds,Kenneth Walker III,KC,KXNFLRSHYDS-26DEC21NEKC-KCKWALKER9-140,0.11,0.12,0.0075,0.1275,0.1207,-0.67,-5.27,8,False,0.462,1.07,False,False
+NEKC,No · Kenneth Walker III: 140+ rushing yards,no,rush_yds,Kenneth Walker III,KC,KXNFLRSHYDS-26DEC21NEKC-KCKWALKER9-140,0.89,0.9,0.0064,0.9064,0.8793,-2.71,-2.99,8,False,0.462,-1.07,False,False
+NEKC,Kenneth Walker III: 150+ rushing yards,yes,rush_yds,Kenneth Walker III,KC,KXNFLRSHYDS-26DEC21NEKC-KCKWALKER9-150,0.07,0.09,0.0058,0.0958,0.085,-1.08,-11.29,8,False,0.531,1.5,False,False
+NEKC,No · Kenneth Walker III: 150+ rushing yards,no,rush_yds,Kenneth Walker III,KC,KXNFLRSHYDS-26DEC21NEKC-KCKWALKER9-150,0.93,0.95,0.004,0.954,0.915,-3.9,-4.08,8,False,0.531,-1.5,False,False
+NEKC,Kenneth Walker III: 160+ rushing yards,yes,rush_yds,Kenneth Walker III,KC,KXNFLRSHYDS-26DEC21NEKC-KCKWALKER9-160,0.055,0.09,0.0058,0.0958,0.0569,-3.88,-40.54,8,False,0.595,0.19,False,False
+NEKC,No · Kenneth Walker III: 160+ rushing yards,no,rush_yds,Kenneth Walker III,KC,KXNFLRSHYDS-26DEC21NEKC-KCKWALKER9-160,0.945,0.98,0.002,0.982,0.9431,-3.89,-3.97,8,False,0.595,-0.19,False,False
+NEKC,Rhamondre Stevenson: 25+ rushing yards,yes,rush_yds,Rhamondre Stevenson,NE,KXNFLRSHYDS-26DEC21NEKC-NERSTEVENSON38-25,0.86,0.87,0.0082,0.8782,0.8458,-3.24,-3.68,7,False,0.722,-1.42,False,False
+NEKC,No · Rhamondre Stevenson: 25+ rushing yards,no,rush_yds,Rhamondre Stevenson,NE,KXNFLRSHYDS-26DEC21NEKC-NERSTEVENSON38-25,0.14,0.15,0.0089,0.1589,0.1542,-0.48,-3.0,7,False,0.722,1.42,False,False
+NEKC,Rhamondre Stevenson: 30+ rushing yards,yes,rush_yds,Rhamondre Stevenson,NE,KXNFLRSHYDS-26DEC21NEKC-NERSTEVENSON38-30,0.805,0.81,0.0108,0.8208,0.7821,-3.88,-4.72,7,False,0.543,-2.29,False,False
+NEKC,No · Rhamondre Stevenson: 30+ rushing yards,no,rush_yds,Rhamondre Stevenson,NE,KXNFLRSHYDS-26DEC21NEKC-NERSTEVENSON38-30,0.195,0.2,0.0112,0.2112,0.2179,0.67,3.18,7,False,0.543,2.29,False,False
+NEKC,Rhamondre Stevenson: 60+ rushing yards,yes,rush_yds,Rhamondre Stevenson,NE,KXNFLRSHYDS-26DEC21NEKC-NERSTEVENSON38-60,0.395,0.4,0.0168,0.4168,0.3732,-4.36,-10.45,7,False,0.142,-2.18,False,False
+NEKC,No · Rhamondre Stevenson: 60+ rushing yards,no,rush_yds,Rhamondre Stevenson,NE,KXNFLRSHYDS-26DEC21NEKC-NERSTEVENSON38-60,0.605,0.61,0.0169,0.6269,0.6268,-0.01,-0.02,7,False,0.142,2.18,False,True
+NEKC,Rhamondre Stevenson: 40+ rushing yards,yes,rush_yds,Rhamondre Stevenson,NE,KXNFLRSHYDS-26DEC21NEKC-NERSTEVENSON38-40,0.665,0.67,0.0157,0.6857,0.6489,-3.69,-5.38,7,False,0.26,-1.61,False,False
+NEKC,No · Rhamondre Stevenson: 40+ rushing yards,no,rush_yds,Rhamondre Stevenson,NE,KXNFLRSHYDS-26DEC21NEKC-NERSTEVENSON38-40,0.335,0.34,0.0159,0.3559,0.3511,-0.47,-1.32,7,False,0.26,1.61,False,False
+NEKC,Rhamondre Stevenson: 70+ rushing yards,yes,rush_yds,Rhamondre Stevenson,NE,KXNFLRSHYDS-26DEC21NEKC-NERSTEVENSON38-70,0.28,0.29,0.0147,0.3047,0.2534,-5.13,-16.85,7,False,0.295,-2.66,False,False
+NEKC,No · Rhamondre Stevenson: 70+ rushing yards,no,rush_yds,Rhamondre Stevenson,NE,KXNFLRSHYDS-26DEC21NEKC-NERSTEVENSON38-70,0.72,0.73,0.0138,0.7438,0.7466,0.28,0.37,7,False,0.295,2.66,False,True
+NEKC,Rhamondre Stevenson: 80+ rushing yards,yes,rush_yds,Rhamondre Stevenson,NE,KXNFLRSHYDS-26DEC21NEKC-NERSTEVENSON38-80,0.195,0.2,0.0112,0.2112,0.1689,-4.23,-20.01,7,False,0.427,-2.61,False,False
+NEKC,No · Rhamondre Stevenson: 80+ rushing yards,no,rush_yds,Rhamondre Stevenson,NE,KXNFLRSHYDS-26DEC21NEKC-NERSTEVENSON38-80,0.805,0.81,0.0108,0.8208,0.8311,1.02,1.25,7,False,0.427,2.61,False,True
+NEKC,Rhamondre Stevenson: 90+ rushing yards,yes,rush_yds,Rhamondre Stevenson,NE,KXNFLRSHYDS-26DEC21NEKC-NERSTEVENSON38-90,0.115,0.14,0.0085,0.1485,0.1054,-4.31,-29.02,7,False,0.545,-0.96,False,False
+NEKC,No · Rhamondre Stevenson: 90+ rushing yards,no,rush_yds,Rhamondre Stevenson,NE,KXNFLRSHYDS-26DEC21NEKC-NERSTEVENSON38-90,0.885,0.91,0.006,0.916,0.8946,-2.14,-2.33,7,False,0.545,0.96,False,True
+NEKC,Rhamondre Stevenson: 110+ rushing yards,yes,rush_yds,Rhamondre Stevenson,NE,KXNFLRSHYDS-26DEC21NEKC-NERSTEVENSON38-110,0.06,0.09,0.0058,0.0958,0.0352,-6.05,-63.2,7,False,0.744,-2.48,False,False
+NEKC,No · Rhamondre Stevenson: 110+ rushing yards,no,rush_yds,Rhamondre Stevenson,NE,KXNFLRSHYDS-26DEC21NEKC-NERSTEVENSON38-110,0.94,0.97,0.003,0.973,0.9648,-0.82,-0.85,7,False,0.744,2.48,False,True
+NEKC,Rhamondre Stevenson: 100+ rushing yards,yes,rush_yds,Rhamondre Stevenson,NE,KXNFLRSHYDS-26DEC21NEKC-NERSTEVENSON38-100,0.085,0.1,0.0063,0.1063,0.0645,-4.18,-39.29,7,False,0.649,-2.05,False,False
+NEKC,No · Rhamondre Stevenson: 100+ rushing yards,no,rush_yds,Rhamondre Stevenson,NE,KXNFLRSHYDS-26DEC21NEKC-NERSTEVENSON38-100,0.915,0.93,0.005,0.935,0.9355,0.05,0.05,7,False,0.649,2.05,False,True
+NEKC,Patrick Mahomes: 300+ passing yards,yes,pass_yds,Patrick Mahomes,KC,KXNFLPASSYDS-26DEC21NEKC-KCPMAHOMES15-300,0.17,0.18,0.0104,0.1904,0.144,-4.63,-24.33,8,False,0.283,-2.6,False,False
+NEKC,No · Patrick Mahomes: 300+ passing yards,no,pass_yds,Patrick Mahomes,KC,KXNFLPASSYDS-26DEC21NEKC-KCPMAHOMES15-300,0.83,0.84,0.01,0.85,0.856,0.6,0.7,8,False,0.283,2.6,False,True
+NEKC,Patrick Mahomes: 200+ passing yards,yes,pass_yds,Patrick Mahomes,KC,KXNFLPASSYDS-26DEC21NEKC-KCPMAHOMES15-200,0.675,0.68,0.0157,0.6957,0.6295,-6.62,-9.51,8,False,0.122,-4.55,False,False
+NEKC,No · Patrick Mahomes: 200+ passing yards,no,pass_yds,Patrick Mahomes,KC,KXNFLPASSYDS-26DEC21NEKC-KCPMAHOMES15-200,0.325,0.33,0.0157,0.3457,0.3705,2.48,7.18,8,False,0.122,4.55,False,False
+NEKC,Patrick Mahomes: 150+ passing yards,yes,pass_yds,Patrick Mahomes,KC,KXNFLPASSYDS-26DEC21NEKC-KCPMAHOMES15-150,0.89,0.9,0.0064,0.9064,0.8329,-7.34,-8.1,8,False,0.409,-5.71,False,False
+NEKC,No · Patrick Mahomes: 150+ passing yards,no,pass_yds,Patrick Mahomes,KC,KXNFLPASSYDS-26DEC21NEKC-KCPMAHOMES15-150,0.11,0.12,0.0075,0.1275,0.1671,3.96,31.07,8,False,0.409,5.71,False,False
+NEKC,Patrick Mahomes: 250+ passing yards,yes,pass_yds,Patrick Mahomes,KC,KXNFLPASSYDS-26DEC21NEKC-KCPMAHOMES15-250,0.385,0.39,0.0168,0.4068,0.3753,-3.15,-7.75,8,False,0.101,-0.97,False,False
+NEKC,No · Patrick Mahomes: 250+ passing yards,no,pass_yds,Patrick Mahomes,KC,KXNFLPASSYDS-26DEC21NEKC-KCPMAHOMES15-250,0.615,0.62,0.0169,0.6369,0.6247,-1.22,-1.91,8,False,0.101,0.97,False,True
+NEKC,Patrick Mahomes: 225+ passing yards,yes,pass_yds,Patrick Mahomes,KC,KXNFLPASSYDS-26DEC21NEKC-KCPMAHOMES15-225,0.515,0.52,0.0179,0.5379,0.509,-2.89,-5.37,8,False,0.009,-0.6,False,False
+NEKC,No · Patrick Mahomes: 225+ passing yards,no,pass_yds,Patrick Mahomes,KC,KXNFLPASSYDS-26DEC21NEKC-KCPMAHOMES15-225,0.485,0.49,0.0175,0.5075,0.491,-1.65,-3.25,8,False,0.009,0.6,False,False
+NEKC,Patrick Mahomes: 175+ passing yards,yes,pass_yds,Patrick Mahomes,KC,KXNFLPASSYDS-26DEC21NEKC-KCPMAHOMES15-175,0.795,0.8,0.0117,0.8117,0.7448,-6.69,-8.24,8,False,0.255,-5.02,False,False
+NEKC,No · Patrick Mahomes: 175+ passing yards,no,pass_yds,Patrick Mahomes,KC,KXNFLPASSYDS-26DEC21NEKC-KCPMAHOMES15-175,0.205,0.21,0.0117,0.2217,0.2552,3.35,15.1,8,False,0.255,5.02,False,False
+NEKC,Patrick Mahomes: 275+ passing yards,yes,pass_yds,Patrick Mahomes,KC,KXNFLPASSYDS-26DEC21NEKC-KCPMAHOMES15-275,0.265,0.27,0.0141,0.2841,0.2418,-4.22,-14.87,8,False,0.196,-2.32,False,False
+NEKC,No · Patrick Mahomes: 275+ passing yards,no,pass_yds,Patrick Mahomes,KC,KXNFLPASSYDS-26DEC21NEKC-KCPMAHOMES15-275,0.735,0.74,0.0138,0.7538,0.7582,0.43,0.57,8,False,0.196,2.32,False,True
+NEKC,Emmett Johnson: 50+ rushing and receiving yards combined,yes,rr_yds,Emmett Johnson,KC,KXNFLRRYDS-26DEC21NEKC-KCEJOHNSON10-50,0.22,0.25,0.0133,0.2632,0.2036,-5.97,-22.67,5,False,0.504,-1.64,False,False
+NEKC,No · Emmett Johnson: 50+ rushing and receiving yards combined,no,rr_yds,Emmett Johnson,KC,KXNFLRRYDS-26DEC21NEKC-KCEJOHNSON10-50,0.78,0.81,0.0108,0.8208,0.7964,-2.44,-2.97,5,False,0.504,1.64,False,True
+NEKC,Rhamondre Stevenson: 120+ rushing and receiving yards combined,yes,rr_yds,Rhamondre Stevenson,NE,KXNFLRRYDS-26DEC21NEKC-NERSTEVENSON38-120,0.105,0.13,0.008,0.138,0.0619,-7.61,-55.12,5,False,0.481,-4.31,False,False
+NEKC,No · Rhamondre Stevenson: 120+ rushing and receiving yards combined,no,rr_yds,Rhamondre Stevenson,NE,KXNFLRRYDS-26DEC21NEKC-NERSTEVENSON38-120,0.895,0.92,0.006,0.926,0.9381,1.21,1.3,5,False,0.481,4.31,False,True
+NEKC,Kenneth Walker III: 110+ rushing and receiving yards combined,yes,rr_yds,Kenneth Walker III,KC,KXNFLRRYDS-26DEC21NEKC-KCKWALKER9-110,0.51,0.52,0.0179,0.5379,0.4899,-4.8,-8.92,5,False,0.009,-2.01,False,False
+NEKC,No · Kenneth Walker III: 110+ rushing and receiving yards combined,no,rr_yds,Kenneth Walker III,KC,KXNFLRRYDS-26DEC21NEKC-KCKWALKER9-110,0.49,0.5,0.0175,0.5175,0.5101,-0.74,-1.43,5,False,0.009,2.01,False,False
+NEKC,Kenneth Walker III: 130+ rushing and receiving yards combined,yes,rr_yds,Kenneth Walker III,KC,KXNFLRRYDS-26DEC21NEKC-KCKWALKER9-130,0.305,0.35,0.0161,0.3661,0.3078,-5.82,-15.91,5,False,0.175,0.28,False,False
+NEKC,No · Kenneth Walker III: 130+ rushing and receiving yards combined,no,rr_yds,Kenneth Walker III,KC,KXNFLRRYDS-26DEC21NEKC-KCKWALKER9-130,0.695,0.74,0.0138,0.7538,0.6922,-6.17,-8.18,5,False,0.175,-0.28,False,False
+NEKC,Emmett Johnson: 32+ rushing and receiving yards combined,yes,rr_yds,Emmett Johnson,KC,KXNFLRRYDS-26DEC21NEKC-KCEJOHNSON10-32,0.5,0.52,0.0179,0.5379,0.4686,-6.93,-12.88,5,False,0.064,-3.14,False,False
+NEKC,No · Emmett Johnson: 32+ rushing and receiving yards combined,no,rr_yds,Emmett Johnson,KC,KXNFLRRYDS-26DEC21NEKC-KCEJOHNSON10-32,0.5,0.52,0.0179,0.5379,0.5314,-0.65,-1.21,5,False,0.064,3.14,False,False
+NEKC,Kenneth Walker III: 160+ rushing and receiving yards combined,yes,rr_yds,Kenneth Walker III,KC,KXNFLRRYDS-26DEC21NEKC-KCKWALKER9-160,0.11,0.14,0.0085,0.1485,0.0947,-5.38,-36.22,5,False,0.382,-1.53,False,False
+NEKC,No · Kenneth Walker III: 160+ rushing and receiving yards combined,no,rr_yds,Kenneth Walker III,KC,KXNFLRRYDS-26DEC21NEKC-KCKWALKER9-160,0.89,0.92,0.006,0.926,0.9053,-2.07,-2.23,5,False,0.382,1.53,False,True
+NEKC,Rhamondre Stevenson: 70+ rushing and receiving yards combined,yes,rr_yds,Rhamondre Stevenson,NE,KXNFLRRYDS-26DEC21NEKC-NERSTEVENSON38-70,0.56,0.58,0.0171,0.5971,0.5447,-5.23,-8.76,5,False,0.055,-1.53,False,False
+NEKC,No · Rhamondre Stevenson: 70+ rushing and receiving yards combined,no,rr_yds,Rhamondre Stevenson,NE,KXNFLRRYDS-26DEC21NEKC-NERSTEVENSON38-70,0.44,0.46,0.0176,0.4776,0.4553,-2.24,-4.68,5,False,0.055,1.53,False,False
+NEKC,Rhamondre Stevenson: 90+ rushing and receiving yards combined,yes,rr_yds,Rhamondre Stevenson,NE,KXNFLRRYDS-26DEC21NEKC-NERSTEVENSON38-90,0.32,0.36,0.0163,0.3763,0.2786,-9.77,-25.97,5,False,0.195,-4.14,False,False
+NEKC,No · Rhamondre Stevenson: 90+ rushing and receiving yards combined,no,rr_yds,Rhamondre Stevenson,NE,KXNFLRRYDS-26DEC21NEKC-NERSTEVENSON38-90,0.68,0.72,0.0146,0.7346,0.7214,-1.32,-1.79,5,False,0.195,4.14,False,True
+NEKC,Josh Downs: 1+ touchdowns,yes,td,Josh Downs,KC,KXNFLTD-26DEC21NEKC-KCJDOWNS2-1,0.285,0.29,0.0147,0.3047,0.2726,-3.21,-10.54,7,True,0.0,-1.24,False,False
+NEKC,No · Josh Downs: 1+ touchdowns,no,td,Josh Downs,KC,KXNFLTD-26DEC21NEKC-KCJDOWNS2-1,0.715,0.72,0.0146,0.7346,0.7274,-0.72,-0.98,7,True,0.0,1.24,False,False
+NEKC,Xavier Worthy: 2+ touchdowns,yes,td,Xavier Worthy,KC,KXNFLTD-26DEC21NEKC-KCXWORTHY1-2,0.015,0.02,0.0014,0.0214,0.0103,-1.11,-51.88,6,True,0.3,-0.47,False,False
+NEKC,No · Xavier Worthy: 2+ touchdowns,no,td,Xavier Worthy,KC,KXNFLTD-26DEC21NEKC-KCXWORTHY1-2,0.985,0.99,0.001,0.991,0.9897,-0.13,-0.13,6,True,0.3,0.47,False,False
+NEKC,Romeo Doubs: 1+ touchdowns,yes,td,Romeo Doubs,NE,KXNFLTD-26DEC21NEKC-NERDOUBS87-1,0.11,0.13,0.008,0.138,0.1318,-0.62,-4.49,6,True,0.0,2.18,False,False
+NEKC,No · Romeo Doubs: 1+ touchdowns,no,td,Romeo Doubs,NE,KXNFLTD-26DEC21NEKC-NERDOUBS87-1,0.89,0.91,0.006,0.916,0.8682,-4.78,-5.22,6,True,0.0,-2.18,False,False
+NEKC,Romeo Doubs: 2+ touchdowns,yes,td,Romeo Doubs,NE,KXNFLTD-26DEC21NEKC-NERDOUBS87-2,0.015,0.02,0.0014,0.0214,0.0091,-1.22,-57.21,6,True,0.3,-0.59,False,False
+NEKC,No · Romeo Doubs: 2+ touchdowns,no,td,Romeo Doubs,NE,KXNFLTD-26DEC21NEKC-NERDOUBS87-2,0.985,0.99,0.001,0.991,0.9909,-0.01,-0.02,6,True,0.3,0.59,False,False
+NEKC,DeMario Douglas: 1+ touchdowns,yes,td,DeMario Douglas,NE,KXNFLTD-26DEC21NEKC-NEDDOUGLAS3-1,0.09,0.1,0.0063,0.1063,0.1032,-0.31,-2.94,6,True,0.0,1.32,False,False
+NEKC,No · DeMario Douglas: 1+ touchdowns,no,td,DeMario Douglas,NE,KXNFLTD-26DEC21NEKC-NEDDOUGLAS3-1,0.91,0.92,0.006,0.926,0.8968,-2.92,-3.15,6,True,0.0,-1.32,False,False
+NEKC,Mack Hollins: 1+ touchdowns,yes,td,Mack Hollins,NE,KXNFLTD-26DEC21NEKC-NEMHOLLINS13-1,0.135,0.14,0.0085,0.1485,0.132,-1.65,-11.1,6,True,0.0,-0.3,False,False
+NEKC,No · Mack Hollins: 1+ touchdowns,no,td,Mack Hollins,NE,KXNFLTD-26DEC21NEKC-NEMHOLLINS13-1,0.865,0.87,0.0082,0.8782,0.868,-1.02,-1.16,6,True,0.0,0.3,False,False
+NEKC,Corey Kiner: 1+ touchdowns,yes,td,Corey Kiner,NE,KXNFLTD-26DEC21NEKC-NECKINER9-1,0.085,0.09,0.0058,0.0958,0.0977,0.19,1.98,6,True,0.0,1.27,False,False
+NEKC,No · Corey Kiner: 1+ touchdowns,no,td,Corey Kiner,NE,KXNFLTD-26DEC21NEKC-NECKINER9-1,0.915,0.92,0.006,0.926,0.9023,-2.37,-2.56,6,True,0.0,-1.27,False,False
+NEKC,Rhamondre Stevenson: 1+ touchdowns,yes,td,Rhamondre Stevenson,NE,KXNFLTD-26DEC21NEKC-NERSTEVENSON38-1,0.355,0.36,0.0163,0.3763,0.3572,-1.91,-5.08,6,True,0.0,0.22,False,False
+NEKC,No · Rhamondre Stevenson: 1+ touchdowns,no,td,Rhamondre Stevenson,NE,KXNFLTD-26DEC21NEKC-NERSTEVENSON38-1,0.645,0.65,0.016,0.666,0.6428,-2.32,-3.48,6,True,0.0,-0.22,False,False
+NEKC,Rhamondre Stevenson: 2+ touchdowns,yes,td,Rhamondre Stevenson,NE,KXNFLTD-26DEC21NEKC-NERSTEVENSON38-2,0.065,0.08,0.0052,0.0852,0.0732,-1.2,-14.11,6,True,0.3,0.82,False,False
+NEKC,No · Rhamondre Stevenson: 2+ touchdowns,no,td,Rhamondre Stevenson,NE,KXNFLTD-26DEC21NEKC-NERSTEVENSON38-2,0.935,0.95,0.004,0.954,0.9268,-2.72,-2.85,6,True,0.3,-0.82,False,False
+NEKC,Lan Larison: 1+ touchdowns,yes,td,Lan Larison,NE,KXNFLTD-26DEC21NEKC-NELLARISON34-1,0.055,0.08,0.0052,0.0852,0.0724,-1.28,-15.0,4,True,0.0,1.74,False,False
+NEKC,No · Lan Larison: 1+ touchdowns,no,td,Lan Larison,NE,KXNFLTD-26DEC21NEKC-NELLARISON34-1,0.945,0.97,0.003,0.973,0.9276,-4.54,-4.67,4,True,0.0,-1.74,False,False
+NEKC,Noah Gray: 1+ touchdowns,yes,td,Noah Gray,KC,KXNFLTD-26DEC21NEKC-KCNGRAY83-1,0.105,0.12,0.0075,0.1275,0.126,-0.15,-1.16,6,True,0.0,2.1,False,False
+NEKC,No · Noah Gray: 1+ touchdowns,no,td,Noah Gray,KC,KXNFLTD-26DEC21NEKC-KCNGRAY83-1,0.895,0.91,0.006,0.916,0.874,-4.2,-4.58,6,True,0.0,-2.1,False,False
+NEKC,Kenneth Walker III: 1+ touchdowns,yes,td,Kenneth Walker III,KC,KXNFLTD-26DEC21NEKC-KCKWALKER9-1,0.615,0.62,0.0169,0.6369,0.592,-4.49,-7.05,7,True,0.0,-2.3,False,False
+NEKC,No · Kenneth Walker III: 1+ touchdowns,no,td,Kenneth Walker III,KC,KXNFLTD-26DEC21NEKC-KCKWALKER9-1,0.385,0.39,0.0168,0.4068,0.408,0.12,0.3,7,True,0.0,2.3,False,False
+NEKC,Eli Raridon: 1+ touchdowns,yes,td,Eli Raridon,NE,KXNFLTD-26DEC21NEKC-NEERARIDON82-1,0.105,0.12,0.0075,0.1275,0.111,-1.65,-12.95,6,True,0.0,0.6,False,False
+NEKC,No · Eli Raridon: 1+ touchdowns,no,td,Eli Raridon,NE,KXNFLTD-26DEC21NEKC-NEERARIDON82-1,0.895,0.91,0.006,0.916,0.889,-2.7,-2.94,6,True,0.0,-0.6,False,False
+NEKC,Eli Raridon: 2+ touchdowns,yes,td,Eli Raridon,NE,KXNFLTD-26DEC21NEKC-NEERARIDON82-2,0.005,0.01,0.0007,0.0107,0.0064,-0.43,-40.17,6,True,0.3,0.14,False,False
+NEKC,Josh Downs: 3+ touchdowns,yes,td,Josh Downs,KC,KXNFLTD-26DEC21NEKC-KCJDOWNS2-3,0.005,0.01,0.0007,0.0107,0.0043,-0.64,-59.76,7,True,0.3,-0.07,False,False
+NEKC,Josh Downs: 2+ touchdowns,yes,td,Josh Downs,KC,KXNFLTD-26DEC21NEKC-KCJDOWNS2-2,0.045,0.05,0.0034,0.0534,0.0413,-1.21,-22.61,7,True,0.3,-0.37,False,False
+NEKC,No · Josh Downs: 2+ touchdowns,no,td,Josh Downs,KC,KXNFLTD-26DEC21NEKC-KCJDOWNS2-2,0.955,0.96,0.003,0.963,0.9587,-0.43,-0.45,7,True,0.3,0.37,False,False
+NEKC,Rhamondre Stevenson: 3+ touchdowns,yes,td,Rhamondre Stevenson,NE,KXNFLTD-26DEC21NEKC-NERSTEVENSON38-3,0.015,0.02,0.0014,0.0214,0.0104,-1.1,-51.42,6,True,0.3,-0.46,False,False
+NEKC,No · Rhamondre Stevenson: 3+ touchdowns,no,td,Rhamondre Stevenson,NE,KXNFLTD-26DEC21NEKC-NERSTEVENSON38-3,0.985,0.99,0.001,0.991,0.9896,-0.14,-0.14,6,True,0.3,0.46,False,False
+NEKC,Rashee Rice: 2+ touchdowns,yes,td,Rashee Rice,KC,KXNFLTD-26DEC21NEKC-KCRRICE4-2,0.035,0.04,0.0027,0.0427,0.0336,-0.91,-21.36,7,True,0.3,-0.14,False,False
+NEKC,No · Rashee Rice: 2+ touchdowns,no,td,Rashee Rice,KC,KXNFLTD-26DEC21NEKC-KCRRICE4-2,0.965,0.97,0.003,0.973,0.9664,-0.66,-0.68,7,True,0.3,0.14,False,False
+NEKC,Patrick Mahomes: 1+ touchdowns,yes,td,Patrick Mahomes,KC,KXNFLTD-26DEC21NEKC-KCPMAHOMES15-1,0.135,0.14,0.0085,0.1485,0.1293,-1.91,-12.9,6,True,0.0,-0.57,False,False
+NEKC,No · Patrick Mahomes: 1+ touchdowns,no,td,Patrick Mahomes,KC,KXNFLTD-26DEC21NEKC-KCPMAHOMES15-1,0.865,0.87,0.0082,0.8782,0.8707,-0.75,-0.85,6,True,0.0,0.57,False,False
+NEKC,Cyrus Allen: 1+ touchdowns,yes,td,Cyrus Allen,KC,KXNFLTD-26DEC21NEKC-KCCALLEN13-1,0.135,0.14,0.0085,0.1485,0.1454,-0.3,-2.04,6,True,0.0,1.04,False,False
+NEKC,No · Cyrus Allen: 1+ touchdowns,no,td,Cyrus Allen,KC,KXNFLTD-26DEC21NEKC-KCCALLEN13-1,0.865,0.87,0.0082,0.8782,0.8546,-2.36,-2.69,6,True,0.0,-1.04,False,False
+NEKC,Travis Kelce: 2+ touchdowns,yes,td,Travis Kelce,KC,KXNFLTD-26DEC21NEKC-KCTKELCE87-2,0.055,0.06,0.004,0.064,0.0472,-1.68,-26.23,7,True,0.3,-0.78,False,False
+NEKC,No · Travis Kelce: 2+ touchdowns,no,td,Travis Kelce,KC,KXNFLTD-26DEC21NEKC-KCTKELCE87-2,0.945,0.95,0.004,0.954,0.9528,-0.12,-0.12,7,True,0.3,0.78,False,False
+NEKC,Xavier Worthy: 1+ touchdowns,yes,td,Xavier Worthy,KC,KXNFLTD-26DEC21NEKC-KCXWORTHY1-1,0.135,0.14,0.0085,0.1485,0.1388,-0.96,-6.47,6,True,0.0,0.38,False,False
+NEKC,No · Xavier Worthy: 1+ touchdowns,no,td,Xavier Worthy,KC,KXNFLTD-26DEC21NEKC-KCXWORTHY1-1,0.865,0.87,0.0082,0.8782,0.8612,-1.7,-1.94,6,True,0.0,-0.38,False,False
+NEKC,Cyrus Allen: 2+ touchdowns,yes,td,Cyrus Allen,KC,KXNFLTD-26DEC21NEKC-KCCALLEN13-2,0.015,0.02,0.0014,0.0214,0.0111,-1.02,-47.93,6,True,0.3,-0.39,False,False
+NEKC,No · Cyrus Allen: 2+ touchdowns,no,td,Cyrus Allen,KC,KXNFLTD-26DEC21NEKC-KCCALLEN13-2,0.985,0.99,0.001,0.991,0.9889,-0.21,-0.22,6,True,0.3,0.39,False,False
+NEKC,Noah Gray: 2+ touchdowns,yes,td,Noah Gray,KC,KXNFLTD-26DEC21NEKC-KCNGRAY83-2,0.015,0.02,0.0014,0.0214,0.0083,-1.31,-61.05,6,True,0.3,-0.67,False,False
+NEKC,No · Noah Gray: 2+ touchdowns,no,td,Noah Gray,KC,KXNFLTD-26DEC21NEKC-KCNGRAY83-2,0.985,0.99,0.001,0.991,0.9917,0.07,0.07,6,True,0.3,0.67,False,False
+NEKC,Kenneth Walker III: 2+ touchdowns,yes,td,Kenneth Walker III,KC,KXNFLTD-26DEC21NEKC-KCKWALKER9-2,0.235,0.24,0.0129,0.2529,0.2265,-2.64,-10.45,7,True,0.3,-0.85,False,False
+NEKC,No · Kenneth Walker III: 2+ touchdowns,no,td,Kenneth Walker III,KC,KXNFLTD-26DEC21NEKC-KCKWALKER9-2,0.765,0.77,0.0125,0.7825,0.7735,-0.9,-1.15,7,True,0.3,0.85,False,False
+NEKC,Patrick Mahomes: 2+ touchdowns,yes,td,Patrick Mahomes,KC,KXNFLTD-26DEC21NEKC-KCPMAHOMES15-2,0.015,0.02,0.0014,0.0214,0.0088,-1.26,-58.84,6,True,0.3,-0.62,False,False
+NEKC,No · Patrick Mahomes: 2+ touchdowns,no,td,Patrick Mahomes,KC,KXNFLTD-26DEC21NEKC-KCPMAHOMES15-2,0.985,0.99,0.001,0.991,0.9912,0.02,0.02,6,True,0.3,0.62,False,False
+NEKC,Emmett Johnson: 1+ touchdowns,yes,td,Emmett Johnson,KC,KXNFLTD-26DEC21NEKC-KCEJOHNSON10-1,0.155,0.16,0.0095,0.1695,0.164,-0.55,-3.24,6,True,0.0,0.9,False,False
+NEKC,No · Emmett Johnson: 1+ touchdowns,no,td,Emmett Johnson,KC,KXNFLTD-26DEC21NEKC-KCEJOHNSON10-1,0.845,0.85,0.0091,0.8591,0.836,-2.31,-2.69,6,True,0.0,-0.9,False,False
+NEKC,Emmett Johnson: 2+ touchdowns,yes,td,Emmett Johnson,KC,KXNFLTD-26DEC21NEKC-KCEJOHNSON10-2,0.015,0.02,0.0014,0.0214,0.0143,-0.7,-32.88,6,True,0.3,-0.07,False,False
+NEKC,No · Emmett Johnson: 2+ touchdowns,no,td,Emmett Johnson,KC,KXNFLTD-26DEC21NEKC-KCEJOHNSON10-2,0.985,0.99,0.001,0.991,0.9857,-0.53,-0.54,6,True,0.3,0.07,False,False
+NEKC,Travis Kelce: 1+ touchdowns,yes,td,Travis Kelce,KC,KXNFLTD-26DEC21NEKC-KCTKELCE87-1,0.305,0.31,0.015,0.325,0.2909,-3.41,-10.51,7,True,0.0,-1.41,False,False
+NEKC,No · Travis Kelce: 1+ touchdowns,no,td,Travis Kelce,KC,KXNFLTD-26DEC21NEKC-KCTKELCE87-1,0.695,0.7,0.015,0.715,0.7091,-0.59,-0.82,7,True,0.0,1.41,False,False
+NEKC,Rashee Rice: 1+ touchdowns,yes,td,Rashee Rice,KC,KXNFLTD-26DEC21NEKC-KCRRICE4-1,0.255,0.26,0.0137,0.2737,0.2473,-2.64,-9.65,7,True,0.0,-0.77,False,False
+NEKC,No · Rashee Rice: 1+ touchdowns,no,td,Rashee Rice,KC,KXNFLTD-26DEC21NEKC-KCRRICE4-1,0.745,0.75,0.0138,0.7638,0.7527,-1.11,-1.46,7,True,0.0,0.77,False,False
+NEKC,Corey Kiner: 2+ touchdowns,yes,td,Corey Kiner,NE,KXNFLTD-26DEC21NEKC-NECKINER9-2,0.005,0.01,0.0007,0.0107,0.0051,-0.56,-52.73,6,True,0.3,0.01,False,False
+NEKC,Kenneth Walker III: 3+ touchdowns,yes,td,Kenneth Walker III,KC,KXNFLTD-26DEC21NEKC-KCKWALKER9-3,0.04,0.05,0.0034,0.0534,0.0625,0.92,17.2,7,True,0.3,2.25,False,False
+NEKC,No · Kenneth Walker III: 3+ touchdowns,no,td,Kenneth Walker III,KC,KXNFLTD-26DEC21NEKC-KCKWALKER9-3,0.96,0.97,0.003,0.973,0.9375,-3.55,-3.65,7,True,0.3,-2.25,False,False
+NEKC,Mack Hollins: 2+ touchdowns,yes,td,Mack Hollins,NE,KXNFLTD-26DEC21NEKC-NEMHOLLINS13-2,0.015,0.02,0.0014,0.0214,0.0091,-1.23,-57.3,6,True,0.3,-0.59,False,False
+NEKC,No · Mack Hollins: 2+ touchdowns,no,td,Mack Hollins,NE,KXNFLTD-26DEC21NEKC-NEMHOLLINS13-2,0.985,0.99,0.001,0.991,0.9909,-0.01,-0.01,6,True,0.3,0.59,False,False
+NEKC,Hunter Henry: 1+ touchdowns,yes,td,Hunter Henry,NE,KXNFLTD-26DEC21NEKC-NEHHENRY85-1,0.125,0.13,0.008,0.138,0.1307,-0.73,-5.31,6,True,0.0,0.57,False,False
+NEKC,No · Hunter Henry: 1+ touchdowns,no,td,Hunter Henry,NE,KXNFLTD-26DEC21NEKC-NEHHENRY85-1,0.875,0.88,0.0082,0.8882,0.8693,-1.89,-2.12,6,True,0.0,-0.57,False,False
+NEKC,Travis Kelce: 3+ touchdowns,yes,td,Travis Kelce,KC,KXNFLTD-26DEC21NEKC-KCTKELCE87-3,0.005,0.01,0.0007,0.0107,0.0053,-0.54,-50.8,7,True,0.3,0.03,False,False
+NEKC,Hunter Henry: 2+ touchdowns,yes,td,Hunter Henry,NE,KXNFLTD-26DEC21NEKC-NEHHENRY85-2,0.015,0.02,0.0014,0.0214,0.009,-1.24,-58.0,6,True,0.3,-0.6,False,False
+NEKC,No · Hunter Henry: 2+ touchdowns,no,td,Hunter Henry,NE,KXNFLTD-26DEC21NEKC-NEHHENRY85-2,0.985,0.99,0.001,0.991,0.991,0.0,0.0,6,True,0.3,0.6,False,False
