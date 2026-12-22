@@ -1,33 +1,33 @@
 # Grades
 
-Graded 2026-12-16 06:56 UTC from 31 run(s).
+Graded 2026-12-22 20:18 UTC from 34 run(s).
 
 ## Legs the model called +EV
 
-- Bets: **222**, won 196 (88.3%), model expected 87.4%
-- Flat 1-contract P&L: **+8.84** dollars on 187.16 staked (ROI +4.7%)
-- Closing-line value: average **-1.73 pts** (positive = Kalshi moved toward the model before kickoff; the best early sign of a real edge)
+- Bets: **244**, won 215 (88.1%), model expected 86.8%
+- Flat 1-contract P&L: **+10.73** dollars on 204.27 staked (ROI +5.3%)
+- Closing-line value: average **-1.79 pts** (positive = Kalshi moved toward the model before kickoff; the best early sign of a real edge)
 
 _Under a few hundred bets, P&L is mostly luck; CLV and calibration say more._
 
 ## Calibration (every priced leg)
 
-Brier score — model: **0.1680**, Kalshi: **0.1678** (lower is better; 4476 legs)
+Brier score — model: **0.1683**, Kalshi: **0.1679** (lower is better; 5678 legs)
 
 | Model said | Legs | Model avg | Kalshi avg | Actually happened |
 |---|---|---|---|---|
-| (0.0, 0.1] | 842 | 4.4% | 4.8% | 5.9% |
-| (0.1, 0.2] | 664 | 14.9% | 14.2% | 14.5% |
-| (0.2, 0.4] | 1055 | 29.3% | 27.6% | 27.8% |
-| (0.4, 0.6] | 948 | 49.6% | 48.8% | 51.2% |
-| (0.6, 0.8] | 712 | 69.5% | 69.8% | 70.4% |
-| (0.8, 0.9] | 242 | 83.8% | 83.5% | 83.1% |
-| (0.9, 1.0] | 12 | 93.0% | 89.5% | 91.7% |
+| (0.0, 0.1] | 1062 | 4.4% | 4.9% | 5.0% |
+| (0.1, 0.2] | 839 | 14.9% | 14.3% | 15.5% |
+| (0.2, 0.4] | 1339 | 29.4% | 27.7% | 28.3% |
+| (0.4, 0.6] | 1202 | 49.7% | 48.9% | 51.2% |
+| (0.6, 0.8] | 902 | 69.6% | 69.8% | 70.5% |
+| (0.8, 0.9] | 320 | 83.9% | 83.5% | 82.5% |
+| (0.9, 1.0] | 13 | 92.8% | 89.3% | 92.3% |
 
 ## Suggested combos
 
-- Settled combos: 221, hit 40, model expected 39.49 hits
-- By size: 2 legs: 2/2 (exp 1.48), 3 legs: 20/41 (exp 18.57), 4 legs: 0/7 (exp 3.64), 5 legs: 9/39 (exp 10.01), 8 legs: 7/39 (exp 4.18), 12 legs: 2/39 (exp 1.38), 13 legs: 0/1 (exp 0.01), 15 legs: 0/2 (exp 0.01), 16 legs: 0/1 (exp 0.00), 17 legs: 0/3 (exp 0.01), 18 legs: 0/5 (exp 0.01), 19 legs: 0/5 (exp 0.01), 20 legs: 0/20 (exp 0.15), 21 legs: 0/7 (exp 0.01), 22 legs: 0/3 (exp 0.00), 23 legs: 0/5 (exp 0.01), 25 legs: 0/1 (exp 0.00), 40 legs: 0/1 (exp 0.02)
+- Settled combos: 266, hit 41, model expected 45.45 hits
+- By size: 2 legs: 2/2 (exp 1.48), 3 legs: 21/49 (exp 21.80), 4 legs: 0/7 (exp 3.64), 5 legs: 9/47 (exp 11.75), 8 legs: 7/47 (exp 4.89), 12 legs: 2/47 (exp 1.61), 13 legs: 0/1 (exp 0.01), 15 legs: 0/3 (exp 0.02), 16 legs: 0/2 (exp 0.01), 17 legs: 0/3 (exp 0.01), 18 legs: 0/6 (exp 0.02), 19 legs: 0/5 (exp 0.01), 20 legs: 0/25 (exp 0.16), 21 legs: 0/9 (exp 0.01), 22 legs: 0/3 (exp 0.00), 23 legs: 0/7 (exp 0.01), 24 legs: 0/1 (exp 0.00), 25 legs: 0/1 (exp 0.00), 40 legs: 0/1 (exp 0.02)
 
 ## Friend-mode combos
 
