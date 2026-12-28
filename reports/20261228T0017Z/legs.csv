@@ -1,0 +1,889 @@
+game,leg,side,kind,player,team,ticker,kalshi_prob,ask,fee,all_in,fair_prob,edge_pts,ev_pct,books,one_sided,dist_from_line,edge_vs_mid_pts,passes,combo_leg
+JACDAL,Ryan Flournoy: 5+ receptions,yes,receptions,Ryan Flournoy,DAL,KXNFLREC-26DEC27JACDAL-DALRFLOURNOY19-5,0.215,0.22,0.0122,0.2322,0.3381,10.58,45.58,7,False,0.452,12.31,False,False
+JACDAL,No · Ryan Flournoy: 5+ receptions,no,receptions,Ryan Flournoy,DAL,KXNFLREC-26DEC27JACDAL-DALRFLOURNOY19-5,0.785,0.79,0.0117,0.8017,0.6619,-13.97,-17.43,7,False,0.452,-12.31,False,False
+JACDAL,Brian Thomas Jr.: 2+ receptions,yes,receptions,Brian Thomas Jr.,JAC,KXNFLREC-26DEC27JACDAL-JACBTHOMAS7-2,0.41,0.42,0.0174,0.4374,0.4092,-2.82,-6.45,7,False,0.0,-0.08,False,False
+JACDAL,No · Brian Thomas Jr.: 2+ receptions,no,receptions,Brian Thomas Jr.,JAC,KXNFLREC-26DEC27JACDAL-JACBTHOMAS7-2,0.59,0.6,0.0169,0.6169,0.5908,-2.6,-4.22,7,False,0.0,0.08,False,False
+JACDAL,Ryan Flournoy: 2+ receptions,yes,receptions,Ryan Flournoy,DAL,KXNFLREC-26DEC27JACDAL-DALRFLOURNOY19-2,0.79,0.8,0.0117,0.8117,0.8196,0.8,0.98,7,False,0.336,2.96,False,True
+JACDAL,No · Ryan Flournoy: 2+ receptions,no,receptions,Ryan Flournoy,DAL,KXNFLREC-26DEC27JACDAL-DALRFLOURNOY19-2,0.21,0.22,0.0122,0.2322,0.1804,-5.18,-22.33,7,False,0.336,-2.96,False,False
+JACDAL,KaVontae Turpin: 1+ receptions,yes,receptions,KaVontae Turpin,DAL,KXNFLREC-26DEC27JACDAL-DALKTURPIN9-1,0.565,0.57,0.0176,0.5876,0.5527,-3.49,-5.94,6,False,0.0,-1.23,False,False
+JACDAL,No · KaVontae Turpin: 1+ receptions,no,receptions,KaVontae Turpin,DAL,KXNFLREC-26DEC27JACDAL-DALKTURPIN9-1,0.435,0.44,0.0173,0.4573,0.4473,-1.0,-2.18,6,False,0.0,1.23,False,False
+JACDAL,Ryan Flournoy: 3+ receptions,yes,receptions,Ryan Flournoy,DAL,KXNFLREC-26DEC27JACDAL-DALRFLOURNOY19-3,0.595,0.6,0.0169,0.6169,0.6024,-1.45,-2.34,7,False,0.0,0.74,False,False
+JACDAL,No · Ryan Flournoy: 3+ receptions,no,receptions,Ryan Flournoy,DAL,KXNFLREC-26DEC27JACDAL-DALRFLOURNOY19-3,0.405,0.41,0.0171,0.4271,0.3976,-2.95,-6.91,7,False,0.0,-0.74,False,False
+JACDAL,Jakobi Meyers: 3+ receptions,yes,receptions,Jakobi Meyers,JAC,KXNFLREC-26DEC27JACDAL-JACJMEYERS3-3,0.745,0.75,0.0138,0.7638,0.7177,-4.62,-6.04,7,False,0.251,-2.73,False,False
+JACDAL,No · Jakobi Meyers: 3+ receptions,no,receptions,Jakobi Meyers,JAC,KXNFLREC-26DEC27JACDAL-JACJMEYERS3-3,0.255,0.26,0.0137,0.2737,0.2823,0.86,3.16,7,False,0.251,2.73,False,False
+JACDAL,Parker Washington: 3+ receptions,yes,receptions,Parker Washington,JAC,KXNFLREC-26DEC27JACDAL-JACPWASHINGTON11-3,0.865,0.88,0.0082,0.8882,0.8434,-4.47,-5.04,7,False,0.619,-2.16,False,False
+JACDAL,No · Parker Washington: 3+ receptions,no,receptions,Parker Washington,JAC,KXNFLREC-26DEC27JACDAL-JACPWASHINGTON11-3,0.135,0.15,0.0089,0.1589,0.1566,-0.24,-1.5,7,False,0.619,2.16,False,False
+JACDAL,Javonte Williams: 2+ receptions,yes,receptions,Javonte Williams,DAL,KXNFLREC-26DEC27JACDAL-DALJWILLIAMS33-2,0.69,0.7,0.015,0.715,0.6389,-7.61,-10.64,7,False,0.336,-5.11,False,False
+JACDAL,No · Javonte Williams: 2+ receptions,no,receptions,Javonte Williams,DAL,KXNFLREC-26DEC27JACDAL-DALJWILLIAMS33-2,0.31,0.32,0.0155,0.3355,0.3611,2.56,7.62,7,False,0.336,5.11,False,False
+JACDAL,George Pickens: 4+ receptions,yes,receptions,George Pickens,DAL,KXNFLREC-26DEC27JACDAL-DALGPICKENS3-4,0.765,0.77,0.0125,0.7825,0.7626,-1.99,-2.54,7,False,0.368,-0.24,False,False
+JACDAL,No · George Pickens: 4+ receptions,no,receptions,George Pickens,DAL,KXNFLREC-26DEC27JACDAL-DALGPICKENS3-4,0.235,0.24,0.0129,0.2529,0.2374,-1.55,-6.15,7,False,0.368,0.24,False,False
+JACDAL,Jakobi Meyers: 4+ receptions,yes,receptions,Jakobi Meyers,JAC,KXNFLREC-26DEC27JACDAL-JACJMEYERS3-4,0.555,0.56,0.0176,0.5776,0.5663,-1.14,-1.97,7,False,0.0,1.13,False,False
+JACDAL,No · Jakobi Meyers: 4+ receptions,no,receptions,Jakobi Meyers,JAC,KXNFLREC-26DEC27JACDAL-JACJMEYERS3-4,0.445,0.45,0.0177,0.4677,0.4337,-3.4,-7.27,7,False,0.0,-1.13,False,False
+JACDAL,Jakobi Meyers: 5+ receptions,yes,receptions,Jakobi Meyers,JAC,KXNFLREC-26DEC27JACDAL-JACJMEYERS3-5,0.385,0.39,0.0168,0.4068,0.3858,-2.1,-5.15,7,False,0.201,0.08,False,False
+JACDAL,No · Jakobi Meyers: 5+ receptions,no,receptions,Jakobi Meyers,JAC,KXNFLREC-26DEC27JACDAL-JACJMEYERS3-5,0.615,0.62,0.0169,0.6369,0.6142,-2.27,-3.57,7,False,0.201,-0.08,False,False
+JACDAL,Parker Washington: 4+ receptions,yes,receptions,Parker Washington,JAC,KXNFLREC-26DEC27JACDAL-JACPWASHINGTON11-4,0.725,0.73,0.0138,0.7438,0.7236,-2.03,-2.73,7,False,0.368,-0.14,False,False
+JACDAL,No · Parker Washington: 4+ receptions,no,receptions,Parker Washington,JAC,KXNFLREC-26DEC27JACDAL-JACPWASHINGTON11-4,0.275,0.28,0.0143,0.2943,0.2764,-1.79,-6.07,7,False,0.368,0.14,False,False
+JACDAL,George Pickens: 5+ receptions,yes,receptions,George Pickens,DAL,KXNFLREC-26DEC27JACDAL-DALGPICKENS3-5,0.615,0.62,0.0169,0.6369,0.6275,-0.94,-1.48,7,False,0.167,1.25,False,True
+JACDAL,No · George Pickens: 5+ receptions,no,receptions,George Pickens,DAL,KXNFLREC-26DEC27JACDAL-DALGPICKENS3-5,0.385,0.39,0.0168,0.4068,0.3725,-3.43,-8.42,7,False,0.167,-1.25,False,False
+JACDAL,Javonte Williams: 4+ receptions,yes,receptions,Javonte Williams,DAL,KXNFLREC-26DEC27JACDAL-DALJWILLIAMS33-4,0.255,0.26,0.0137,0.2737,0.2595,-1.42,-5.2,7,False,0.251,0.45,False,False
+JACDAL,No · Javonte Williams: 4+ receptions,no,receptions,Javonte Williams,DAL,KXNFLREC-26DEC27JACDAL-DALJWILLIAMS33-4,0.745,0.75,0.0138,0.7638,0.7405,-2.33,-3.05,7,False,0.251,-0.45,False,False
+JACDAL,Jakobi Meyers: 6+ receptions,yes,receptions,Jakobi Meyers,JAC,KXNFLREC-26DEC27JACDAL-JACJMEYERS3-6,0.215,0.22,0.0122,0.2322,0.2532,2.1,9.04,7,False,0.368,3.82,False,False
+JACDAL,No · Jakobi Meyers: 6+ receptions,no,receptions,Jakobi Meyers,JAC,KXNFLREC-26DEC27JACDAL-JACJMEYERS3-6,0.785,0.79,0.0117,0.8017,0.7468,-5.49,-6.84,7,False,0.368,-3.82,False,False
+JACDAL,Parker Washington: 6+ receptions,yes,receptions,Parker Washington,JAC,KXNFLREC-26DEC27JACDAL-JACPWASHINGTON11-6,0.425,0.43,0.0174,0.4474,0.4315,-1.59,-3.54,7,False,0.0,0.65,False,False
+JACDAL,No · Parker Washington: 6+ receptions,no,receptions,Parker Washington,JAC,KXNFLREC-26DEC27JACDAL-JACPWASHINGTON11-6,0.575,0.58,0.0171,0.5971,0.5685,-2.86,-4.79,7,False,0.0,-0.65,False,False
+JACDAL,George Pickens: 6+ receptions,yes,receptions,George Pickens,DAL,KXNFLREC-26DEC27JACDAL-DALGPICKENS3-6,0.455,0.46,0.0176,0.4776,0.4694,-0.82,-1.72,7,False,0.0,1.44,False,False
+JACDAL,No · George Pickens: 6+ receptions,no,receptions,George Pickens,DAL,KXNFLREC-26DEC27JACDAL-DALGPICKENS3-6,0.545,0.55,0.0178,0.5678,0.5306,-3.72,-6.55,7,False,0.0,-1.44,False,False
+JACDAL,Parker Washington: 7+ receptions,yes,receptions,Parker Washington,JAC,KXNFLREC-26DEC27JACDAL-JACPWASHINGTON11-7,0.285,0.29,0.0147,0.3047,0.2984,-0.63,-2.08,7,False,0.143,1.34,False,False
+JACDAL,No · Parker Washington: 7+ receptions,no,receptions,Parker Washington,JAC,KXNFLREC-26DEC27JACDAL-JACPWASHINGTON11-7,0.715,0.72,0.0146,0.7346,0.7016,-3.3,-4.49,7,False,0.143,-1.34,False,False
+JACDAL,CeeDee Lamb: 4+ receptions,yes,receptions,CeeDee Lamb,DAL,KXNFLREC-26DEC27JACDAL-DALCLAMB88-4,0.9,0.91,0.006,0.916,0.8755,-4.05,-4.42,7,False,0.636,-2.45,False,False
+JACDAL,No · CeeDee Lamb: 4+ receptions,no,receptions,CeeDee Lamb,DAL,KXNFLREC-26DEC27JACDAL-DALCLAMB88-4,0.1,0.11,0.0069,0.1169,0.1245,0.76,6.47,7,False,0.636,2.45,False,False
+JACDAL,Brenton Strange: 3+ receptions,yes,receptions,Brenton Strange,JAC,KXNFLREC-26DEC27JACDAL-JACBSTRANGE85-3,0.555,0.56,0.0176,0.5776,0.5591,-1.85,-3.2,7,False,0.0,0.41,False,False
+JACDAL,No · Brenton Strange: 3+ receptions,no,receptions,Brenton Strange,JAC,KXNFLREC-26DEC27JACDAL-JACBSTRANGE85-3,0.445,0.45,0.0177,0.4677,0.4409,-2.69,-5.74,7,False,0.0,-0.41,False,False
+JACDAL,Brenton Strange: 4+ receptions,yes,receptions,Brenton Strange,JAC,KXNFLREC-26DEC27JACDAL-JACBSTRANGE85-4,0.33,0.34,0.0159,0.3559,0.4569,10.1,28.38,7,False,0.251,12.69,False,False
+JACDAL,No · Brenton Strange: 4+ receptions,no,receptions,Brenton Strange,JAC,KXNFLREC-26DEC27JACDAL-JACBSTRANGE85-4,0.67,0.68,0.0157,0.6957,0.5431,-15.26,-21.93,7,False,0.251,-12.69,False,False
+JACDAL,Brenton Strange: 5+ receptions,yes,receptions,Brenton Strange,JAC,KXNFLREC-26DEC27JACDAL-JACBSTRANGE85-5,0.175,0.19,0.011,0.201,0.307,10.6,52.74,7,False,0.452,13.2,False,False
+JACDAL,No · Brenton Strange: 5+ receptions,no,receptions,Brenton Strange,JAC,KXNFLREC-26DEC27JACDAL-JACBSTRANGE85-5,0.825,0.84,0.01,0.85,0.693,-15.7,-18.47,7,False,0.452,-13.2,False,False
+JACDAL,Josh Cameron: 2+ receptions,yes,receptions,Josh Cameron,JAC,KXNFLREC-26DEC27JACDAL-JACJCAMERON19-2,0.515,0.52,0.0179,0.5379,0.5063,-3.16,-5.88,6,False,0.0,-0.87,False,False
+JACDAL,No · Josh Cameron: 2+ receptions,no,receptions,Josh Cameron,JAC,KXNFLREC-26DEC27JACDAL-JACJCAMERON19-2,0.485,0.49,0.0175,0.5075,0.4937,-1.38,-2.71,6,False,0.0,0.87,False,False
+JACDAL,Brevyn Spann-Ford: 2+ receptions,yes,receptions,Brevyn Spann-Ford,DAL,KXNFLREC-26DEC27JACDAL-DALBSPANNFORD89-2,0.645,0.65,0.016,0.666,0.6089,-5.71,-8.57,7,False,0.336,-3.61,False,False
+JACDAL,No · Brevyn Spann-Ford: 2+ receptions,no,receptions,Brevyn Spann-Ford,DAL,KXNFLREC-26DEC27JACDAL-DALBSPANNFORD89-2,0.355,0.36,0.0163,0.3763,0.3911,1.48,3.93,7,False,0.336,3.61,False,False
+JACDAL,Brevyn Spann-Ford: 3+ receptions,yes,receptions,Brevyn Spann-Ford,DAL,KXNFLREC-26DEC27JACDAL-DALBSPANNFORD89-3,0.385,0.39,0.0168,0.4068,0.4084,0.16,0.39,6,False,0.0,2.34,False,False
+JACDAL,No · Brevyn Spann-Ford: 3+ receptions,no,receptions,Brevyn Spann-Ford,DAL,KXNFLREC-26DEC27JACDAL-DALBSPANNFORD89-3,0.615,0.62,0.0169,0.6369,0.5916,-4.52,-7.1,6,False,0.0,-2.34,False,False
+JACDAL,Brevyn Spann-Ford: 5+ receptions,yes,receptions,Brevyn Spann-Ford,DAL,KXNFLREC-26DEC27JACDAL-DALBSPANNFORD89-5,0.09,0.1,0.0063,0.1063,0.1103,0.4,3.75,6,False,0.452,2.03,False,False
+JACDAL,No · Brevyn Spann-Ford: 5+ receptions,no,receptions,Brevyn Spann-Ford,DAL,KXNFLREC-26DEC27JACDAL-DALBSPANNFORD89-5,0.91,0.92,0.006,0.926,0.8897,-3.63,-3.92,6,False,0.452,-2.03,False,False
+JACDAL,Ryan Flournoy: 4+ receptions,yes,receptions,Ryan Flournoy,DAL,KXNFLREC-26DEC27JACDAL-DALRFLOURNOY19-4,0.375,0.38,0.0165,0.3965,0.4698,7.32,18.47,7,False,0.251,9.48,False,False
+JACDAL,No · Ryan Flournoy: 4+ receptions,no,receptions,Ryan Flournoy,DAL,KXNFLREC-26DEC27JACDAL-DALRFLOURNOY19-4,0.625,0.63,0.0167,0.6467,0.5302,-11.65,-18.01,7,False,0.251,-9.48,False,False
+JACDAL,CeeDee Lamb: 7+ receptions,yes,receptions,CeeDee Lamb,DAL,KXNFLREC-26DEC27JACDAL-DALCLAMB88-7,0.575,0.58,0.0171,0.5971,0.5508,-4.63,-7.75,7,False,0.125,-2.42,False,False
+JACDAL,No · CeeDee Lamb: 7+ receptions,no,receptions,CeeDee Lamb,DAL,KXNFLREC-26DEC27JACDAL-DALCLAMB88-7,0.425,0.43,0.0174,0.4474,0.4492,0.18,0.41,7,False,0.125,2.42,False,False
+JACDAL,CeeDee Lamb: 9+ receptions,yes,receptions,CeeDee Lamb,DAL,KXNFLREC-26DEC27JACDAL-DALCLAMB88-9,0.305,0.32,0.0155,0.3355,0.3303,-0.51,-1.53,7,False,0.111,2.53,False,False
+JACDAL,No · CeeDee Lamb: 9+ receptions,no,receptions,CeeDee Lamb,DAL,KXNFLREC-26DEC27JACDAL-DALCLAMB88-9,0.695,0.71,0.015,0.725,0.6697,-5.53,-7.63,7,False,0.111,-2.53,False,False
+JACDAL,CeeDee Lamb: 11+ receptions,yes,receptions,CeeDee Lamb,DAL,KXNFLREC-26DEC27JACDAL-DALCLAMB88-11,0.125,0.14,0.0085,0.1485,0.1419,-0.65,-4.4,5,False,0.302,1.69,False,False
+JACDAL,No · CeeDee Lamb: 11+ receptions,no,receptions,CeeDee Lamb,DAL,KXNFLREC-26DEC27JACDAL-DALCLAMB88-11,0.875,0.89,0.0073,0.8973,0.8581,-3.92,-4.37,5,False,0.302,-1.69,False,False
+JACDAL,George Pickens: 7+ receptions,yes,receptions,George Pickens,DAL,KXNFLREC-26DEC27JACDAL-DALGPICKENS3-7,0.31,0.32,0.0155,0.3355,0.3306,-0.49,-1.47,7,False,0.143,2.06,False,False
+JACDAL,No · George Pickens: 7+ receptions,no,receptions,George Pickens,DAL,KXNFLREC-26DEC27JACDAL-DALGPICKENS3-7,0.69,0.7,0.015,0.715,0.6694,-4.56,-6.37,7,False,0.143,-2.06,False,False
+JACDAL,George Pickens: 9+ receptions,yes,receptions,George Pickens,DAL,KXNFLREC-26DEC27JACDAL-DALGPICKENS3-9,0.115,0.12,0.0075,0.1275,0.1487,2.13,16.67,7,False,0.379,3.37,False,False
+JACDAL,No · George Pickens: 9+ receptions,no,receptions,George Pickens,DAL,KXNFLREC-26DEC27JACDAL-DALGPICKENS3-9,0.885,0.89,0.0073,0.8973,0.8513,-4.6,-5.13,7,False,0.379,-3.37,False,False
+JACDAL,Javonte Williams: 3+ receptions,yes,receptions,Javonte Williams,DAL,KXNFLREC-26DEC27JACDAL-DALJWILLIAMS33-3,0.455,0.46,0.0176,0.4776,0.4539,-2.37,-4.97,7,False,0.0,-0.11,False,False
+JACDAL,No · Javonte Williams: 3+ receptions,no,receptions,Javonte Williams,DAL,KXNFLREC-26DEC27JACDAL-DALJWILLIAMS33-3,0.545,0.55,0.0178,0.5678,0.5461,-2.17,-3.82,7,False,0.0,0.11,False,False
+JACDAL,Javonte Williams: 5+ receptions,yes,receptions,Javonte Williams,DAL,KXNFLREC-26DEC27JACDAL-DALJWILLIAMS33-5,0.13,0.14,0.0085,0.1485,0.1407,-0.77,-5.19,7,False,0.452,1.07,False,False
+JACDAL,No · Javonte Williams: 5+ receptions,no,receptions,Javonte Williams,DAL,KXNFLREC-26DEC27JACDAL-DALJWILLIAMS33-5,0.87,0.88,0.0082,0.8882,0.8593,-2.89,-3.26,7,False,0.452,-1.07,False,False
+JACDAL,Jakobi Meyers: 2+ receptions,yes,receptions,Jakobi Meyers,JAC,KXNFLREC-26DEC27JACDAL-JACJMEYERS3-2,0.885,0.9,0.0064,0.9064,0.8482,-5.82,-6.42,7,False,0.588,-3.68,False,False
+JACDAL,No · Jakobi Meyers: 2+ receptions,no,receptions,Jakobi Meyers,JAC,KXNFLREC-26DEC27JACDAL-JACJMEYERS3-2,0.115,0.13,0.008,0.138,0.1518,1.38,9.99,7,False,0.588,3.68,False,False
+JACDAL,Brenton Strange: 2+ receptions,yes,receptions,Brenton Strange,JAC,KXNFLREC-26DEC27JACDAL-JACBSTRANGE85-2,0.765,0.77,0.0125,0.7825,0.8075,2.5,3.2,7,False,0.336,4.25,True,True
+JACDAL,No · Brenton Strange: 2+ receptions,no,receptions,Brenton Strange,JAC,KXNFLREC-26DEC27JACDAL-JACBSTRANGE85-2,0.235,0.24,0.0129,0.2529,0.1925,-6.04,-23.89,7,False,0.336,-4.25,False,False
+JACDAL,Parker Washington: 5+ receptions,yes,receptions,Parker Washington,JAC,KXNFLREC-26DEC27JACDAL-JACPWASHINGTON11-5,0.605,0.61,0.0169,0.6269,0.5967,-3.02,-4.82,7,False,0.167,-0.83,False,False
+JACDAL,No · Parker Washington: 5+ receptions,no,receptions,Parker Washington,JAC,KXNFLREC-26DEC27JACDAL-JACPWASHINGTON11-5,0.395,0.4,0.0168,0.4168,0.4033,-1.35,-3.23,7,False,0.167,0.83,False,False
+JACDAL,CeeDee Lamb: 5+ receptions,yes,receptions,CeeDee Lamb,DAL,KXNFLREC-26DEC27JACDAL-DALCLAMB88-5,0.81,0.82,0.0108,0.8308,0.7908,-4.01,-4.82,7,False,0.435,-1.92,False,False
+JACDAL,No · CeeDee Lamb: 5+ receptions,no,receptions,CeeDee Lamb,DAL,KXNFLREC-26DEC27JACDAL-DALCLAMB88-5,0.19,0.2,0.0112,0.2112,0.2092,-0.2,-0.93,7,False,0.435,1.92,False,False
+JACDAL,CeeDee Lamb: 6+ receptions,yes,receptions,CeeDee Lamb,DAL,KXNFLREC-26DEC27JACDAL-DALCLAMB88-6,0.695,0.71,0.015,0.725,0.6694,-5.56,-7.67,7,False,0.268,-2.56,False,False
+JACDAL,No · CeeDee Lamb: 6+ receptions,no,receptions,CeeDee Lamb,DAL,KXNFLREC-26DEC27JACDAL-DALCLAMB88-6,0.305,0.32,0.0155,0.3355,0.3306,-0.49,-1.45,7,False,0.268,2.56,False,False
+JACDAL,CeeDee Lamb: 8+ receptions,yes,receptions,CeeDee Lamb,DAL,KXNFLREC-26DEC27JACDAL-DALCLAMB88-8,0.435,0.44,0.0173,0.4573,0.455,-0.22,-0.49,7,False,0.0,2.0,False,False
+JACDAL,No · CeeDee Lamb: 8+ receptions,no,receptions,CeeDee Lamb,DAL,KXNFLREC-26DEC27JACDAL-DALCLAMB88-8,0.565,0.57,0.0176,0.5876,0.545,-4.27,-7.26,7,False,0.0,-2.0,False,False
+JACDAL,George Pickens: 3+ receptions,yes,receptions,George Pickens,DAL,KXNFLREC-26DEC27JACDAL-DALGPICKENS3-3,0.875,0.88,0.0082,0.8882,0.8623,-2.59,-2.91,7,False,0.619,-1.27,False,False
+JACDAL,No · George Pickens: 3+ receptions,no,receptions,George Pickens,DAL,KXNFLREC-26DEC27JACDAL-DALGPICKENS3-3,0.125,0.13,0.008,0.138,0.1377,-0.03,-0.23,7,False,0.619,1.27,False,False
+JACDAL,CeeDee Lamb: 10+ receptions,yes,receptions,CeeDee Lamb,DAL,KXNFLREC-26DEC27JACDAL-DALCLAMB88-10,0.195,0.21,0.0117,0.2217,0.2341,1.24,5.57,7,False,0.211,3.91,False,False
+JACDAL,No · CeeDee Lamb: 10+ receptions,no,receptions,CeeDee Lamb,DAL,KXNFLREC-26DEC27JACDAL-DALCLAMB88-10,0.805,0.82,0.0108,0.8308,0.7659,-6.49,-7.81,7,False,0.211,-3.91,False,False
+JACDAL,George Pickens: 8+ receptions,yes,receptions,George Pickens,DAL,KXNFLREC-26DEC27JACDAL-DALGPICKENS3-8,0.19,0.2,0.0112,0.2112,0.2266,1.54,7.31,7,False,0.268,3.66,False,False
+JACDAL,No · George Pickens: 8+ receptions,no,receptions,George Pickens,DAL,KXNFLREC-26DEC27JACDAL-DALGPICKENS3-8,0.81,0.82,0.0108,0.8308,0.7734,-5.75,-6.92,7,False,0.268,-3.66,False,False
+JACDAL,Brevyn Spann-Ford: 4+ receptions,yes,receptions,Brevyn Spann-Ford,DAL,KXNFLREC-26DEC27JACDAL-DALBSPANNFORD89-4,0.205,0.21,0.0117,0.2217,0.2245,0.28,1.25,6,False,0.251,1.95,False,False
+JACDAL,No · Brevyn Spann-Ford: 4+ receptions,no,receptions,Brevyn Spann-Ford,DAL,KXNFLREC-26DEC27JACDAL-DALBSPANNFORD89-4,0.795,0.8,0.0117,0.8117,0.7755,-3.61,-4.45,6,False,0.251,-1.95,False,False
+JACDAL,Parker Washington: 8+ receptions,yes,receptions,Parker Washington,JAC,KXNFLREC-26DEC27JACDAL-JACPWASHINGTON11-8,0.185,0.19,0.011,0.201,0.1856,-1.54,-7.66,7,False,0.268,0.06,False,False
+JACDAL,No · Parker Washington: 8+ receptions,no,receptions,Parker Washington,JAC,KXNFLREC-26DEC27JACDAL-JACPWASHINGTON11-8,0.815,0.82,0.0108,0.8308,0.8144,-1.64,-1.97,7,False,0.268,-0.06,False,False
+JACDAL,Parker Washington: 9+ receptions,yes,receptions,Parker Washington,JAC,KXNFLREC-26DEC27JACDAL-JACPWASHINGTON11-9,0.115,0.12,0.0075,0.1275,0.1177,-0.98,-7.65,7,False,0.379,0.27,False,False
+JACDAL,No · Parker Washington: 9+ receptions,no,receptions,Parker Washington,JAC,KXNFLREC-26DEC27JACDAL-JACPWASHINGTON11-9,0.885,0.89,0.0073,0.8973,0.8823,-1.5,-1.67,7,False,0.379,-0.27,False,False
+JACDAL,CeeDee Lamb: 12+ receptions,yes,receptions,CeeDee Lamb,DAL,KXNFLREC-26DEC27JACDAL-DALCLAMB88-12,0.065,0.09,0.0058,0.0958,0.0936,-0.22,-2.31,5,False,0.386,2.86,False,False
+JACDAL,No · CeeDee Lamb: 12+ receptions,no,receptions,CeeDee Lamb,DAL,KXNFLREC-26DEC27JACDAL-DALCLAMB88-12,0.935,0.96,0.003,0.963,0.9064,-5.66,-5.87,5,False,0.386,-2.86,False,False
+JACDAL,Bhayshul Tuten: 2+ receptions,yes,receptions,Bhayshul Tuten,JAC,KXNFLREC-26DEC27JACDAL-JACBTUTEN33-2,0.575,0.58,0.0171,0.5971,0.5772,-1.98,-3.32,7,False,0.0,0.22,False,False
+JACDAL,No · Bhayshul Tuten: 2+ receptions,no,receptions,Bhayshul Tuten,JAC,KXNFLREC-26DEC27JACDAL-JACBTUTEN33-2,0.425,0.43,0.0174,0.4474,0.4228,-2.46,-5.51,7,False,0.0,-0.22,False,False
+JACDAL,CeeDee Lamb: 130+ receiving yards,yes,rec_yds,CeeDee Lamb,DAL,KXNFLRECYDS-26DEC27JACDAL-DALCLAMB88-130,0.22,0.23,0.0126,0.2426,0.2067,-3.59,-14.8,8,False,0.377,-1.33,False,False
+JACDAL,No · CeeDee Lamb: 130+ receiving yards,no,rec_yds,CeeDee Lamb,DAL,KXNFLRECYDS-26DEC27JACDAL-DALCLAMB88-130,0.78,0.79,0.0117,0.8017,0.7933,-0.83,-1.04,8,False,0.377,1.33,False,True
+JACDAL,CeeDee Lamb: 80+ receiving yards,yes,rec_yds,CeeDee Lamb,DAL,KXNFLRECYDS-26DEC27JACDAL-DALCLAMB88-80,0.575,0.58,0.0171,0.5971,0.5832,-1.39,-2.32,8,False,0.106,0.82,False,False
+JACDAL,No · CeeDee Lamb: 80+ receiving yards,no,rec_yds,CeeDee Lamb,DAL,KXNFLRECYDS-26DEC27JACDAL-DALCLAMB88-80,0.425,0.43,0.0174,0.4474,0.4168,-3.06,-6.83,8,False,0.106,-0.82,False,False
+JACDAL,Jakobi Meyers: 100+ receiving yards,yes,rec_yds,Jakobi Meyers,JAC,KXNFLRECYDS-26DEC27JACDAL-JACJMEYERS3-100,0.085,0.09,0.0058,0.0958,0.0839,-1.19,-12.43,8,False,0.729,-0.11,False,False
+JACDAL,No · Jakobi Meyers: 100+ receiving yards,no,rec_yds,Jakobi Meyers,JAC,KXNFLRECYDS-26DEC27JACDAL-JACJMEYERS3-100,0.915,0.92,0.006,0.926,0.9161,-0.99,-1.07,8,False,0.729,0.11,False,True
+JACDAL,Parker Washington: 30+ receiving yards,yes,rec_yds,Parker Washington,JAC,KXNFLRECYDS-26DEC27JACDAL-JACPWASHINGTON11-30,0.87,0.88,0.0082,0.8882,0.8975,0.94,1.05,8,False,0.971,2.75,False,True
+JACDAL,No · Parker Washington: 30+ receiving yards,no,rec_yds,Parker Washington,JAC,KXNFLRECYDS-26DEC27JACDAL-JACPWASHINGTON11-30,0.13,0.14,0.0085,0.1485,0.1025,-4.6,-30.99,8,False,0.971,-2.75,False,False
+JACDAL,Parker Washington: 25+ receiving yards,yes,rec_yds,Parker Washington,JAC,KXNFLRECYDS-26DEC27JACDAL-JACPWASHINGTON11-25,0.885,0.89,0.0073,0.8973,0.9295,3.22,3.59,8,False,1.15,4.45,False,True
+JACDAL,No · Parker Washington: 25+ receiving yards,no,rec_yds,Parker Washington,JAC,KXNFLRECYDS-26DEC27JACDAL-JACPWASHINGTON11-25,0.115,0.12,0.0075,0.1275,0.0705,-5.7,-44.7,8,False,1.15,-4.45,False,False
+JACDAL,Parker Washington: 160+ receiving yards,yes,rec_yds,Parker Washington,JAC,KXNFLRECYDS-26DEC27JACDAL-JACPWASHINGTON11-160,0.09,0.1,0.0063,0.1063,0.0641,-4.22,-39.73,8,False,0.69,-2.59,False,False
+JACDAL,No · Parker Washington: 160+ receiving yards,no,rec_yds,Parker Washington,JAC,KXNFLRECYDS-26DEC27JACDAL-JACPWASHINGTON11-160,0.91,0.92,0.006,0.926,0.9359,0.99,1.07,8,False,0.69,2.59,False,True
+JACDAL,CeeDee Lamb: 140+ receiving yards,yes,rec_yds,CeeDee Lamb,DAL,KXNFLRECYDS-26DEC27JACDAL-DALCLAMB88-140,0.17,0.18,0.0104,0.1904,0.1489,-4.14,-21.77,8,False,0.451,-2.11,False,False
+JACDAL,No · CeeDee Lamb: 140+ receiving yards,no,rec_yds,CeeDee Lamb,DAL,KXNFLRECYDS-26DEC27JACDAL-DALCLAMB88-140,0.83,0.84,0.01,0.85,0.8511,0.11,0.13,8,False,0.451,2.11,False,True
+JACDAL,CeeDee Lamb: 50+ receiving yards,yes,rec_yds,CeeDee Lamb,DAL,KXNFLRECYDS-26DEC27JACDAL-DALCLAMB88-50,0.825,0.83,0.01,0.84,0.8256,-1.44,-1.72,8,False,0.572,0.06,False,True
+JACDAL,No · CeeDee Lamb: 50+ receiving yards,no,rec_yds,CeeDee Lamb,DAL,KXNFLRECYDS-26DEC27JACDAL-DALCLAMB88-50,0.175,0.18,0.0104,0.1904,0.1744,-1.59,-8.37,8,False,0.572,-0.06,False,False
+JACDAL,Bhayshul Tuten: 10+ receiving yards,yes,rec_yds,Bhayshul Tuten,JAC,KXNFLRECYDS-26DEC27JACDAL-JACBTUTEN33-10,0.6,0.61,0.0169,0.6269,0.5465,-8.04,-12.82,8,False,0.323,-5.35,False,False
+JACDAL,No · Bhayshul Tuten: 10+ receiving yards,no,rec_yds,Bhayshul Tuten,JAC,KXNFLRECYDS-26DEC27JACDAL-JACBTUTEN33-10,0.4,0.41,0.0171,0.4271,0.4535,2.64,6.19,8,False,0.323,5.35,False,False
+JACDAL,Jakobi Meyers: 40+ receiving yards,yes,rec_yds,Jakobi Meyers,JAC,KXNFLRECYDS-26DEC27JACDAL-JACJMEYERS3-40,0.59,0.6,0.0169,0.6169,0.6133,-0.36,-0.58,8,False,0.18,2.33,False,False
+JACDAL,No · Jakobi Meyers: 40+ receiving yards,no,rec_yds,Jakobi Meyers,JAC,KXNFLRECYDS-26DEC27JACDAL-JACJMEYERS3-40,0.41,0.42,0.0174,0.4374,0.3867,-5.07,-11.59,8,False,0.18,-2.33,False,False
+JACDAL,Brian Thomas Jr.: 25+ receiving yards,yes,rec_yds,Brian Thomas Jr.,JAC,KXNFLRECYDS-26DEC27JACDAL-JACBTHOMAS7-25,0.325,0.34,0.0159,0.3559,0.422,6.61,18.58,8,False,0.498,9.7,False,False
+JACDAL,No · Brian Thomas Jr.: 25+ receiving yards,no,rec_yds,Brian Thomas Jr.,JAC,KXNFLRECYDS-26DEC27JACDAL-JACBTHOMAS7-25,0.675,0.69,0.015,0.705,0.578,-12.7,-18.01,8,False,0.498,-9.7,False,False
+JACDAL,Parker Washington: 120+ receiving yards,yes,rec_yds,Parker Washington,JAC,KXNFLRECYDS-26DEC27JACDAL-JACPWASHINGTON11-120,0.23,0.24,0.0129,0.2529,0.2057,-4.73,-18.68,8,False,0.403,-2.43,False,False
+JACDAL,No · Parker Washington: 120+ receiving yards,no,rec_yds,Parker Washington,JAC,KXNFLRECYDS-26DEC27JACDAL-JACPWASHINGTON11-120,0.77,0.78,0.0125,0.7925,0.7943,0.18,0.23,8,False,0.403,2.43,False,True
+JACDAL,Ryan Flournoy: 15+ receiving yards,yes,rec_yds,Ryan Flournoy,DAL,KXNFLRECYDS-26DEC27JACDAL-DALRFLOURNOY19-15,0.735,0.75,0.0138,0.7638,0.7032,-6.07,-7.94,8,False,0.677,-3.18,False,False
+JACDAL,No · Ryan Flournoy: 15+ receiving yards,no,rec_yds,Ryan Flournoy,DAL,KXNFLRECYDS-26DEC27JACDAL-DALRFLOURNOY19-15,0.265,0.28,0.0143,0.2943,0.2968,0.25,0.86,8,False,0.677,3.18,False,False
+JACDAL,Brenton Strange: 25+ receiving yards,yes,rec_yds,Brenton Strange,JAC,KXNFLRECYDS-26DEC27JACDAL-JACBSTRANGE85-25,0.58,0.59,0.0175,0.6075,0.5873,-2.02,-3.33,8,False,0.179,0.73,False,False
+JACDAL,No · Brenton Strange: 25+ receiving yards,no,rec_yds,Brenton Strange,JAC,KXNFLRECYDS-26DEC27JACDAL-JACBSTRANGE85-25,0.42,0.43,0.0174,0.4474,0.4127,-3.47,-7.75,8,False,0.179,-0.73,False,False
+JACDAL,CeeDee Lamb: 40+ receiving yards,yes,rec_yds,CeeDee Lamb,DAL,KXNFLRECYDS-26DEC27JACDAL-DALCLAMB88-40,0.88,0.89,0.0073,0.8973,0.8747,-2.26,-2.52,8,False,0.793,-0.53,False,False
+JACDAL,No · CeeDee Lamb: 40+ receiving yards,no,rec_yds,CeeDee Lamb,DAL,KXNFLRECYDS-26DEC27JACDAL-DALCLAMB88-40,0.12,0.13,0.008,0.138,0.1253,-1.27,-9.22,8,False,0.793,0.53,False,False
+JACDAL,Brenton Strange: 50+ receiving yards,yes,rec_yds,Brenton Strange,JAC,KXNFLRECYDS-26DEC27JACDAL-JACBSTRANGE85-50,0.245,0.25,0.0133,0.2632,0.2574,-0.59,-2.23,8,False,0.504,1.24,False,False
+JACDAL,No · Brenton Strange: 50+ receiving yards,no,rec_yds,Brenton Strange,JAC,KXNFLRECYDS-26DEC27JACDAL-JACBSTRANGE85-50,0.755,0.76,0.0131,0.7731,0.7426,-3.05,-3.94,8,False,0.504,-1.24,False,False
+JACDAL,CeeDee Lamb: 60+ receiving yards,yes,rec_yds,CeeDee Lamb,DAL,KXNFLRECYDS-26DEC27JACDAL-DALCLAMB88-60,0.735,0.74,0.0138,0.7538,0.7547,0.08,0.11,8,False,0.392,1.97,False,True
+JACDAL,No · CeeDee Lamb: 60+ receiving yards,no,rec_yds,CeeDee Lamb,DAL,KXNFLRECYDS-26DEC27JACDAL-DALCLAMB88-60,0.265,0.27,0.0141,0.2841,0.2453,-3.87,-13.64,8,False,0.392,-1.97,False,False
+JACDAL,Brenton Strange: 70+ receiving yards,yes,rec_yds,Brenton Strange,JAC,KXNFLRECYDS-26DEC27JACDAL-JACBSTRANGE85-70,0.105,0.11,0.0069,0.1169,0.1172,0.03,0.24,8,False,0.838,1.22,False,False
+JACDAL,No · Brenton Strange: 70+ receiving yards,no,rec_yds,Brenton Strange,JAC,KXNFLRECYDS-26DEC27JACDAL-JACBSTRANGE85-70,0.895,0.9,0.0064,0.9064,0.8828,-2.35,-2.6,8,False,0.838,-1.22,False,False
+JACDAL,Parker Washington: 50+ receiving yards,yes,rec_yds,Parker Washington,JAC,KXNFLRECYDS-26DEC27JACDAL-JACPWASHINGTON11-50,0.74,0.75,0.0138,0.7638,0.7696,0.58,0.76,8,False,0.466,2.96,False,True
+JACDAL,No · Parker Washington: 50+ receiving yards,no,rec_yds,Parker Washington,JAC,KXNFLRECYDS-26DEC27JACDAL-JACPWASHINGTON11-50,0.26,0.27,0.0141,0.2841,0.2304,-5.37,-18.9,8,False,0.466,-2.96,False,False
+JACDAL,Jakobi Meyers: 20+ receiving yards,yes,rec_yds,Jakobi Meyers,JAC,KXNFLRECYDS-26DEC27JACDAL-JACJMEYERS3-20,0.805,0.82,0.0108,0.8308,0.8561,2.52,3.04,8,False,0.861,5.11,False,True
+JACDAL,No · Jakobi Meyers: 20+ receiving yards,no,rec_yds,Jakobi Meyers,JAC,KXNFLRECYDS-26DEC27JACDAL-JACJMEYERS3-20,0.195,0.21,0.0117,0.2217,0.1439,-7.78,-35.07,8,False,0.861,-5.11,False,False
+JACDAL,CeeDee Lamb: 100+ receiving yards,yes,rec_yds,CeeDee Lamb,DAL,KXNFLRECYDS-26DEC27JACDAL-DALCLAMB88-100,0.41,0.42,0.0174,0.4374,0.3998,-3.76,-8.6,8,False,0.116,-1.02,False,False
+JACDAL,No · CeeDee Lamb: 100+ receiving yards,no,rec_yds,CeeDee Lamb,DAL,KXNFLRECYDS-26DEC27JACDAL-DALCLAMB88-100,0.59,0.6,0.0169,0.6169,0.6002,-1.67,-2.7,8,False,0.116,1.02,False,False
+JACDAL,Jakobi Meyers: 30+ receiving yards,yes,rec_yds,Jakobi Meyers,JAC,KXNFLRECYDS-26DEC27JACDAL-JACJMEYERS3-30,0.705,0.71,0.015,0.725,0.7411,1.61,2.22,8,False,0.464,3.61,False,True
+JACDAL,No · Jakobi Meyers: 30+ receiving yards,no,rec_yds,Jakobi Meyers,JAC,KXNFLRECYDS-26DEC27JACDAL-JACJMEYERS3-30,0.295,0.3,0.0148,0.3148,0.2589,-5.59,-17.76,8,False,0.464,-3.61,False,False
+JACDAL,CeeDee Lamb: 110+ receiving yards,yes,rec_yds,CeeDee Lamb,DAL,KXNFLRECYDS-26DEC27JACDAL-DALCLAMB88-110,0.315,0.32,0.0155,0.3355,0.3322,-0.32,-0.97,8,False,0.211,1.72,False,False
+JACDAL,No · CeeDee Lamb: 110+ receiving yards,no,rec_yds,CeeDee Lamb,DAL,KXNFLRECYDS-26DEC27JACDAL-DALCLAMB88-110,0.685,0.69,0.015,0.705,0.6678,-3.72,-5.28,8,False,0.211,-1.72,False,False
+JACDAL,Jakobi Meyers: 60+ receiving yards,yes,rec_yds,Jakobi Meyers,JAC,KXNFLRECYDS-26DEC27JACDAL-JACJMEYERS3-60,0.365,0.37,0.0167,0.3867,0.3704,-1.62,-4.2,8,False,0.221,0.54,False,False
+JACDAL,No · Jakobi Meyers: 60+ receiving yards,no,rec_yds,Jakobi Meyers,JAC,KXNFLRECYDS-26DEC27JACDAL-JACJMEYERS3-60,0.635,0.64,0.0167,0.6567,0.6296,-2.71,-4.13,8,False,0.221,-0.54,False,False
+JACDAL,Jakobi Meyers: 80+ receiving yards,yes,rec_yds,Jakobi Meyers,JAC,KXNFLRECYDS-26DEC27JACDAL-JACJMEYERS3-80,0.19,0.2,0.0112,0.2112,0.1923,-1.89,-8.94,8,False,0.507,0.23,False,False
+JACDAL,No · Jakobi Meyers: 80+ receiving yards,no,rec_yds,Jakobi Meyers,JAC,KXNFLRECYDS-26DEC27JACDAL-JACJMEYERS3-80,0.81,0.82,0.0108,0.8308,0.8077,-2.31,-2.79,8,False,0.507,-0.23,False,False
+JACDAL,Parker Washington: 170+ receiving yards,yes,rec_yds,Parker Washington,JAC,KXNFLRECYDS-26DEC27JACDAL-JACPWASHINGTON11-170,0.04,0.07,0.0046,0.0746,0.0443,-3.03,-40.66,8,False,0.75,0.43,False,False
+JACDAL,No · Parker Washington: 170+ receiving yards,no,rec_yds,Parker Washington,JAC,KXNFLRECYDS-26DEC27JACDAL-JACPWASHINGTON11-170,0.96,0.99,0.001,0.991,0.9557,-3.53,-3.56,8,False,0.75,-0.43,False,False
+JACDAL,Bhayshul Tuten: 20+ receiving yards,yes,rec_yds,Bhayshul Tuten,JAC,KXNFLRECYDS-26DEC27JACDAL-JACBTUTEN33-20,0.36,0.37,0.0167,0.3867,0.4373,5.07,13.1,8,False,0.346,7.73,False,False
+JACDAL,No · Bhayshul Tuten: 20+ receiving yards,no,rec_yds,Bhayshul Tuten,JAC,KXNFLRECYDS-26DEC27JACDAL-JACBTUTEN33-20,0.64,0.65,0.016,0.666,0.5627,-10.33,-15.51,8,False,0.346,-7.73,False,False
+JACDAL,Jakobi Meyers: 120+ receiving yards,yes,rec_yds,Jakobi Meyers,JAC,KXNFLRECYDS-26DEC27JACDAL-JACJMEYERS3-120,0.05,0.06,0.004,0.064,0.0225,-4.14,-64.76,3,False,0.91,-2.75,False,False
+JACDAL,No · Jakobi Meyers: 120+ receiving yards,no,rec_yds,Jakobi Meyers,JAC,KXNFLRECYDS-26DEC27JACDAL-JACJMEYERS3-120,0.95,0.96,0.003,0.963,0.9775,1.45,1.5,3,False,0.91,2.75,False,True
+JACDAL,George Pickens: 80+ receiving yards,yes,rec_yds,George Pickens,DAL,KXNFLRECYDS-26DEC27JACDAL-DALGPICKENS3-80,0.44,0.45,0.0177,0.4677,0.4443,-2.34,-5.0,8,False,0.091,0.43,False,False
+JACDAL,No · George Pickens: 80+ receiving yards,no,rec_yds,George Pickens,DAL,KXNFLRECYDS-26DEC27JACDAL-DALGPICKENS3-80,0.56,0.57,0.0176,0.5876,0.5557,-3.2,-5.44,8,False,0.091,-0.43,False,False
+JACDAL,George Pickens: 50+ receiving yards,yes,rec_yds,George Pickens,DAL,KXNFLRECYDS-26DEC27JACDAL-DALGPICKENS3-50,0.705,0.71,0.015,0.725,0.7279,0.29,0.41,8,False,0.375,2.29,False,True
+JACDAL,No · George Pickens: 50+ receiving yards,no,rec_yds,George Pickens,DAL,KXNFLRECYDS-26DEC27JACDAL-DALGPICKENS3-50,0.295,0.3,0.0148,0.3148,0.2721,-4.28,-13.59,8,False,0.375,-2.29,False,False
+JACDAL,George Pickens: 100+ receiving yards,yes,rec_yds,George Pickens,DAL,KXNFLRECYDS-26DEC27JACDAL-DALGPICKENS3-100,0.28,0.29,0.0147,0.3047,0.2919,-1.28,-4.21,8,False,0.313,1.19,False,False
+JACDAL,No · George Pickens: 100+ receiving yards,no,rec_yds,George Pickens,DAL,KXNFLRECYDS-26DEC27JACDAL-DALGPICKENS3-100,0.72,0.73,0.0138,0.7438,0.7081,-3.57,-4.8,8,False,0.313,-1.19,False,False
+JACDAL,George Pickens: 160+ receiving yards,yes,rec_yds,George Pickens,DAL,KXNFLRECYDS-26DEC27JACDAL-DALGPICKENS3-160,0.055,0.07,0.0046,0.0746,0.0481,-2.65,-35.47,8,False,0.781,-0.69,False,False
+JACDAL,No · George Pickens: 160+ receiving yards,no,rec_yds,George Pickens,DAL,KXNFLRECYDS-26DEC27JACDAL-DALGPICKENS3-160,0.945,0.96,0.003,0.963,0.9519,-1.11,-1.16,8,False,0.781,0.69,False,True
+JACDAL,George Pickens: 170+ receiving yards,yes,rec_yds,George Pickens,DAL,KXNFLRECYDS-26DEC27JACDAL-DALGPICKENS3-170,0.045,0.06,0.004,0.064,0.0329,-3.11,-48.63,8,False,0.841,-1.21,False,False
+JACDAL,No · George Pickens: 170+ receiving yards,no,rec_yds,George Pickens,DAL,KXNFLRECYDS-26DEC27JACDAL-DALGPICKENS3-170,0.955,0.97,0.003,0.973,0.9671,-0.59,-0.6,8,False,0.841,1.21,False,True
+JACDAL,Javonte Williams: 15+ receiving yards,yes,rec_yds,Javonte Williams,DAL,KXNFLRECYDS-26DEC27JACDAL-DALJWILLIAMS33-15,0.46,0.47,0.0176,0.4876,0.4893,0.17,0.34,8,False,0.138,2.93,False,False
+JACDAL,No · Javonte Williams: 15+ receiving yards,no,rec_yds,Javonte Williams,DAL,KXNFLRECYDS-26DEC27JACDAL-DALJWILLIAMS33-15,0.54,0.55,0.0178,0.5678,0.5107,-5.71,-10.05,8,False,0.138,-2.93,False,False
+JACDAL,Javonte Williams: 20+ receiving yards,yes,rec_yds,Javonte Williams,DAL,KXNFLRECYDS-26DEC27JACDAL-DALJWILLIAMS33-20,0.335,0.34,0.0159,0.3559,0.437,8.12,22.81,8,False,0.418,10.2,False,False
+JACDAL,No · Javonte Williams: 20+ receiving yards,no,rec_yds,Javonte Williams,DAL,KXNFLRECYDS-26DEC27JACDAL-DALJWILLIAMS33-20,0.665,0.67,0.0157,0.6857,0.563,-12.28,-17.9,8,False,0.418,-10.2,False,False
+JACDAL,Josh Cameron: 20+ receiving yards,yes,rec_yds,Josh Cameron,JAC,KXNFLRECYDS-26DEC27JACDAL-JACJCAMERON19-20,0.435,0.44,0.0173,0.4573,0.4397,-1.75,-3.83,8,False,0.158,0.47,False,False
+JACDAL,No · Josh Cameron: 20+ receiving yards,no,rec_yds,Josh Cameron,JAC,KXNFLRECYDS-26DEC27JACDAL-JACJCAMERON19-20,0.565,0.57,0.0176,0.5876,0.5603,-2.74,-4.66,8,False,0.158,-0.47,False,False
+JACDAL,Jakobi Meyers: 50+ receiving yards,yes,rec_yds,Jakobi Meyers,JAC,KXNFLRECYDS-26DEC27JACDAL-JACJMEYERS3-50,0.465,0.47,0.0176,0.4876,0.4838,-0.39,-0.79,8,False,0.04,1.88,False,False
+JACDAL,No · Jakobi Meyers: 50+ receiving yards,no,rec_yds,Jakobi Meyers,JAC,KXNFLRECYDS-26DEC27JACDAL-JACJMEYERS3-50,0.535,0.54,0.0178,0.5578,0.5162,-4.15,-7.45,8,False,0.04,-1.88,False,False
+JACDAL,Brenton Strange: 10+ receiving yards,yes,rec_yds,Brenton Strange,JAC,KXNFLRECYDS-26DEC27JACDAL-JACBSTRANGE85-10,0.815,0.82,0.0108,0.8308,0.8282,-0.26,-0.32,8,False,1.066,1.32,False,True
+JACDAL,No · Brenton Strange: 10+ receiving yards,no,rec_yds,Brenton Strange,JAC,KXNFLRECYDS-26DEC27JACDAL-JACBSTRANGE85-10,0.185,0.19,0.011,0.201,0.1718,-2.92,-14.51,8,False,1.066,-1.32,False,False
+JACDAL,Brenton Strange: 15+ receiving yards,yes,rec_yds,Brenton Strange,JAC,KXNFLRECYDS-26DEC27JACDAL-JACBSTRANGE85-15,0.73,0.74,0.0138,0.7538,0.745,-0.89,-1.18,8,False,0.677,1.5,False,True
+JACDAL,No · Brenton Strange: 15+ receiving yards,no,rec_yds,Brenton Strange,JAC,KXNFLRECYDS-26DEC27JACDAL-JACBSTRANGE85-15,0.27,0.28,0.0143,0.2943,0.255,-3.92,-13.33,8,False,0.677,-1.5,False,False
+JACDAL,Brenton Strange: 40+ receiving yards,yes,rec_yds,Brenton Strange,JAC,KXNFLRECYDS-26DEC27JACDAL-JACBSTRANGE85-40,0.365,0.37,0.0167,0.3867,0.3713,-1.53,-3.97,8,False,0.284,0.63,False,False
+JACDAL,No · Brenton Strange: 40+ receiving yards,no,rec_yds,Brenton Strange,JAC,KXNFLRECYDS-26DEC27JACDAL-JACBSTRANGE85-40,0.635,0.64,0.0167,0.6567,0.6287,-2.8,-4.26,8,False,0.284,-0.63,False,False
+JACDAL,Brenton Strange: 60+ receiving yards,yes,rec_yds,Brenton Strange,JAC,KXNFLRECYDS-26DEC27JACDAL-JACBSTRANGE85-60,0.165,0.17,0.01,0.18,0.1821,0.21,1.19,8,False,0.685,1.71,False,False
+JACDAL,No · Brenton Strange: 60+ receiving yards,no,rec_yds,Brenton Strange,JAC,KXNFLRECYDS-26DEC27JACDAL-JACBSTRANGE85-60,0.835,0.84,0.01,0.85,0.8179,-3.21,-3.78,8,False,0.685,-1.71,False,False
+JACDAL,Brian Thomas Jr.: 10+ receiving yards,yes,rec_yds,Brian Thomas Jr.,JAC,KXNFLRECYDS-26DEC27JACDAL-JACBTHOMAS7-10,0.585,0.59,0.0175,0.6075,0.5805,-2.7,-4.45,8,False,0.389,-0.45,False,False
+JACDAL,No · Brian Thomas Jr.: 10+ receiving yards,no,rec_yds,Brian Thomas Jr.,JAC,KXNFLRECYDS-26DEC27JACDAL-JACBTHOMAS7-10,0.415,0.42,0.0174,0.4374,0.4195,-1.78,-4.08,8,False,0.389,0.45,False,False
+JACDAL,Brian Thomas Jr.: 30+ receiving yards,yes,rec_yds,Brian Thomas Jr.,JAC,KXNFLRECYDS-26DEC27JACDAL-JACBTHOMAS7-30,0.28,0.29,0.0147,0.3047,0.3744,6.97,22.88,8,False,0.677,9.44,False,False
+JACDAL,No · Brian Thomas Jr.: 30+ receiving yards,no,rec_yds,Brian Thomas Jr.,JAC,KXNFLRECYDS-26DEC27JACDAL-JACBTHOMAS7-30,0.72,0.73,0.0138,0.7438,0.6256,-11.83,-15.9,8,False,0.677,-9.44,False,False
+JACDAL,Bhayshul Tuten: 30+ receiving yards,yes,rec_yds,Bhayshul Tuten,JAC,KXNFLRECYDS-26DEC27JACDAL-JACBTUTEN33-30,0.215,0.22,0.0122,0.2322,0.3317,9.95,42.85,8,False,0.744,11.67,False,False
+JACDAL,No · Bhayshul Tuten: 30+ receiving yards,no,rec_yds,Bhayshul Tuten,JAC,KXNFLRECYDS-26DEC27JACDAL-JACBTUTEN33-30,0.785,0.79,0.0117,0.8017,0.6683,-13.34,-16.64,8,False,0.744,-11.67,False,False
+JACDAL,Parker Washington: 60+ receiving yards,yes,rec_yds,Parker Washington,JAC,KXNFLRECYDS-26DEC27JACDAL-JACPWASHINGTON11-60,0.675,0.68,0.0157,0.6957,0.6889,-0.68,-0.98,8,False,0.286,1.39,False,True
+JACDAL,No · Parker Washington: 60+ receiving yards,no,rec_yds,Parker Washington,JAC,KXNFLRECYDS-26DEC27JACDAL-JACPWASHINGTON11-60,0.325,0.33,0.0157,0.3457,0.3111,-3.45,-9.99,8,False,0.286,-1.39,False,False
+JACDAL,Parker Washington: 70+ receiving yards,yes,rec_yds,Parker Washington,JAC,KXNFLRECYDS-26DEC27JACDAL-JACPWASHINGTON11-70,0.585,0.59,0.0175,0.6075,0.5976,-0.99,-1.63,8,False,0.133,1.26,False,False
+JACDAL,No · Parker Washington: 70+ receiving yards,no,rec_yds,Parker Washington,JAC,KXNFLRECYDS-26DEC27JACDAL-JACPWASHINGTON11-70,0.415,0.42,0.0174,0.4374,0.4024,-3.5,-8.0,8,False,0.133,-1.26,False,False
+JACDAL,Ryan Flournoy: 25+ receiving yards,yes,rec_yds,Ryan Flournoy,DAL,KXNFLRECYDS-26DEC27JACDAL-DALRFLOURNOY19-25,0.575,0.59,0.0175,0.6075,0.5647,-4.28,-7.04,8,False,0.179,-1.03,False,False
+JACDAL,No · Ryan Flournoy: 25+ receiving yards,no,rec_yds,Ryan Flournoy,DAL,KXNFLRECYDS-26DEC27JACDAL-DALRFLOURNOY19-25,0.425,0.44,0.0173,0.4573,0.4353,-2.2,-4.81,8,False,0.179,1.03,False,False
+JACDAL,Ryan Flournoy: 60+ receiving yards,yes,rec_yds,Ryan Flournoy,DAL,KXNFLRECYDS-26DEC27JACDAL-DALRFLOURNOY19-60,0.185,0.19,0.011,0.201,0.2314,3.04,15.12,8,False,0.685,4.64,False,False
+JACDAL,No · Ryan Flournoy: 60+ receiving yards,no,rec_yds,Ryan Flournoy,DAL,KXNFLRECYDS-26DEC27JACDAL-DALRFLOURNOY19-60,0.815,0.82,0.0108,0.8308,0.7686,-6.22,-7.49,8,False,0.685,-4.64,False,False
+JACDAL,CeeDee Lamb: 160+ receiving yards,yes,rec_yds,CeeDee Lamb,DAL,KXNFLRECYDS-26DEC27JACDAL-DALCLAMB88-160,0.095,0.11,0.0069,0.1169,0.0893,-2.76,-23.59,8,False,0.584,-0.57,False,False
+JACDAL,No · CeeDee Lamb: 160+ receiving yards,no,rec_yds,CeeDee Lamb,DAL,KXNFLRECYDS-26DEC27JACDAL-DALCLAMB88-160,0.905,0.92,0.006,0.926,0.9107,-1.53,-1.65,8,False,0.584,0.57,False,True
+JACDAL,Ryan Flournoy: 10+ receiving yards,yes,rec_yds,Ryan Flournoy,DAL,KXNFLRECYDS-26DEC27JACDAL-DALRFLOURNOY19-10,0.81,0.82,0.0108,0.8308,0.7726,-5.82,-7.01,8,False,1.066,-3.74,False,False
+JACDAL,No · Ryan Flournoy: 10+ receiving yards,no,rec_yds,Ryan Flournoy,DAL,KXNFLRECYDS-26DEC27JACDAL-DALRFLOURNOY19-10,0.19,0.2,0.0112,0.2112,0.2274,1.62,7.67,8,False,1.066,3.74,False,False
+JACDAL,Ryan Flournoy: 20+ receiving yards,yes,rec_yds,Ryan Flournoy,DAL,KXNFLRECYDS-26DEC27JACDAL-DALRFLOURNOY19-20,0.645,0.66,0.016,0.676,0.6279,-4.81,-7.12,8,False,0.397,-1.71,False,False
+JACDAL,No · Ryan Flournoy: 20+ receiving yards,no,rec_yds,Ryan Flournoy,DAL,KXNFLRECYDS-26DEC27JACDAL-DALRFLOURNOY19-20,0.355,0.37,0.0167,0.3867,0.3721,-1.45,-3.76,8,False,0.397,1.71,False,False
+JACDAL,Ryan Flournoy: 30+ receiving yards,yes,rec_yds,Ryan Flournoy,DAL,KXNFLRECYDS-26DEC27JACDAL-DALRFLOURNOY19-30,0.51,0.52,0.0179,0.5379,0.5012,-3.67,-6.82,8,False,0.0,-0.88,False,False
+JACDAL,No · Ryan Flournoy: 30+ receiving yards,no,rec_yds,Ryan Flournoy,DAL,KXNFLRECYDS-26DEC27JACDAL-DALRFLOURNOY19-30,0.49,0.5,0.0175,0.5175,0.4988,-1.87,-3.61,8,False,0.0,0.88,False,False
+JACDAL,Ryan Flournoy: 70+ receiving yards,yes,rec_yds,Ryan Flournoy,DAL,KXNFLRECYDS-26DEC27JACDAL-DALRFLOURNOY19-70,0.125,0.13,0.008,0.138,0.1736,3.56,25.78,8,False,0.838,4.86,False,False
+JACDAL,No · Ryan Flournoy: 70+ receiving yards,no,rec_yds,Ryan Flournoy,DAL,KXNFLRECYDS-26DEC27JACDAL-DALRFLOURNOY19-70,0.875,0.88,0.0082,0.8882,0.8264,-6.18,-6.96,8,False,0.838,-4.86,False,False
+JACDAL,CeeDee Lamb: 90+ receiving yards,yes,rec_yds,CeeDee Lamb,DAL,KXNFLRECYDS-26DEC27JACDAL-DALCLAMB88-90,0.505,0.51,0.0179,0.5279,0.4928,-3.51,-6.64,8,False,0.022,-1.22,False,False
+JACDAL,No · CeeDee Lamb: 90+ receiving yards,no,rec_yds,CeeDee Lamb,DAL,KXNFLRECYDS-26DEC27JACDAL-DALCLAMB88-90,0.495,0.5,0.0175,0.5175,0.5072,-1.03,-2.0,8,False,0.022,1.22,False,False
+JACDAL,CeeDee Lamb: 120+ receiving yards,yes,rec_yds,CeeDee Lamb,DAL,KXNFLRECYDS-26DEC27JACDAL-DALCLAMB88-120,0.275,0.28,0.0143,0.2943,0.2775,-1.68,-5.69,8,False,0.297,0.25,False,False
+JACDAL,No · CeeDee Lamb: 120+ receiving yards,no,rec_yds,CeeDee Lamb,DAL,KXNFLRECYDS-26DEC27JACDAL-DALCLAMB88-120,0.725,0.73,0.0138,0.7438,0.7225,-2.14,-2.87,8,False,0.297,-0.25,False,False
+JACDAL,CeeDee Lamb: 150+ receiving yards,yes,rec_yds,CeeDee Lamb,DAL,KXNFLRECYDS-26DEC27JACDAL-DALCLAMB88-150,0.115,0.12,0.0075,0.1275,0.1113,-1.61,-12.67,8,False,0.52,-0.37,False,False
+JACDAL,No · CeeDee Lamb: 150+ receiving yards,no,rec_yds,CeeDee Lamb,DAL,KXNFLRECYDS-26DEC27JACDAL-DALCLAMB88-150,0.885,0.89,0.0073,0.8973,0.8887,-0.86,-0.96,8,False,0.52,0.37,False,True
+JACDAL,CeeDee Lamb: 170+ receiving yards,yes,rec_yds,CeeDee Lamb,DAL,KXNFLRECYDS-26DEC27JACDAL-DALCLAMB88-170,0.075,0.08,0.0052,0.0852,0.0616,-2.36,-27.68,8,False,0.644,-1.34,False,False
+JACDAL,No · CeeDee Lamb: 170+ receiving yards,no,rec_yds,CeeDee Lamb,DAL,KXNFLRECYDS-26DEC27JACDAL-DALCLAMB88-170,0.925,0.93,0.005,0.935,0.9384,0.34,0.36,8,False,0.644,1.34,False,True
+JACDAL,CeeDee Lamb: 180+ receiving yards,yes,rec_yds,CeeDee Lamb,DAL,KXNFLRECYDS-26DEC27JACDAL-DALCLAMB88-180,0.06,0.07,0.0046,0.0746,0.0453,-2.93,-39.22,8,False,0.701,-1.47,False,False
+JACDAL,No · CeeDee Lamb: 180+ receiving yards,no,rec_yds,CeeDee Lamb,DAL,KXNFLRECYDS-26DEC27JACDAL-DALCLAMB88-180,0.94,0.95,0.004,0.954,0.9547,0.07,0.07,8,False,0.701,1.47,False,True
+JACDAL,George Pickens: 40+ receiving yards,yes,rec_yds,George Pickens,DAL,KXNFLRECYDS-26DEC27JACDAL-DALGPICKENS3-40,0.795,0.81,0.0108,0.8208,0.8168,-0.4,-0.49,8,False,0.596,2.18,False,True
+JACDAL,No · George Pickens: 40+ receiving yards,no,rec_yds,George Pickens,DAL,KXNFLRECYDS-26DEC27JACDAL-DALGPICKENS3-40,0.205,0.22,0.0122,0.2322,0.1832,-4.9,-21.1,8,False,0.596,-2.18,False,False
+JACDAL,George Pickens: 60+ receiving yards,yes,rec_yds,George Pickens,DAL,KXNFLRECYDS-26DEC27JACDAL-DALGPICKENS3-60,0.615,0.62,0.0169,0.6369,0.6457,0.88,1.38,8,False,0.195,3.07,False,True
+JACDAL,No · George Pickens: 60+ receiving yards,no,rec_yds,George Pickens,DAL,KXNFLRECYDS-26DEC27JACDAL-DALGPICKENS3-60,0.385,0.39,0.0168,0.4068,0.3543,-5.25,-12.9,8,False,0.195,-3.07,False,False
+JACDAL,George Pickens: 110+ receiving yards,yes,rec_yds,George Pickens,DAL,KXNFLRECYDS-26DEC27JACDAL-DALGPICKENS3-110,0.21,0.22,0.0122,0.2322,0.2221,-1.01,-4.34,8,False,0.408,1.21,False,False
+JACDAL,No · George Pickens: 110+ receiving yards,no,rec_yds,George Pickens,DAL,KXNFLRECYDS-26DEC27JACDAL-DALGPICKENS3-110,0.79,0.8,0.0117,0.8117,0.7779,-3.38,-4.17,8,False,0.408,-1.21,False,False
+JACDAL,George Pickens: 90+ receiving yards,yes,rec_yds,George Pickens,DAL,KXNFLRECYDS-26DEC27JACDAL-DALGPICKENS3-90,0.35,0.36,0.0163,0.3763,0.3606,-1.57,-4.17,8,False,0.208,1.06,False,False
+JACDAL,No · George Pickens: 90+ receiving yards,no,rec_yds,George Pickens,DAL,KXNFLRECYDS-26DEC27JACDAL-DALGPICKENS3-90,0.65,0.66,0.016,0.676,0.6394,-3.66,-5.41,8,False,0.208,-1.06,False,False
+JACDAL,George Pickens: 120+ receiving yards,yes,rec_yds,George Pickens,DAL,KXNFLRECYDS-26DEC27JACDAL-DALGPICKENS3-120,0.17,0.18,0.0104,0.1904,0.1656,-2.48,-13.02,8,False,0.494,-0.44,False,False
+JACDAL,No · George Pickens: 120+ receiving yards,no,rec_yds,George Pickens,DAL,KXNFLRECYDS-26DEC27JACDAL-DALGPICKENS3-120,0.83,0.84,0.01,0.85,0.8344,-1.56,-1.83,8,False,0.494,0.44,False,True
+JACDAL,George Pickens: 130+ receiving yards,yes,rec_yds,George Pickens,DAL,KXNFLRECYDS-26DEC27JACDAL-DALGPICKENS3-130,0.13,0.14,0.0085,0.1485,0.1181,-3.04,-20.47,8,False,0.574,-1.19,False,False
+JACDAL,No · George Pickens: 130+ receiving yards,no,rec_yds,George Pickens,DAL,KXNFLRECYDS-26DEC27JACDAL-DALGPICKENS3-130,0.87,0.88,0.0082,0.8882,0.8819,-0.62,-0.7,8,False,0.574,1.19,False,True
+JACDAL,George Pickens: 140+ receiving yards,yes,rec_yds,George Pickens,DAL,KXNFLRECYDS-26DEC27JACDAL-DALGPICKENS3-140,0.095,0.1,0.0063,0.1063,0.0909,-1.54,-14.52,8,False,0.648,-0.41,False,False
+JACDAL,No · George Pickens: 140+ receiving yards,no,rec_yds,George Pickens,DAL,KXNFLRECYDS-26DEC27JACDAL-DALGPICKENS3-140,0.905,0.91,0.006,0.916,0.9091,-0.69,-0.75,8,False,0.648,0.41,False,True
+JACDAL,George Pickens: 150+ receiving yards,yes,rec_yds,George Pickens,DAL,KXNFLRECYDS-26DEC27JACDAL-DALGPICKENS3-150,0.06,0.07,0.0046,0.0746,0.0689,-0.57,-7.61,8,False,0.717,0.89,False,False
+JACDAL,No · George Pickens: 150+ receiving yards,no,rec_yds,George Pickens,DAL,KXNFLRECYDS-26DEC27JACDAL-DALGPICKENS3-150,0.94,0.95,0.004,0.954,0.9311,-2.29,-2.4,8,False,0.717,-0.89,False,False
+JACDAL,Javonte Williams: 10+ receiving yards,yes,rec_yds,Javonte Williams,DAL,KXNFLRECYDS-26DEC27JACDAL-DALJWILLIAMS33-10,0.605,0.61,0.0169,0.6269,0.5462,-8.07,-12.87,8,False,0.323,-5.88,False,False
+JACDAL,No · Javonte Williams: 10+ receiving yards,no,rec_yds,Javonte Williams,DAL,KXNFLRECYDS-26DEC27JACDAL-DALJWILLIAMS33-10,0.395,0.4,0.0168,0.4168,0.4538,3.7,8.88,8,False,0.323,5.88,False,False
+JACDAL,Javonte Williams: 25+ receiving yards,yes,rec_yds,Javonte Williams,DAL,KXNFLRECYDS-26DEC27JACDAL-DALJWILLIAMS33-25,0.235,0.24,0.0129,0.2529,0.3791,12.62,49.9,8,False,0.636,14.41,False,False
+JACDAL,No · Javonte Williams: 25+ receiving yards,no,rec_yds,Javonte Williams,DAL,KXNFLRECYDS-26DEC27JACDAL-DALJWILLIAMS33-25,0.765,0.77,0.0125,0.7825,0.6209,-16.16,-20.66,8,False,0.636,-14.41,False,False
+JACDAL,Javonte Williams: 30+ receiving yards,yes,rec_yds,Javonte Williams,DAL,KXNFLRECYDS-26DEC27JACDAL-DALJWILLIAMS33-30,0.195,0.2,0.0112,0.2112,0.331,11.98,56.71,8,False,0.815,13.6,False,False
+JACDAL,No · Javonte Williams: 30+ receiving yards,no,rec_yds,Javonte Williams,DAL,KXNFLRECYDS-26DEC27JACDAL-DALJWILLIAMS33-30,0.805,0.81,0.0108,0.8208,0.669,-15.18,-18.49,8,False,0.815,-13.6,False,False
+JACDAL,Josh Cameron: 10+ receiving yards,yes,rec_yds,Josh Cameron,JAC,KXNFLRECYDS-26DEC27JACDAL-JACJCAMERON19-10,0.635,0.64,0.0167,0.6567,0.6494,-0.73,-1.11,8,False,0.511,1.44,False,True
+JACDAL,No · Josh Cameron: 10+ receiving yards,no,rec_yds,Josh Cameron,JAC,KXNFLRECYDS-26DEC27JACDAL-JACJCAMERON19-10,0.365,0.37,0.0167,0.3867,0.3506,-3.61,-9.33,8,False,0.511,-1.44,False,False
+JACDAL,Josh Cameron: 15+ receiving yards,yes,rec_yds,Josh Cameron,JAC,KXNFLRECYDS-26DEC27JACDAL-JACJCAMERON19-15,0.555,0.56,0.0176,0.5776,0.5378,-3.99,-6.9,8,False,0.121,-1.72,False,False
+JACDAL,No · Josh Cameron: 15+ receiving yards,no,rec_yds,Josh Cameron,JAC,KXNFLRECYDS-26DEC27JACDAL-JACJCAMERON19-15,0.445,0.45,0.0177,0.4677,0.4622,-0.55,-1.18,8,False,0.121,1.72,False,False
+JACDAL,Josh Cameron: 25+ receiving yards,yes,rec_yds,Josh Cameron,JAC,KXNFLRECYDS-26DEC27JACDAL-JACJCAMERON19-25,0.365,0.37,0.0167,0.3867,0.3589,-2.77,-7.17,8,False,0.376,-0.61,False,False
+JACDAL,No · Josh Cameron: 25+ receiving yards,no,rec_yds,Josh Cameron,JAC,KXNFLRECYDS-26DEC27JACDAL-JACJCAMERON19-25,0.635,0.64,0.0167,0.6567,0.6411,-1.56,-2.38,8,False,0.376,0.61,False,True
+JACDAL,Josh Cameron: 30+ receiving yards,yes,rec_yds,Josh Cameron,JAC,KXNFLRECYDS-26DEC27JACDAL-JACJCAMERON19-30,0.295,0.3,0.0148,0.3148,0.2835,-3.14,-9.97,8,False,0.556,-1.15,False,False
+JACDAL,No · Josh Cameron: 30+ receiving yards,no,rec_yds,Josh Cameron,JAC,KXNFLRECYDS-26DEC27JACDAL-JACJCAMERON19-30,0.705,0.71,0.015,0.725,0.7165,-0.85,-1.17,8,False,0.556,1.15,False,True
+JACDAL,Jakobi Meyers: 25+ receiving yards,yes,rec_yds,Jakobi Meyers,JAC,KXNFLRECYDS-26DEC27JACDAL-JACJMEYERS3-25,0.755,0.76,0.0131,0.7731,0.8018,2.87,3.72,8,False,0.643,4.68,False,True
+JACDAL,No · Jakobi Meyers: 25+ receiving yards,no,rec_yds,Jakobi Meyers,JAC,KXNFLRECYDS-26DEC27JACDAL-JACJMEYERS3-25,0.245,0.25,0.0133,0.2632,0.1982,-6.51,-24.71,8,False,0.643,-4.68,False,False
+JACDAL,Brenton Strange: 20+ receiving yards,yes,rec_yds,Brenton Strange,JAC,KXNFLRECYDS-26DEC27JACDAL-JACBSTRANGE85-20,0.655,0.66,0.016,0.676,0.6674,-0.86,-1.28,8,False,0.397,1.24,False,True
+JACDAL,No · Brenton Strange: 20+ receiving yards,no,rec_yds,Brenton Strange,JAC,KXNFLRECYDS-26DEC27JACDAL-JACBSTRANGE85-20,0.345,0.35,0.0161,0.3661,0.3326,-3.34,-9.13,8,False,0.397,-1.24,False,False
+JACDAL,Brenton Strange: 30+ receiving yards,yes,rec_yds,Brenton Strange,JAC,KXNFLRECYDS-26DEC27JACDAL-JACBSTRANGE85-30,0.51,0.52,0.0179,0.5379,0.5045,-3.34,-6.2,8,False,0.0,-0.55,False,False
+JACDAL,No · Brenton Strange: 30+ receiving yards,no,rec_yds,Brenton Strange,JAC,KXNFLRECYDS-26DEC27JACDAL-JACBSTRANGE85-30,0.49,0.5,0.0175,0.5175,0.4955,-2.2,-4.26,8,False,0.0,0.55,False,False
+JACDAL,Brian Thomas Jr.: 20+ receiving yards,yes,rec_yds,Brian Thomas Jr.,JAC,KXNFLRECYDS-26DEC27JACDAL-JACBTHOMAS7-20,0.41,0.42,0.0174,0.4374,0.4698,3.24,7.41,8,False,0.28,5.98,False,False
+JACDAL,No · Brian Thomas Jr.: 20+ receiving yards,no,rec_yds,Brian Thomas Jr.,JAC,KXNFLRECYDS-26DEC27JACDAL-JACBTHOMAS7-20,0.59,0.6,0.0169,0.6169,0.5302,-8.67,-14.05,8,False,0.28,-5.98,False,False
+JACDAL,Brian Thomas Jr.: 15+ receiving yards,yes,rec_yds,Brian Thomas Jr.,JAC,KXNFLRECYDS-26DEC27JACDAL-JACBTHOMAS7-15,0.5,0.51,0.0179,0.5279,0.5252,-0.27,-0.52,8,False,0.063,2.52,False,False
+JACDAL,No · Brian Thomas Jr.: 15+ receiving yards,no,rec_yds,Brian Thomas Jr.,JAC,KXNFLRECYDS-26DEC27JACDAL-JACBTHOMAS7-15,0.5,0.51,0.0179,0.5279,0.4748,-5.31,-10.05,8,False,0.063,-2.52,False,False
+JACDAL,Parker Washington: 40+ receiving yards,yes,rec_yds,Parker Washington,JAC,KXNFLRECYDS-26DEC27JACDAL-JACPWASHINGTON11-40,0.82,0.83,0.01,0.84,0.8426,0.26,0.31,8,False,0.687,2.26,False,True
+JACDAL,No · Parker Washington: 40+ receiving yards,no,rec_yds,Parker Washington,JAC,KXNFLRECYDS-26DEC27JACDAL-JACPWASHINGTON11-40,0.18,0.19,0.011,0.201,0.1574,-4.36,-21.69,8,False,0.687,-2.26,False,False
+JACDAL,Parker Washington: 90+ receiving yards,yes,rec_yds,Parker Washington,JAC,KXNFLRECYDS-26DEC27JACDAL-JACPWASHINGTON11-90,0.425,0.43,0.0174,0.4474,0.4084,-3.9,-8.72,8,False,0.117,-1.66,False,False
+JACDAL,No · Parker Washington: 90+ receiving yards,no,rec_yds,Parker Washington,JAC,KXNFLRECYDS-26DEC27JACDAL-JACPWASHINGTON11-90,0.575,0.58,0.0171,0.5971,0.5916,-0.54,-0.91,8,False,0.117,1.66,False,False
+JACDAL,Parker Washington: 110+ receiving yards,yes,rec_yds,Parker Washington,JAC,KXNFLRECYDS-26DEC27JACDAL-JACPWASHINGTON11-110,0.28,0.29,0.0147,0.3047,0.2749,-2.98,-9.78,8,False,0.317,-0.51,False,False
+JACDAL,No · Parker Washington: 110+ receiving yards,no,rec_yds,Parker Washington,JAC,KXNFLRECYDS-26DEC27JACDAL-JACPWASHINGTON11-110,0.72,0.73,0.0138,0.7438,0.7251,-1.88,-2.52,8,False,0.317,0.51,False,True
+JACDAL,Parker Washington: 140+ receiving yards,yes,rec_yds,Parker Washington,JAC,KXNFLRECYDS-26DEC27JACDAL-JACPWASHINGTON11-140,0.145,0.15,0.0089,0.1589,0.1123,-4.66,-29.32,8,False,0.557,-3.27,False,False
+JACDAL,No · Parker Washington: 140+ receiving yards,no,rec_yds,Parker Washington,JAC,KXNFLRECYDS-26DEC27JACDAL-JACPWASHINGTON11-140,0.855,0.86,0.0091,0.8691,0.8877,1.86,2.14,8,False,0.557,3.27,False,True
+JACDAL,Parker Washington: 150+ receiving yards,yes,rec_yds,Parker Washington,JAC,KXNFLRECYDS-26DEC27JACDAL-JACPWASHINGTON11-150,0.095,0.11,0.0069,0.1169,0.0852,-3.17,-27.1,8,False,0.626,-0.98,False,False
+JACDAL,No · Parker Washington: 150+ receiving yards,no,rec_yds,Parker Washington,JAC,KXNFLRECYDS-26DEC27JACDAL-JACPWASHINGTON11-150,0.905,0.92,0.006,0.926,0.9148,-1.12,-1.21,8,False,0.626,0.98,False,True
+JACDAL,Jakobi Meyers: 90+ receiving yards,yes,rec_yds,Jakobi Meyers,JAC,KXNFLRECYDS-26DEC27JACDAL-JACJMEYERS3-90,0.135,0.14,0.0085,0.1485,0.1337,-1.48,-9.94,8,False,0.624,-0.13,False,False
+JACDAL,No · Jakobi Meyers: 90+ receiving yards,no,rec_yds,Jakobi Meyers,JAC,KXNFLRECYDS-26DEC27JACDAL-JACJMEYERS3-90,0.865,0.87,0.0082,0.8782,0.8663,-1.19,-1.35,8,False,0.624,0.13,False,True
+JACDAL,Ryan Flournoy: 40+ receiving yards,yes,rec_yds,Ryan Flournoy,DAL,KXNFLRECYDS-26DEC27JACDAL-DALRFLOURNOY19-40,0.365,0.37,0.0167,0.3867,0.401,1.43,3.7,8,False,0.284,3.6,False,False
+JACDAL,No · Ryan Flournoy: 40+ receiving yards,no,rec_yds,Ryan Flournoy,DAL,KXNFLRECYDS-26DEC27JACDAL-DALRFLOURNOY19-40,0.635,0.64,0.0167,0.6567,0.599,-5.76,-8.78,8,False,0.284,-3.6,False,False
+JACDAL,Parker Washington: 80+ receiving yards,yes,rec_yds,Parker Washington,JAC,KXNFLRECYDS-26DEC27JACDAL-JACPWASHINGTON11-80,0.505,0.51,0.0179,0.5279,0.5027,-2.52,-4.77,8,False,0.012,-0.23,False,False
+JACDAL,No · Parker Washington: 80+ receiving yards,no,rec_yds,Parker Washington,JAC,KXNFLRECYDS-26DEC27JACDAL-JACPWASHINGTON11-80,0.495,0.5,0.0175,0.5175,0.4973,-2.02,-3.9,8,False,0.012,0.23,False,False
+JACDAL,Jakobi Meyers: 15+ receiving yards,yes,rec_yds,Jakobi Meyers,JAC,KXNFLRECYDS-26DEC27JACDAL-JACJMEYERS3-15,0.86,0.87,0.0082,0.8782,0.899,2.09,2.37,8,False,1.141,3.9,False,True
+JACDAL,No · Jakobi Meyers: 15+ receiving yards,no,rec_yds,Jakobi Meyers,JAC,KXNFLRECYDS-26DEC27JACDAL-JACJMEYERS3-15,0.14,0.15,0.0089,0.1589,0.101,-5.8,-36.48,8,False,1.141,-3.9,False,False
+JACDAL,Bhayshul Tuten: 15+ receiving yards,yes,rec_yds,Bhayshul Tuten,JAC,KXNFLRECYDS-26DEC27JACDAL-JACBTUTEN33-15,0.485,0.49,0.0175,0.5075,0.4896,-1.79,-3.52,8,False,0.067,0.46,False,False
+JACDAL,No · Bhayshul Tuten: 15+ receiving yards,no,rec_yds,Bhayshul Tuten,JAC,KXNFLRECYDS-26DEC27JACDAL-JACBTUTEN33-15,0.515,0.52,0.0179,0.5379,0.5104,-2.75,-5.12,8,False,0.067,-0.46,False,False
+JACDAL,Parker Washington: 100+ receiving yards,yes,rec_yds,Parker Washington,JAC,KXNFLRECYDS-26DEC27JACDAL-JACPWASHINGTON11-100,0.355,0.36,0.0163,0.3763,0.3352,-4.11,-10.93,8,False,0.222,-1.98,False,False
+JACDAL,No · Parker Washington: 100+ receiving yards,no,rec_yds,Parker Washington,JAC,KXNFLRECYDS-26DEC27JACDAL-JACPWASHINGTON11-100,0.645,0.65,0.016,0.666,0.6648,-0.12,-0.17,8,False,0.222,1.98,False,True
+JACDAL,CeeDee Lamb: 70+ receiving yards,yes,rec_yds,CeeDee Lamb,DAL,KXNFLRECYDS-26DEC27JACDAL-DALCLAMB88-70,0.655,0.67,0.0157,0.6857,0.6684,-1.73,-2.52,8,False,0.239,1.34,False,True
+JACDAL,No · CeeDee Lamb: 70+ receiving yards,no,rec_yds,CeeDee Lamb,DAL,KXNFLRECYDS-26DEC27JACDAL-DALCLAMB88-70,0.345,0.36,0.0163,0.3763,0.3316,-4.47,-11.88,8,False,0.239,-1.34,False,False
+JACDAL,CeeDee Lamb: 85+ receiving yards,yes,rec_yds,CeeDee Lamb,DAL,KXNFLRECYDS-26DEC27JACDAL-DALCLAMB88-85,0.535,0.54,0.0178,0.5578,0.5397,-1.81,-3.24,8,False,0.046,0.47,False,False
+JACDAL,No · CeeDee Lamb: 85+ receiving yards,no,rec_yds,CeeDee Lamb,DAL,KXNFLRECYDS-26DEC27JACDAL-DALCLAMB88-85,0.465,0.47,0.0176,0.4876,0.4603,-2.73,-5.6,8,False,0.046,-0.47,False,False
+JACDAL,Jakobi Meyers: 70+ receiving yards,yes,rec_yds,Jakobi Meyers,JAC,KXNFLRECYDS-26DEC27JACDAL-JACJMEYERS3-70,0.265,0.27,0.0141,0.2841,0.2674,-1.67,-5.86,8,False,0.374,0.24,False,False
+JACDAL,No · Jakobi Meyers: 70+ receiving yards,no,rec_yds,Jakobi Meyers,JAC,KXNFLRECYDS-26DEC27JACDAL-JACJMEYERS3-70,0.735,0.74,0.0138,0.7538,0.7326,-2.12,-2.82,8,False,0.374,-0.24,False,False
+JACDAL,Brevyn Spann-Ford: 10+ receiving yards,yes,rec_yds,Brevyn Spann-Ford,DAL,KXNFLRECYDS-26DEC27JACDAL-DALBSPANNFORD89-10,0.67,0.68,0.0157,0.6957,0.7107,1.5,2.16,8,False,0.566,4.07,False,True
+JACDAL,No · Brevyn Spann-Ford: 10+ receiving yards,no,rec_yds,Brevyn Spann-Ford,DAL,KXNFLRECYDS-26DEC27JACDAL-DALBSPANNFORD89-10,0.33,0.34,0.0159,0.3559,0.2893,-6.66,-18.71,8,False,0.566,-4.07,False,False
+JACDAL,Brevyn Spann-Ford: 15+ receiving yards,yes,rec_yds,Brevyn Spann-Ford,DAL,KXNFLRECYDS-26DEC27JACDAL-DALBSPANNFORD89-15,0.575,0.58,0.0171,0.5971,0.5814,-1.57,-2.63,8,False,0.177,0.64,False,False
+JACDAL,No · Brevyn Spann-Ford: 15+ receiving yards,no,rec_yds,Brevyn Spann-Ford,DAL,KXNFLRECYDS-26DEC27JACDAL-DALBSPANNFORD89-15,0.425,0.43,0.0174,0.4474,0.4186,-2.87,-6.43,8,False,0.177,-0.64,False,False
+JACDAL,Brevyn Spann-Ford: 25+ receiving yards,yes,rec_yds,Brevyn Spann-Ford,DAL,KXNFLRECYDS-26DEC27JACDAL-DALBSPANNFORD89-25,0.355,0.36,0.0163,0.3763,0.3601,-1.61,-4.29,8,False,0.376,0.51,False,False
+JACDAL,No · Brevyn Spann-Ford: 25+ receiving yards,no,rec_yds,Brevyn Spann-Ford,DAL,KXNFLRECYDS-26DEC27JACDAL-DALBSPANNFORD89-25,0.645,0.65,0.016,0.666,0.6399,-2.61,-3.93,8,False,0.376,-0.51,False,False
+JACDAL,Brevyn Spann-Ford: 20+ receiving yards,yes,rec_yds,Brevyn Spann-Ford,DAL,KXNFLRECYDS-26DEC27JACDAL-DALBSPANNFORD89-20,0.445,0.45,0.0177,0.4677,0.4578,-0.99,-2.12,8,False,0.158,1.28,False,False
+JACDAL,No · Brevyn Spann-Ford: 20+ receiving yards,no,rec_yds,Brevyn Spann-Ford,DAL,KXNFLRECYDS-26DEC27JACDAL-DALBSPANNFORD89-20,0.555,0.56,0.0176,0.5776,0.5422,-3.55,-6.14,8,False,0.158,-1.28,False,False
+JACDAL,Brevyn Spann-Ford: 30+ receiving yards,yes,rec_yds,Brevyn Spann-Ford,DAL,KXNFLRECYDS-26DEC27JACDAL-DALBSPANNFORD89-30,0.27,0.28,0.0143,0.2943,0.2645,-2.97,-10.11,8,False,0.556,-0.55,False,False
+JACDAL,No · Brevyn Spann-Ford: 30+ receiving yards,no,rec_yds,Brevyn Spann-Ford,DAL,KXNFLRECYDS-26DEC27JACDAL-DALBSPANNFORD89-30,0.73,0.74,0.0138,0.7538,0.7355,-1.84,-2.44,8,False,0.556,0.55,False,True
+JACDAL,Brevyn Spann-Ford: 40+ receiving yards,yes,rec_yds,Brevyn Spann-Ford,DAL,KXNFLRECYDS-26DEC27JACDAL-DALBSPANNFORD89-40,0.16,0.17,0.01,0.18,0.1455,-3.45,-19.19,8,False,0.839,-1.45,False,False
+JACDAL,No · Brevyn Spann-Ford: 40+ receiving yards,no,rec_yds,Brevyn Spann-Ford,DAL,KXNFLRECYDS-26DEC27JACDAL-DALBSPANNFORD89-40,0.84,0.85,0.0091,0.8591,0.8545,-0.46,-0.53,8,False,0.839,1.45,False,True
+JACDAL,Josh Cameron: 40+ receiving yards,yes,rec_yds,Josh Cameron,JAC,KXNFLRECYDS-26DEC27JACDAL-JACJCAMERON19-40,0.195,0.2,0.0112,0.2112,0.1541,-5.71,-27.02,6,False,0.839,-4.09,False,False
+JACDAL,No · Josh Cameron: 40+ receiving yards,no,rec_yds,Josh Cameron,JAC,KXNFLRECYDS-26DEC27JACDAL-JACJCAMERON19-40,0.805,0.81,0.0108,0.8208,0.8459,2.5,3.05,6,False,0.839,4.09,False,True
+JACDAL,Bhayshul Tuten: 25+ receiving yards,yes,rec_yds,Bhayshul Tuten,JAC,KXNFLRECYDS-26DEC27JACDAL-JACBTUTEN33-25,0.28,0.29,0.0147,0.3047,0.3795,7.48,24.54,8,False,0.565,9.95,False,False
+JACDAL,No · Bhayshul Tuten: 25+ receiving yards,no,rec_yds,Bhayshul Tuten,JAC,KXNFLRECYDS-26DEC27JACDAL-JACBTUTEN33-25,0.72,0.73,0.0138,0.7438,0.6205,-12.33,-16.58,8,False,0.565,-9.95,False,False
+JACDAL,Ryan Flournoy: 50+ receiving yards,yes,rec_yds,Ryan Flournoy,DAL,KXNFLRECYDS-26DEC27JACDAL-DALRFLOURNOY19-50,0.245,0.26,0.0137,0.2737,0.3081,3.44,12.56,8,False,0.504,6.31,False,False
+JACDAL,No · Ryan Flournoy: 50+ receiving yards,no,rec_yds,Ryan Flournoy,DAL,KXNFLRECYDS-26DEC27JACDAL-DALRFLOURNOY19-50,0.755,0.77,0.0125,0.7825,0.6919,-9.06,-11.57,8,False,0.504,-6.31,False,False
+JACDAL,George Pickens: 70+ receiving yards,yes,rec_yds,George Pickens,DAL,KXNFLRECYDS-26DEC27JACDAL-DALGPICKENS3-70,0.535,0.54,0.0178,0.5578,0.5375,-2.03,-3.64,8,False,0.042,0.25,False,False
+JACDAL,No · George Pickens: 70+ receiving yards,no,rec_yds,George Pickens,DAL,KXNFLRECYDS-26DEC27JACDAL-DALGPICKENS3-70,0.465,0.47,0.0176,0.4876,0.4625,-2.51,-5.14,8,False,0.042,-0.25,False,False
+JACDAL,Jakobi Meyers: 110+ receiving yards,yes,rec_yds,Jakobi Meyers,JAC,KXNFLRECYDS-26DEC27JACDAL-JACJMEYERS3-110,0.055,0.06,0.004,0.064,0.044,-1.99,-31.17,8,False,0.823,-1.1,False,False
+JACDAL,No · Jakobi Meyers: 110+ receiving yards,no,rec_yds,Jakobi Meyers,JAC,KXNFLRECYDS-26DEC27JACDAL-JACJMEYERS3-110,0.945,0.95,0.004,0.954,0.956,0.2,0.21,8,False,0.823,1.1,False,True
+JACDAL,Parker Washington: 130+ receiving yards,yes,rec_yds,Parker Washington,JAC,KXNFLRECYDS-26DEC27JACDAL-JACPWASHINGTON11-130,0.19,0.2,0.0112,0.2112,0.1517,-5.95,-28.17,8,False,0.483,-3.83,False,False
+JACDAL,No · Parker Washington: 130+ receiving yards,no,rec_yds,Parker Washington,JAC,KXNFLRECYDS-26DEC27JACDAL-JACPWASHINGTON11-130,0.81,0.82,0.0108,0.8308,0.8483,1.75,2.1,8,False,0.483,3.83,False,True
+JACDAL,Javonte Williams: 100+ rushing yards,yes,rush_yds,Javonte Williams,DAL,KXNFLRSHYDS-26DEC27JACDAL-DALJWILLIAMS33-100,0.11,0.12,0.0075,0.1275,0.0878,-3.97,-31.15,8,False,0.612,-2.22,False,False
+JACDAL,No · Javonte Williams: 100+ rushing yards,no,rush_yds,Javonte Williams,DAL,KXNFLRSHYDS-26DEC27JACDAL-DALJWILLIAMS33-100,0.89,0.9,0.0064,0.9064,0.9122,0.59,0.65,8,False,0.612,2.22,False,True
+JACDAL,Trevor Lawrence: 25+ rushing yards,yes,rush_yds,Trevor Lawrence,JAC,KXNFLRSHYDS-26DEC27JACDAL-JACTLAWRENCE16-25,0.195,0.2,0.0112,0.2112,0.1626,-4.86,-23.01,8,False,0.713,-3.24,False,False
+JACDAL,No · Trevor Lawrence: 25+ rushing yards,no,rush_yds,Trevor Lawrence,JAC,KXNFLRSHYDS-26DEC27JACDAL-JACTLAWRENCE16-25,0.805,0.81,0.0108,0.8208,0.8374,1.66,2.02,8,False,0.713,3.24,False,True
+JACDAL,Trevor Lawrence: 15+ rushing yards,yes,rush_yds,Trevor Lawrence,JAC,KXNFLRSHYDS-26DEC27JACDAL-JACTLAWRENCE16-15,0.4,0.41,0.0171,0.4271,0.3987,-2.84,-6.64,8,False,0.215,-0.13,False,False
+JACDAL,No · Trevor Lawrence: 15+ rushing yards,no,rush_yds,Trevor Lawrence,JAC,KXNFLRSHYDS-26DEC27JACDAL-JACTLAWRENCE16-15,0.6,0.61,0.0169,0.6269,0.6013,-2.56,-4.08,8,False,0.215,0.13,False,True
+JACDAL,Trevor Lawrence: 10+ rushing yards,yes,rush_yds,Trevor Lawrence,JAC,KXNFLRSHYDS-26DEC27JACDAL-JACTLAWRENCE16-10,0.535,0.54,0.0178,0.5578,0.5753,1.75,3.14,8,False,0.174,4.03,False,False
+JACDAL,No · Trevor Lawrence: 10+ rushing yards,no,rush_yds,Trevor Lawrence,JAC,KXNFLRSHYDS-26DEC27JACDAL-JACTLAWRENCE16-10,0.465,0.47,0.0176,0.4876,0.4247,-6.29,-12.9,8,False,0.174,-4.03,False,False
+JACDAL,Trevor Lawrence: 20+ rushing yards,yes,rush_yds,Trevor Lawrence,JAC,KXNFLRSHYDS-26DEC27JACDAL-JACTLAWRENCE16-20,0.285,0.29,0.0147,0.3047,0.2663,-3.84,-12.6,8,False,0.495,-1.87,False,False
+JACDAL,No · Trevor Lawrence: 20+ rushing yards,no,rush_yds,Trevor Lawrence,JAC,KXNFLRSHYDS-26DEC27JACDAL-JACTLAWRENCE16-20,0.715,0.72,0.0146,0.7346,0.7337,-0.09,-0.13,8,False,0.495,1.87,False,True
+JACDAL,Javonte Williams: 30+ rushing yards,yes,rush_yds,Javonte Williams,DAL,KXNFLRSHYDS-26DEC27JACDAL-DALJWILLIAMS33-30,0.795,0.8,0.0117,0.8117,0.8083,-0.33,-0.41,8,False,0.58,1.33,False,True
+JACDAL,No · Javonte Williams: 30+ rushing yards,no,rush_yds,Javonte Williams,DAL,KXNFLRSHYDS-26DEC27JACDAL-DALJWILLIAMS33-30,0.205,0.21,0.0117,0.2217,0.1917,-3.01,-13.55,8,False,0.58,-1.33,False,False
+JACDAL,J.K. Dobbins: 20+ rushing yards,yes,rush_yds,J.K. Dobbins,JAC,KXNFLRSHYDS-26DEC27JACDAL-JACJDOBBINS27-20,0.715,0.72,0.0146,0.7346,0.7192,-1.54,-2.09,8,False,0.491,0.42,False,True
+JACDAL,No · J.K. Dobbins: 20+ rushing yards,no,rush_yds,J.K. Dobbins,JAC,KXNFLRSHYDS-26DEC27JACDAL-JACJDOBBINS27-20,0.285,0.29,0.0147,0.3047,0.2808,-2.39,-7.86,8,False,0.491,-0.42,False,False
+JACDAL,Bhayshul Tuten: 90+ rushing yards,yes,rush_yds,Bhayshul Tuten,JAC,KXNFLRSHYDS-26DEC27JACDAL-JACBTUTEN33-90,0.31,0.32,0.0155,0.3355,0.3176,-1.79,-5.32,8,False,0.25,0.76,False,False
+JACDAL,No · Bhayshul Tuten: 90+ rushing yards,no,rush_yds,Bhayshul Tuten,JAC,KXNFLRSHYDS-26DEC27JACDAL-JACBTUTEN33-90,0.69,0.7,0.015,0.715,0.6824,-3.26,-4.56,8,False,0.25,-0.76,False,False
+JACDAL,Dak Prescott: 15+ rushing yards,yes,rush_yds,Dak Prescott,DAL,KXNFLRSHYDS-26DEC27JACDAL-DALDPRESCOTT4-15,0.445,0.45,0.0177,0.4677,0.4598,-0.79,-1.69,8,False,0.067,1.48,False,False
+JACDAL,No · Dak Prescott: 15+ rushing yards,no,rush_yds,Dak Prescott,DAL,KXNFLRSHYDS-26DEC27JACDAL-DALDPRESCOTT4-15,0.555,0.56,0.0176,0.5776,0.5402,-3.75,-6.48,8,False,0.067,-1.48,False,False
+JACDAL,Bhayshul Tuten: 110+ rushing yards,yes,rush_yds,Bhayshul Tuten,JAC,KXNFLRSHYDS-26DEC27JACDAL-JACBTUTEN33-110,0.17,0.18,0.0104,0.1904,0.1432,-4.71,-24.75,8,False,0.449,-2.68,False,False
+JACDAL,No · Bhayshul Tuten: 110+ rushing yards,no,rush_yds,Bhayshul Tuten,JAC,KXNFLRSHYDS-26DEC27JACDAL-JACBTUTEN33-110,0.83,0.84,0.01,0.85,0.8568,0.68,0.79,8,False,0.449,2.68,False,True
+JACDAL,Javonte Williams: 60+ rushing yards,yes,rush_yds,Javonte Williams,DAL,KXNFLRSHYDS-26DEC27JACDAL-DALJWILLIAMS33-60,0.425,0.43,0.0174,0.4474,0.421,-2.64,-5.89,8,False,0.104,-0.4,False,False
+JACDAL,No · Javonte Williams: 60+ rushing yards,no,rush_yds,Javonte Williams,DAL,KXNFLRSHYDS-26DEC27JACDAL-DALJWILLIAMS33-60,0.575,0.58,0.0171,0.5971,0.579,-1.81,-3.03,8,False,0.104,0.4,False,False
+JACDAL,J.K. Dobbins: 15+ rushing yards,yes,rush_yds,J.K. Dobbins,JAC,KXNFLRSHYDS-26DEC27JACDAL-JACJDOBBINS27-15,0.775,0.78,0.0125,0.7925,0.7973,0.48,0.61,8,False,0.771,2.23,False,True
+JACDAL,No · J.K. Dobbins: 15+ rushing yards,no,rush_yds,J.K. Dobbins,JAC,KXNFLRSHYDS-26DEC27JACDAL-JACJDOBBINS27-15,0.225,0.23,0.0126,0.2426,0.2027,-3.99,-16.45,8,False,0.771,-2.23,False,False
+JACDAL,Bhayshul Tuten: 130+ rushing yards,yes,rush_yds,Bhayshul Tuten,JAC,KXNFLRSHYDS-26DEC27JACDAL-JACBTUTEN33-130,0.09,0.1,0.0063,0.1063,0.0589,-4.74,-44.55,8,False,0.616,-3.11,False,False
+JACDAL,No · Bhayshul Tuten: 130+ rushing yards,no,rush_yds,Bhayshul Tuten,JAC,KXNFLRSHYDS-26DEC27JACDAL-JACBTUTEN33-130,0.91,0.92,0.006,0.926,0.9411,1.51,1.63,8,False,0.616,3.11,False,True
+JACDAL,Bhayshul Tuten: 140+ rushing yards,yes,rush_yds,Bhayshul Tuten,JAC,KXNFLRSHYDS-26DEC27JACDAL-JACBTUTEN33-140,0.075,0.08,0.0052,0.0852,0.0403,-4.49,-52.66,8,False,0.69,-3.47,False,False
+JACDAL,No · Bhayshul Tuten: 140+ rushing yards,no,rush_yds,Bhayshul Tuten,JAC,KXNFLRSHYDS-26DEC27JACDAL-JACBTUTEN33-140,0.925,0.93,0.005,0.935,0.9597,2.47,2.64,8,False,0.69,3.47,False,True
+JACDAL,J.K. Dobbins: 50+ rushing yards,yes,rush_yds,J.K. Dobbins,JAC,KXNFLRSHYDS-26DEC27JACDAL-JACJDOBBINS27-50,0.285,0.29,0.0147,0.3047,0.261,-4.37,-14.35,8,False,0.41,-2.4,False,False
+JACDAL,No · J.K. Dobbins: 50+ rushing yards,no,rush_yds,J.K. Dobbins,JAC,KXNFLRSHYDS-26DEC27JACDAL-JACJDOBBINS27-50,0.715,0.72,0.0146,0.7346,0.739,0.44,0.6,8,False,0.41,2.4,False,True
+JACDAL,Dak Prescott: 20+ rushing yards,yes,rush_yds,Dak Prescott,DAL,KXNFLRSHYDS-26DEC27JACDAL-DALDPRESCOTT4-20,0.325,0.33,0.0157,0.3457,0.3273,-1.83,-5.3,8,False,0.346,0.23,False,False
+JACDAL,No · Dak Prescott: 20+ rushing yards,no,rush_yds,Dak Prescott,DAL,KXNFLRSHYDS-26DEC27JACDAL-DALDPRESCOTT4-20,0.675,0.68,0.0157,0.6957,0.6727,-2.31,-3.31,8,False,0.346,-0.23,False,False
+JACDAL,J.K. Dobbins: 25+ rushing yards,yes,rush_yds,J.K. Dobbins,JAC,KXNFLRSHYDS-26DEC27JACDAL-JACJDOBBINS27-25,0.625,0.63,0.0167,0.6467,0.6237,-2.29,-3.54,8,False,0.273,-0.13,False,False
+JACDAL,No · J.K. Dobbins: 25+ rushing yards,no,rush_yds,J.K. Dobbins,JAC,KXNFLRSHYDS-26DEC27JACDAL-JACJDOBBINS27-25,0.375,0.38,0.0165,0.3965,0.3763,-2.03,-5.12,8,False,0.273,0.13,False,False
+JACDAL,J.K. Dobbins: 30+ rushing yards,yes,rush_yds,J.K. Dobbins,JAC,KXNFLRSHYDS-26DEC27JACDAL-JACJDOBBINS27-30,0.55,0.56,0.0176,0.5776,0.5362,-4.15,-7.18,8,False,0.094,-1.38,False,False
+JACDAL,No · J.K. Dobbins: 30+ rushing yards,no,rush_yds,J.K. Dobbins,JAC,KXNFLRSHYDS-26DEC27JACDAL-JACJDOBBINS27-30,0.45,0.46,0.0176,0.4776,0.4638,-1.38,-2.89,8,False,0.094,1.38,False,False
+JACDAL,Dak Prescott: 10+ rushing yards,yes,rush_yds,Dak Prescott,DAL,KXNFLRSHYDS-26DEC27JACDAL-DALDPRESCOTT4-10,0.595,0.6,0.0169,0.6169,0.6234,0.65,1.06,8,False,0.323,2.84,False,False
+JACDAL,No · Dak Prescott: 10+ rushing yards,no,rush_yds,Dak Prescott,DAL,KXNFLRSHYDS-26DEC27JACDAL-DALDPRESCOTT4-10,0.405,0.41,0.0171,0.4271,0.3766,-5.05,-11.82,8,False,0.323,-2.84,False,False
+JACDAL,Dak Prescott: 25+ rushing yards,yes,rush_yds,Dak Prescott,DAL,KXNFLRSHYDS-26DEC27JACDAL-DALDPRESCOTT4-25,0.235,0.24,0.0129,0.2529,0.2293,-2.37,-9.36,8,False,0.565,-0.57,False,False
+JACDAL,No · Dak Prescott: 25+ rushing yards,no,rush_yds,Dak Prescott,DAL,KXNFLRSHYDS-26DEC27JACDAL-DALDPRESCOTT4-25,0.765,0.77,0.0125,0.7825,0.7707,-1.18,-1.5,8,False,0.565,0.57,False,True
+JACDAL,Javonte Williams: 70+ rushing yards,yes,rush_yds,Javonte Williams,DAL,KXNFLRSHYDS-26DEC27JACDAL-DALJWILLIAMS33-70,0.315,0.32,0.0155,0.3355,0.3029,-3.26,-9.72,8,False,0.257,-1.21,False,False
+JACDAL,No · Javonte Williams: 70+ rushing yards,no,rush_yds,Javonte Williams,DAL,KXNFLRSHYDS-26DEC27JACDAL-DALJWILLIAMS33-70,0.685,0.69,0.015,0.705,0.6971,-0.79,-1.12,8,False,0.257,1.21,False,True
+JACDAL,Javonte Williams: 120+ rushing yards,yes,rush_yds,Javonte Williams,DAL,KXNFLRSHYDS-26DEC27JACDAL-DALJWILLIAMS33-120,0.055,0.07,0.0046,0.0746,0.0313,-4.33,-58.09,8,False,0.793,-2.37,False,False
+JACDAL,No · Javonte Williams: 120+ rushing yards,no,rush_yds,Javonte Williams,DAL,KXNFLRSHYDS-26DEC27JACDAL-DALJWILLIAMS33-120,0.945,0.96,0.003,0.963,0.9687,0.57,0.6,8,False,0.793,2.37,False,True
+JACDAL,Javonte Williams: 130+ rushing yards,yes,rush_yds,Javonte Williams,DAL,KXNFLRSHYDS-26DEC27JACDAL-DALJWILLIAMS33-130,0.05,0.06,0.004,0.064,0.0203,-4.36,-68.2,8,False,0.873,-2.97,False,False
+JACDAL,No · Javonte Williams: 130+ rushing yards,no,rush_yds,Javonte Williams,DAL,KXNFLRSHYDS-26DEC27JACDAL-DALJWILLIAMS33-130,0.95,0.96,0.003,0.963,0.9797,1.67,1.73,8,False,0.873,2.97,False,True
+JACDAL,J.K. Dobbins: 60+ rushing yards,yes,rush_yds,J.K. Dobbins,JAC,KXNFLRSHYDS-26DEC27JACDAL-JACJDOBBINS27-60,0.2,0.21,0.0117,0.2217,0.1596,-6.21,-28.02,8,False,0.591,-4.04,False,False
+JACDAL,No · J.K. Dobbins: 60+ rushing yards,no,rush_yds,J.K. Dobbins,JAC,KXNFLRSHYDS-26DEC27JACDAL-JACJDOBBINS27-60,0.8,0.81,0.0108,0.8208,0.8404,1.96,2.39,8,False,0.591,4.04,False,True
+JACDAL,J.K. Dobbins: 70+ rushing yards,yes,rush_yds,J.K. Dobbins,JAC,KXNFLRSHYDS-26DEC27JACDAL-JACJDOBBINS27-70,0.135,0.14,0.0085,0.1485,0.1037,-4.48,-30.16,8,False,0.744,-3.13,False,False
+JACDAL,No · J.K. Dobbins: 70+ rushing yards,no,rush_yds,J.K. Dobbins,JAC,KXNFLRSHYDS-26DEC27JACDAL-JACJDOBBINS27-70,0.865,0.87,0.0082,0.8782,0.8963,1.81,2.07,8,False,0.744,3.13,False,True
+JACDAL,J.K. Dobbins: 80+ rushing yards,yes,rush_yds,J.K. Dobbins,JAC,KXNFLRSHYDS-26DEC27JACDAL-JACJDOBBINS27-80,0.09,0.1,0.0063,0.1063,0.069,-3.73,-35.06,5,False,0.877,-2.1,False,False
+JACDAL,No · J.K. Dobbins: 80+ rushing yards,no,rush_yds,J.K. Dobbins,JAC,KXNFLRSHYDS-26DEC27JACDAL-JACJDOBBINS27-80,0.91,0.92,0.006,0.926,0.931,0.5,0.54,5,False,0.877,2.1,False,True
+JACDAL,Bhayshul Tuten: 40+ rushing yards,yes,rush_yds,Bhayshul Tuten,JAC,KXNFLRSHYDS-26DEC27JACDAL-JACBTUTEN33-40,0.815,0.82,0.0108,0.8308,0.8691,3.83,4.61,8,False,0.554,5.41,True,True
+JACDAL,No · Bhayshul Tuten: 40+ rushing yards,no,rush_yds,Bhayshul Tuten,JAC,KXNFLRSHYDS-26DEC27JACDAL-JACBTUTEN33-40,0.185,0.19,0.011,0.201,0.1309,-7.01,-34.86,8,False,0.554,-5.41,False,False
+JACDAL,Bhayshul Tuten: 50+ rushing yards,yes,rush_yds,Bhayshul Tuten,JAC,KXNFLRSHYDS-26DEC27JACDAL-JACBTUTEN33-50,0.715,0.72,0.0146,0.7346,0.768,3.34,4.55,8,False,0.334,5.3,True,True
+JACDAL,No · Bhayshul Tuten: 50+ rushing yards,no,rush_yds,Bhayshul Tuten,JAC,KXNFLRSHYDS-26DEC27JACDAL-JACBTUTEN33-50,0.285,0.29,0.0147,0.3047,0.232,-7.27,-23.86,8,False,0.334,-5.3,False,False
+JACDAL,Bhayshul Tuten: 60+ rushing yards,yes,rush_yds,Bhayshul Tuten,JAC,KXNFLRSHYDS-26DEC27JACDAL-JACBTUTEN33-60,0.625,0.63,0.0167,0.6467,0.6414,-0.53,-0.82,8,False,0.153,1.64,False,True
+JACDAL,No · Bhayshul Tuten: 60+ rushing yards,no,rush_yds,Bhayshul Tuten,JAC,KXNFLRSHYDS-26DEC27JACDAL-JACBTUTEN33-60,0.375,0.38,0.0165,0.3965,0.3586,-3.79,-9.56,8,False,0.153,-1.64,False,False
+JACDAL,Bhayshul Tuten: 80+ rushing yards,yes,rush_yds,Bhayshul Tuten,JAC,KXNFLRSHYDS-26DEC27JACDAL-JACBTUTEN33-80,0.405,0.41,0.0171,0.4271,0.4029,-2.42,-5.66,8,False,0.133,-0.21,False,False
+JACDAL,No · Bhayshul Tuten: 80+ rushing yards,no,rush_yds,Bhayshul Tuten,JAC,KXNFLRSHYDS-26DEC27JACDAL-JACBTUTEN33-80,0.595,0.6,0.0169,0.6169,0.5971,-1.98,-3.2,8,False,0.133,0.21,False,False
+JACDAL,Bhayshul Tuten: 100+ rushing yards,yes,rush_yds,Bhayshul Tuten,JAC,KXNFLRSHYDS-26DEC27JACDAL-JACBTUTEN33-100,0.24,0.25,0.0133,0.2632,0.2141,-4.91,-18.66,8,False,0.355,-2.59,False,False
+JACDAL,No · Bhayshul Tuten: 100+ rushing yards,no,rush_yds,Bhayshul Tuten,JAC,KXNFLRSHYDS-26DEC27JACDAL-JACBTUTEN33-100,0.76,0.77,0.0125,0.7825,0.7859,0.34,0.43,8,False,0.355,2.59,False,True
+JACDAL,Bhayshul Tuten: 120+ rushing yards,yes,rush_yds,Bhayshul Tuten,JAC,KXNFLRSHYDS-26DEC27JACDAL-JACBTUTEN33-120,0.145,0.15,0.0089,0.1589,0.0965,-6.24,-39.27,8,False,0.536,-4.85,False,False
+JACDAL,No · Bhayshul Tuten: 120+ rushing yards,no,rush_yds,Bhayshul Tuten,JAC,KXNFLRSHYDS-26DEC27JACDAL-JACBTUTEN33-120,0.855,0.86,0.0091,0.8691,0.9035,3.44,3.96,8,False,0.536,4.85,False,True
+JACDAL,Dak Prescott: 30+ rushing yards,yes,rush_yds,Dak Prescott,DAL,KXNFLRSHYDS-26DEC27JACDAL-DALDPRESCOTT4-30,0.165,0.17,0.01,0.18,0.1465,-3.35,-18.6,8,False,0.744,-1.85,False,False
+JACDAL,No · Dak Prescott: 30+ rushing yards,no,rush_yds,Dak Prescott,DAL,KXNFLRSHYDS-26DEC27JACDAL-DALDPRESCOTT4-30,0.835,0.84,0.01,0.85,0.8535,0.35,0.41,8,False,0.744,1.85,False,True
+JACDAL,J.K. Dobbins: 40+ rushing yards,yes,rush_yds,J.K. Dobbins,JAC,KXNFLRSHYDS-26DEC27JACDAL-JACJDOBBINS27-40,0.405,0.41,0.0171,0.4271,0.376,-5.11,-11.96,8,False,0.19,-2.9,False,False
+JACDAL,No · J.K. Dobbins: 40+ rushing yards,no,rush_yds,J.K. Dobbins,JAC,KXNFLRSHYDS-26DEC27JACDAL-JACJDOBBINS27-40,0.595,0.6,0.0169,0.6169,0.624,0.71,1.16,8,False,0.19,2.9,False,False
+JACDAL,Bhayshul Tuten: 70+ rushing yards,yes,rush_yds,Bhayshul Tuten,JAC,KXNFLRSHYDS-26DEC27JACDAL-JACBTUTEN33-70,0.53,0.54,0.0178,0.5578,0.5206,-3.72,-6.66,8,False,0.0,-0.94,False,False
+JACDAL,No · Bhayshul Tuten: 70+ rushing yards,no,rush_yds,Bhayshul Tuten,JAC,KXNFLRSHYDS-26DEC27JACDAL-JACBTUTEN33-70,0.47,0.48,0.0175,0.4975,0.4794,-1.81,-3.64,8,False,0.0,0.94,False,False
+JACDAL,Javonte Williams: 80+ rushing yards,yes,rush_yds,Javonte Williams,DAL,KXNFLRSHYDS-26DEC27JACDAL-DALJWILLIAMS33-80,0.22,0.23,0.0126,0.2426,0.2066,-3.59,-14.81,8,False,0.39,-1.34,False,False
+JACDAL,No · Javonte Williams: 80+ rushing yards,no,rush_yds,Javonte Williams,DAL,KXNFLRSHYDS-26DEC27JACDAL-DALJWILLIAMS33-80,0.78,0.79,0.0117,0.8017,0.7934,-0.83,-1.03,8,False,0.39,1.34,False,True
+JACDAL,Javonte Williams: 90+ rushing yards,yes,rush_yds,Javonte Williams,DAL,KXNFLRSHYDS-26DEC27JACDAL-DALJWILLIAMS33-90,0.15,0.16,0.0095,0.1695,0.1369,-3.26,-19.24,8,False,0.507,-1.31,False,False
+JACDAL,No · Javonte Williams: 90+ rushing yards,no,rush_yds,Javonte Williams,DAL,KXNFLRSHYDS-26DEC27JACDAL-DALJWILLIAMS33-90,0.85,0.86,0.0091,0.8691,0.8631,-0.6,-0.69,8,False,0.507,1.31,False,True
+JACDAL,Chris Rodriguez Jr.: 15+ rushing yards,yes,rush_yds,Chris Rodriguez Jr.,JAC,KXNFLRSHYDS-26DEC27JACDAL-JACCRODRIGUEZ24-15,0.375,0.38,0.0165,0.3965,0.3651,-3.15,-7.94,6,False,0.389,-0.99,False,False
+JACDAL,No · Chris Rodriguez Jr.: 15+ rushing yards,no,rush_yds,Chris Rodriguez Jr.,JAC,KXNFLRSHYDS-26DEC27JACDAL-JACCRODRIGUEZ24-15,0.625,0.63,0.0167,0.6467,0.6349,-1.17,-1.81,6,False,0.389,0.99,False,True
+JACDAL,Chris Rodriguez Jr.: 10+ rushing yards,yes,rush_yds,Chris Rodriguez Jr.,JAC,KXNFLRSHYDS-26DEC27JACDAL-JACCRODRIGUEZ24-10,0.495,0.5,0.0175,0.5175,0.4979,-1.96,-3.8,6,False,0.0,0.29,False,False
+JACDAL,No · Chris Rodriguez Jr.: 10+ rushing yards,no,rush_yds,Chris Rodriguez Jr.,JAC,KXNFLRSHYDS-26DEC27JACDAL-JACCRODRIGUEZ24-10,0.505,0.51,0.0179,0.5279,0.5021,-2.58,-4.88,6,False,0.0,-0.29,False,False
+JACDAL,Chris Rodriguez Jr.: 20+ rushing yards,yes,rush_yds,Chris Rodriguez Jr.,JAC,KXNFLRSHYDS-26DEC27JACDAL-JACCRODRIGUEZ24-20,0.275,0.28,0.0143,0.2943,0.2707,-2.36,-8.02,6,False,0.669,-0.43,False,False
+JACDAL,No · Chris Rodriguez Jr.: 20+ rushing yards,no,rush_yds,Chris Rodriguez Jr.,JAC,KXNFLRSHYDS-26DEC27JACDAL-JACCRODRIGUEZ24-20,0.725,0.73,0.0138,0.7438,0.7293,-1.45,-1.95,6,False,0.669,0.43,False,True
+JACDAL,Chris Rodriguez Jr.: 25+ rushing yards,yes,rush_yds,Chris Rodriguez Jr.,JAC,KXNFLRSHYDS-26DEC27JACDAL-JACCRODRIGUEZ24-25,0.185,0.2,0.0112,0.2112,0.2141,0.29,1.37,6,False,0.887,2.91,False,False
+JACDAL,No · Chris Rodriguez Jr.: 25+ rushing yards,no,rush_yds,Chris Rodriguez Jr.,JAC,KXNFLRSHYDS-26DEC27JACDAL-JACCRODRIGUEZ24-25,0.815,0.83,0.01,0.84,0.7859,-5.41,-6.44,6,False,0.887,-2.91,False,False
+JACDAL,Javonte Williams: 50+ rushing yards,yes,rush_yds,Javonte Williams,DAL,KXNFLRSHYDS-26DEC27JACDAL-DALJWILLIAMS33-50,0.565,0.57,0.0176,0.5876,0.5544,-3.33,-5.66,8,False,0.076,-1.06,False,False
+JACDAL,No · Javonte Williams: 50+ rushing yards,no,rush_yds,Javonte Williams,DAL,KXNFLRSHYDS-26DEC27JACDAL-DALJWILLIAMS33-50,0.435,0.44,0.0173,0.4573,0.4456,-1.16,-2.54,8,False,0.076,1.06,False,False
+JACDAL,Javonte Williams: 110+ rushing yards,yes,rush_yds,Javonte Williams,DAL,KXNFLRSHYDS-26DEC27JACDAL-DALJWILLIAMS33-110,0.07,0.08,0.0052,0.0852,0.0517,-3.35,-39.32,8,False,0.707,-1.83,False,False
+JACDAL,No · Javonte Williams: 110+ rushing yards,no,rush_yds,Javonte Williams,DAL,KXNFLRSHYDS-26DEC27JACDAL-DALJWILLIAMS33-110,0.93,0.94,0.004,0.944,0.9483,0.43,0.46,8,False,0.707,1.83,False,True
+JACDAL,Javonte Williams: 40+ rushing yards,yes,rush_yds,Javonte Williams,DAL,KXNFLRSHYDS-26DEC27JACDAL-DALJWILLIAMS33-40,0.68,0.69,0.015,0.705,0.6837,-2.13,-3.02,8,False,0.297,0.37,False,True
+JACDAL,No · Javonte Williams: 40+ rushing yards,no,rush_yds,Javonte Williams,DAL,KXNFLRSHYDS-26DEC27JACDAL-DALJWILLIAMS33-40,0.32,0.33,0.0157,0.3457,0.3163,-2.94,-8.5,8,False,0.297,-0.37,False,False
+JACDAL,Dak Prescott: 250+ passing yards,yes,pass_yds,Dak Prescott,DAL,KXNFLPASSYDS-26DEC27JACDAL-DALDPRESCOTT4-250,0.615,0.62,0.0169,0.6369,0.5967,-4.02,-6.31,8,False,0.077,-1.83,False,False
+JACDAL,No · Dak Prescott: 250+ passing yards,no,pass_yds,Dak Prescott,DAL,KXNFLPASSYDS-26DEC27JACDAL-DALDPRESCOTT4-250,0.385,0.39,0.0168,0.4068,0.4033,-0.35,-0.86,8,False,0.077,1.83,False,False
+JACDAL,Trevor Lawrence: 275+ passing yards,yes,pass_yds,Trevor Lawrence,JAC,KXNFLPASSYDS-26DEC27JACDAL-JACTLAWRENCE16-275,0.415,0.42,0.0174,0.4374,0.4178,-1.96,-4.48,8,False,0.06,0.28,False,False
+JACDAL,No · Trevor Lawrence: 275+ passing yards,no,pass_yds,Trevor Lawrence,JAC,KXNFLPASSYDS-26DEC27JACDAL-JACTLAWRENCE16-275,0.585,0.59,0.0175,0.6075,0.5822,-2.53,-4.17,8,False,0.06,-0.28,False,False
+JACDAL,Trevor Lawrence: 225+ passing yards,yes,pass_yds,Trevor Lawrence,JAC,KXNFLPASSYDS-26DEC27JACDAL-JACTLAWRENCE16-225,0.685,0.69,0.015,0.705,0.6695,-3.55,-5.04,8,False,0.14,-1.55,False,False
+JACDAL,No · Trevor Lawrence: 225+ passing yards,no,pass_yds,Trevor Lawrence,JAC,KXNFLPASSYDS-26DEC27JACDAL-JACTLAWRENCE16-225,0.315,0.32,0.0155,0.3355,0.3305,-0.5,-1.49,8,False,0.14,1.55,False,False
+JACDAL,Trevor Lawrence: 200+ passing yards,yes,pass_yds,Trevor Lawrence,JAC,KXNFLPASSYDS-26DEC27JACDAL-JACTLAWRENCE16-200,0.795,0.8,0.0117,0.8117,0.7664,-4.53,-5.58,8,False,0.258,-2.86,False,False
+JACDAL,No · Trevor Lawrence: 200+ passing yards,no,pass_yds,Trevor Lawrence,JAC,KXNFLPASSYDS-26DEC27JACDAL-JACTLAWRENCE16-200,0.205,0.21,0.0117,0.2217,0.2336,1.19,5.37,8,False,0.258,2.86,False,False
+JACDAL,Trevor Lawrence: 300+ passing yards,yes,pass_yds,Trevor Lawrence,JAC,KXNFLPASSYDS-26DEC27JACDAL-JACTLAWRENCE16-300,0.295,0.3,0.0148,0.3148,0.2966,-1.83,-5.8,8,False,0.147,0.16,False,False
+JACDAL,No · Trevor Lawrence: 300+ passing yards,no,pass_yds,Trevor Lawrence,JAC,KXNFLPASSYDS-26DEC27JACDAL-JACTLAWRENCE16-300,0.705,0.71,0.015,0.725,0.7034,-2.16,-2.98,8,False,0.147,-0.16,False,False
+JACDAL,Trevor Lawrence: 250+ passing yards,yes,pass_yds,Trevor Lawrence,JAC,KXNFLPASSYDS-26DEC27JACDAL-JACTLAWRENCE16-250,0.555,0.56,0.0176,0.5776,0.5644,-1.32,-2.29,8,False,0.035,0.94,False,False
+JACDAL,No · Trevor Lawrence: 250+ passing yards,no,pass_yds,Trevor Lawrence,JAC,KXNFLPASSYDS-26DEC27JACDAL-JACTLAWRENCE16-250,0.445,0.45,0.0177,0.4677,0.4356,-3.21,-6.87,8,False,0.035,-0.94,False,False
+JACDAL,Trevor Lawrence: 175+ passing yards,yes,pass_yds,Trevor Lawrence,JAC,KXNFLPASSYDS-26DEC27JACDAL-JACTLAWRENCE16-175,0.875,0.88,0.0082,0.8882,0.8481,-4.01,-4.51,8,False,0.391,-2.69,False,False
+JACDAL,No · Trevor Lawrence: 175+ passing yards,no,pass_yds,Trevor Lawrence,JAC,KXNFLPASSYDS-26DEC27JACDAL-JACTLAWRENCE16-175,0.125,0.13,0.008,0.138,0.1519,1.39,10.04,8,False,0.391,2.69,False,False
+JACDAL,Trevor Lawrence: 325+ passing yards,yes,pass_yds,Trevor Lawrence,JAC,KXNFLPASSYDS-26DEC27JACDAL-JACTLAWRENCE16-325,0.195,0.2,0.0112,0.2112,0.1896,-2.16,-10.25,8,False,0.227,-0.54,False,False
+JACDAL,No · Trevor Lawrence: 325+ passing yards,no,pass_yds,Trevor Lawrence,JAC,KXNFLPASSYDS-26DEC27JACDAL-JACTLAWRENCE16-325,0.805,0.81,0.0108,0.8208,0.8104,-1.04,-1.27,8,False,0.227,0.54,False,True
+JACDAL,Trevor Lawrence: 350+ passing yards,yes,pass_yds,Trevor Lawrence,JAC,KXNFLPASSYDS-26DEC27JACDAL-JACTLAWRENCE16-350,0.11,0.12,0.0075,0.1275,0.1287,0.12,0.96,3,False,0.301,1.87,False,False
+JACDAL,No · Trevor Lawrence: 350+ passing yards,no,pass_yds,Trevor Lawrence,JAC,KXNFLPASSYDS-26DEC27JACDAL-JACTLAWRENCE16-350,0.89,0.9,0.0064,0.9064,0.8713,-3.51,-3.87,3,False,0.301,-1.87,False,False
+JACDAL,Dak Prescott: 200+ passing yards,yes,pass_yds,Dak Prescott,DAL,KXNFLPASSYDS-26DEC27JACDAL-DALDPRESCOTT4-200,0.825,0.83,0.01,0.84,0.7996,-4.04,-4.81,8,False,0.299,-2.54,False,False
+JACDAL,No · Dak Prescott: 200+ passing yards,no,pass_yds,Dak Prescott,DAL,KXNFLPASSYDS-26DEC27JACDAL-DALDPRESCOTT4-200,0.175,0.18,0.0104,0.1904,0.2004,1.0,5.27,8,False,0.299,2.54,False,False
+JACDAL,Dak Prescott: 300+ passing yards,yes,pass_yds,Dak Prescott,DAL,KXNFLPASSYDS-26DEC27JACDAL-DALDPRESCOTT4-300,0.335,0.34,0.0159,0.3559,0.3496,-0.63,-1.76,8,False,0.105,1.46,False,False
+JACDAL,No · Dak Prescott: 300+ passing yards,no,pass_yds,Dak Prescott,DAL,KXNFLPASSYDS-26DEC27JACDAL-DALDPRESCOTT4-300,0.665,0.67,0.0157,0.6857,0.6504,-3.53,-5.15,8,False,0.105,-1.46,False,False
+JACDAL,Dak Prescott: 175+ passing yards,yes,pass_yds,Dak Prescott,DAL,KXNFLPASSYDS-26DEC27JACDAL-DALDPRESCOTT4-175,0.895,0.9,0.0064,0.9064,0.8624,-4.4,-4.85,4,False,0.433,-3.26,False,False
+JACDAL,No · Dak Prescott: 175+ passing yards,no,pass_yds,Dak Prescott,DAL,KXNFLPASSYDS-26DEC27JACDAL-DALDPRESCOTT4-175,0.105,0.11,0.0069,0.1169,0.1376,2.07,17.74,4,False,0.433,3.26,False,False
+JACDAL,Dak Prescott: 275+ passing yards,yes,pass_yds,Dak Prescott,DAL,KXNFLPASSYDS-26DEC27JACDAL-DALDPRESCOTT4-275,0.465,0.47,0.0176,0.4876,0.4745,-1.31,-2.69,8,False,0.018,0.95,False,False
+JACDAL,No · Dak Prescott: 275+ passing yards,no,pass_yds,Dak Prescott,DAL,KXNFLPASSYDS-26DEC27JACDAL-DALDPRESCOTT4-275,0.535,0.54,0.0178,0.5578,0.5255,-3.23,-5.79,8,False,0.018,-0.95,False,False
+JACDAL,Dak Prescott: 325+ passing yards,yes,pass_yds,Dak Prescott,DAL,KXNFLPASSYDS-26DEC27JACDAL-DALDPRESCOTT4-325,0.225,0.23,0.0126,0.2426,0.2366,-0.59,-2.45,8,False,0.185,1.16,False,False
+JACDAL,No · Dak Prescott: 325+ passing yards,no,pass_yds,Dak Prescott,DAL,KXNFLPASSYDS-26DEC27JACDAL-DALDPRESCOTT4-325,0.775,0.78,0.0125,0.7925,0.7634,-2.91,-3.67,8,False,0.185,-1.16,False,False
+JACDAL,Dak Prescott: 350+ passing yards,yes,pass_yds,Dak Prescott,DAL,KXNFLPASSYDS-26DEC27JACDAL-DALDPRESCOTT4-350,0.135,0.14,0.0085,0.1485,0.1612,1.28,8.59,8,False,0.259,2.62,False,False
+JACDAL,No · Dak Prescott: 350+ passing yards,no,pass_yds,Dak Prescott,DAL,KXNFLPASSYDS-26DEC27JACDAL-DALDPRESCOTT4-350,0.865,0.87,0.0082,0.8782,0.8388,-3.94,-4.49,8,False,0.259,-2.62,False,False
+JACDAL,Dak Prescott: 225+ passing yards,yes,pass_yds,Dak Prescott,DAL,KXNFLPASSYDS-26DEC27JACDAL-DALDPRESCOTT4-225,0.725,0.73,0.0138,0.7438,0.7093,-3.46,-4.65,8,False,0.182,-1.57,False,False
+JACDAL,No · Dak Prescott: 225+ passing yards,no,pass_yds,Dak Prescott,DAL,KXNFLPASSYDS-26DEC27JACDAL-DALDPRESCOTT4-225,0.275,0.28,0.0143,0.2943,0.2907,-0.35,-1.2,8,False,0.182,1.57,False,False
+JACDAL,Javonte Williams: 100+ rushing and receiving yards combined,yes,rr_yds,Javonte Williams,DAL,KXNFLRRYDS-26DEC27JACDAL-DALJWILLIAMS33-100,0.235,0.25,0.0133,0.2632,0.1709,-9.24,-35.08,5,False,0.313,-6.41,False,False
+JACDAL,No · Javonte Williams: 100+ rushing and receiving yards combined,no,rr_yds,Javonte Williams,DAL,KXNFLRRYDS-26DEC27JACDAL-DALJWILLIAMS33-100,0.765,0.78,0.0125,0.7925,0.8291,3.66,4.62,5,False,0.313,6.41,True,True
+JACDAL,Javonte Williams: 80+ rushing and receiving yards combined,yes,rr_yds,Javonte Williams,DAL,KXNFLRRYDS-26DEC27JACDAL-DALJWILLIAMS33-80,0.425,0.43,0.0174,0.4474,0.3879,-5.95,-13.29,5,False,0.091,-3.71,False,False
+JACDAL,No · Javonte Williams: 80+ rushing and receiving yards combined,no,rr_yds,Javonte Williams,DAL,KXNFLRRYDS-26DEC27JACDAL-DALJWILLIAMS33-80,0.575,0.58,0.0171,0.5971,0.6121,1.5,2.51,5,False,0.091,3.71,False,False
+JACDAL,Javonte Williams: 130+ rushing and receiving yards combined,yes,rr_yds,Javonte Williams,DAL,KXNFLRRYDS-26DEC27JACDAL-DALJWILLIAMS33-130,0.08,0.1,0.0063,0.1063,0.035,-7.13,-67.09,5,False,0.574,-4.5,False,False
+JACDAL,No · Javonte Williams: 130+ rushing and receiving yards combined,no,rr_yds,Javonte Williams,DAL,KXNFLRRYDS-26DEC27JACDAL-DALJWILLIAMS33-130,0.92,0.94,0.004,0.944,0.965,2.1,2.23,5,False,0.574,4.5,False,True
+JACDAL,Bhayshul Tuten: 110+ rushing and receiving yards combined,yes,rr_yds,Bhayshul Tuten,JAC,KXNFLRRYDS-26DEC27JACDAL-JACBTUTEN33-110,0.325,0.33,0.0157,0.3457,0.2728,-7.28,-21.07,5,False,0.211,-5.22,False,False
+JACDAL,No · Bhayshul Tuten: 110+ rushing and receiving yards combined,no,rr_yds,Bhayshul Tuten,JAC,KXNFLRRYDS-26DEC27JACDAL-JACBTUTEN33-110,0.675,0.68,0.0157,0.6957,0.7272,3.14,4.52,5,False,0.211,5.22,True,True
+JACDAL,Bhayshul Tuten: 140+ rushing and receiving yards combined,yes,rr_yds,Bhayshul Tuten,JAC,KXNFLRRYDS-26DEC27JACDAL-JACBTUTEN33-140,0.14,0.16,0.0095,0.1695,0.0696,-9.99,-58.93,5,False,0.451,-7.04,False,False
+JACDAL,No · Bhayshul Tuten: 140+ rushing and receiving yards combined,no,rr_yds,Bhayshul Tuten,JAC,KXNFLRRYDS-26DEC27JACDAL-JACBTUTEN33-140,0.86,0.88,0.0082,0.8882,0.9304,4.22,4.75,5,False,0.451,7.04,True,True
+JACDAL,Bhayshul Tuten: 90+ rushing and receiving yards combined,yes,rr_yds,Bhayshul Tuten,JAC,KXNFLRRYDS-26DEC27JACDAL-JACBTUTEN33-90,0.495,0.5,0.0175,0.5175,0.4928,-2.47,-4.78,5,False,0.011,-0.22,False,False
+JACDAL,No · Bhayshul Tuten: 90+ rushing and receiving yards combined,no,rr_yds,Bhayshul Tuten,JAC,KXNFLRRYDS-26DEC27JACDAL-JACBTUTEN33-90,0.505,0.51,0.0179,0.5279,0.5072,-2.07,-3.91,5,False,0.011,0.22,False,False
+JACDAL,Ameer Abdullah: 1+ touchdowns,yes,td,Ameer Abdullah,JAC,KXNFLTD-26DEC27JACDAL-JACAABDULLAH20-1,0.045,0.05,0.0034,0.0534,0.0691,1.58,29.6,6,True,0.0,2.41,False,False
+JACDAL,No · Ameer Abdullah: 1+ touchdowns,no,td,Ameer Abdullah,JAC,KXNFLTD-26DEC27JACDAL-JACAABDULLAH20-1,0.955,0.96,0.003,0.963,0.9309,-3.21,-3.34,6,True,0.0,-2.41,False,False
+JACDAL,Tyler Goodson: 1+ touchdowns,yes,td,Tyler Goodson,DAL,KXNFLTD-26DEC27JACDAL-DALTGOODSON32-1,0.075,0.1,0.0063,0.1063,0.1129,0.66,6.19,6,True,0.0,3.79,False,False
+JACDAL,No · Tyler Goodson: 1+ touchdowns,no,td,Tyler Goodson,DAL,KXNFLTD-26DEC27JACDAL-DALTGOODSON32-1,0.925,0.95,0.004,0.954,0.8871,-6.69,-7.01,6,True,0.0,-3.79,False,False
+JACDAL,Tyler Goodson: 2+ touchdowns,yes,td,Tyler Goodson,DAL,KXNFLTD-26DEC27JACDAL-DALTGOODSON32-2,0.015,0.02,0.0014,0.0214,0.0066,-1.47,-68.99,6,True,0.3,-0.84,False,False
+JACDAL,No · Tyler Goodson: 2+ touchdowns,no,td,Tyler Goodson,DAL,KXNFLTD-26DEC27JACDAL-DALTGOODSON32-2,0.985,0.99,0.001,0.991,0.9934,0.24,0.24,6,True,0.3,0.84,False,False
+JACDAL,Josh Cameron: 2+ touchdowns,yes,td,Josh Cameron,JAC,KXNFLTD-26DEC27JACDAL-JACJCAMERON19-2,0.025,0.03,0.002,0.032,0.0209,-1.11,-34.62,6,True,0.3,-0.41,False,False
+JACDAL,No · Josh Cameron: 2+ touchdowns,no,td,Josh Cameron,JAC,KXNFLTD-26DEC27JACDAL-JACJCAMERON19-2,0.975,0.98,0.002,0.982,0.9791,-0.29,-0.3,6,True,0.3,0.41,False,False
+JACDAL,J.K. Dobbins: 3+ touchdowns,yes,td,J.K. Dobbins,JAC,KXNFLTD-26DEC27JACDAL-JACJDOBBINS27-3,0.005,0.01,0.0007,0.0107,0.0033,-0.74,-69.2,6,True,0.3,-0.17,False,False
+JACDAL,Ryan Flournoy: 1+ touchdowns,yes,td,Ryan Flournoy,DAL,KXNFLTD-26DEC27JACDAL-DALRFLOURNOY19-1,0.225,0.23,0.0126,0.2426,0.2253,-1.72,-7.11,6,True,0.0,0.03,False,False
+JACDAL,No · Ryan Flournoy: 1+ touchdowns,no,td,Ryan Flournoy,DAL,KXNFLTD-26DEC27JACDAL-DALRFLOURNOY19-1,0.775,0.78,0.0125,0.7925,0.7747,-1.78,-2.25,6,True,0.0,-0.03,False,False
+JACDAL,Ryan Flournoy: 2+ touchdowns,yes,td,Ryan Flournoy,DAL,KXNFLTD-26DEC27JACDAL-DALRFLOURNOY19-2,0.025,0.03,0.002,0.032,0.0276,-0.45,-13.98,6,True,0.3,0.26,False,False
+JACDAL,No · Ryan Flournoy: 2+ touchdowns,no,td,Ryan Flournoy,DAL,KXNFLTD-26DEC27JACDAL-DALRFLOURNOY19-2,0.975,0.98,0.002,0.982,0.9724,-0.96,-0.97,6,True,0.3,-0.26,False,False
+JACDAL,CeeDee Lamb: 1+ touchdowns,yes,td,CeeDee Lamb,DAL,KXNFLTD-26DEC27JACDAL-DALCLAMB88-1,0.525,0.53,0.0178,0.5478,0.514,-3.38,-6.17,7,True,0.0,-1.1,False,False
+JACDAL,No · CeeDee Lamb: 1+ touchdowns,no,td,CeeDee Lamb,DAL,KXNFLTD-26DEC27JACDAL-DALCLAMB88-1,0.475,0.48,0.0175,0.4975,0.486,-1.15,-2.31,7,True,0.0,1.1,False,False
+JACDAL,CeeDee Lamb: 3+ touchdowns,yes,td,CeeDee Lamb,DAL,KXNFLTD-26DEC27JACDAL-DALCLAMB88-3,0.025,0.03,0.002,0.032,0.0369,0.48,15.02,7,True,0.3,1.19,False,False
+JACDAL,No · CeeDee Lamb: 3+ touchdowns,no,td,CeeDee Lamb,DAL,KXNFLTD-26DEC27JACDAL-DALCLAMB88-3,0.975,0.98,0.002,0.982,0.9631,-1.89,-1.92,7,True,0.3,-1.19,False,False
+JACDAL,George Pickens: 1+ touchdowns,yes,td,George Pickens,DAL,KXNFLTD-26DEC27JACDAL-DALGPICKENS3-1,0.415,0.42,0.0174,0.4374,0.4121,-2.53,-5.79,7,True,0.0,-0.29,False,False
+JACDAL,No · George Pickens: 1+ touchdowns,no,td,George Pickens,DAL,KXNFLTD-26DEC27JACDAL-DALGPICKENS3-1,0.585,0.59,0.0175,0.6075,0.5879,-1.96,-3.22,7,True,0.0,0.29,False,False
+JACDAL,George Pickens: 3+ touchdowns,yes,td,George Pickens,DAL,KXNFLTD-26DEC27JACDAL-DALGPICKENS3-3,0.015,0.02,0.0014,0.0214,0.0169,-0.45,-20.96,7,True,0.3,0.19,False,False
+JACDAL,No · George Pickens: 3+ touchdowns,no,td,George Pickens,DAL,KXNFLTD-26DEC27JACDAL-DALGPICKENS3-3,0.985,0.99,0.001,0.991,0.9831,-0.79,-0.8,7,True,0.3,-0.19,False,False
+JACDAL,Dak Prescott: 1+ touchdowns,yes,td,Dak Prescott,DAL,KXNFLTD-26DEC27JACDAL-DALDPRESCOTT4-1,0.195,0.2,0.0112,0.2112,0.1928,-1.84,-8.73,6,True,0.0,-0.22,False,False
+JACDAL,No · Dak Prescott: 1+ touchdowns,no,td,Dak Prescott,DAL,KXNFLTD-26DEC27JACDAL-DALDPRESCOTT4-1,0.805,0.81,0.0108,0.8208,0.8072,-1.36,-1.66,6,True,0.0,0.22,False,False
+JACDAL,Luke Schoonmaker: 1+ touchdowns,yes,td,Luke Schoonmaker,DAL,KXNFLTD-26DEC27JACDAL-DALLSCHOONMAKER86-1,0.045,0.05,0.0034,0.0534,0.0625,0.92,17.22,6,True,0.0,1.75,False,False
+JACDAL,No · Luke Schoonmaker: 1+ touchdowns,no,td,Luke Schoonmaker,DAL,KXNFLTD-26DEC27JACDAL-DALLSCHOONMAKER86-1,0.955,0.96,0.003,0.963,0.9375,-2.55,-2.65,6,True,0.0,-1.75,False,False
+JACDAL,Brevyn Spann-Ford: 2+ touchdowns,yes,td,Brevyn Spann-Ford,DAL,KXNFLTD-26DEC27JACDAL-DALBSPANNFORD89-2,0.025,0.03,0.002,0.032,0.0154,-1.67,-52.07,6,True,0.3,-0.96,False,False
+JACDAL,No · Brevyn Spann-Ford: 2+ touchdowns,no,td,Brevyn Spann-Ford,DAL,KXNFLTD-26DEC27JACDAL-DALBSPANNFORD89-2,0.975,0.98,0.002,0.982,0.9846,0.26,0.27,6,True,0.3,0.96,False,False
+JACDAL,Javonte Williams: 2+ touchdowns,yes,td,Javonte Williams,DAL,KXNFLTD-26DEC27JACDAL-DALJWILLIAMS33-2,0.255,0.26,0.0137,0.2737,0.2629,-1.07,-3.93,7,True,0.3,0.79,False,False
+JACDAL,No · Javonte Williams: 2+ touchdowns,no,td,Javonte Williams,DAL,KXNFLTD-26DEC27JACDAL-DALJWILLIAMS33-2,0.745,0.75,0.0138,0.7638,0.7371,-2.68,-3.51,7,True,0.3,-0.79,False,False
+JACDAL,Javonte Williams: 3+ touchdowns,yes,td,Javonte Williams,DAL,KXNFLTD-26DEC27JACDAL-DALJWILLIAMS33-3,0.065,0.07,0.0046,0.0746,0.0799,0.54,7.2,7,True,0.3,1.49,False,False
+JACDAL,No · Javonte Williams: 3+ touchdowns,no,td,Javonte Williams,DAL,KXNFLTD-26DEC27JACDAL-DALJWILLIAMS33-3,0.935,0.94,0.004,0.944,0.9201,-2.39,-2.54,7,True,0.3,-1.49,False,False
+JACDAL,Josh Cameron: 1+ touchdowns,yes,td,Josh Cameron,JAC,KXNFLTD-26DEC27JACDAL-JACJCAMERON19-1,0.175,0.18,0.0104,0.1904,0.1971,0.67,3.54,6,True,0.0,2.21,False,False
+JACDAL,No · Josh Cameron: 1+ touchdowns,no,td,Josh Cameron,JAC,KXNFLTD-26DEC27JACDAL-JACJCAMERON19-1,0.825,0.83,0.01,0.84,0.8029,-3.71,-4.42,6,True,0.0,-2.21,False,False
+JACDAL,J.K. Dobbins: 1+ touchdowns,yes,td,J.K. Dobbins,JAC,KXNFLTD-26DEC27JACDAL-JACJDOBBINS27-1,0.255,0.26,0.0137,0.2737,0.2514,-2.23,-8.16,6,True,0.0,-0.36,False,False
+JACDAL,No · J.K. Dobbins: 1+ touchdowns,no,td,J.K. Dobbins,JAC,KXNFLTD-26DEC27JACDAL-JACJDOBBINS27-1,0.745,0.75,0.0138,0.7638,0.7486,-1.52,-1.99,6,True,0.0,0.36,False,False
+JACDAL,J.K. Dobbins: 2+ touchdowns,yes,td,J.K. Dobbins,JAC,KXNFLTD-26DEC27JACDAL-JACJDOBBINS27-2,0.045,0.05,0.0034,0.0534,0.0348,-1.86,-34.86,6,True,0.3,-1.02,False,False
+JACDAL,No · J.K. Dobbins: 2+ touchdowns,no,td,J.K. Dobbins,JAC,KXNFLTD-26DEC27JACDAL-JACJDOBBINS27-2,0.955,0.96,0.003,0.963,0.9652,0.22,0.23,6,True,0.3,1.02,False,False
+JACDAL,Jakobi Meyers: 1+ touchdowns,yes,td,Jakobi Meyers,JAC,KXNFLTD-26DEC27JACDAL-JACJMEYERS3-1,0.365,0.37,0.0167,0.3867,0.3622,-2.44,-6.32,6,True,0.0,-0.28,False,False
+JACDAL,No · Jakobi Meyers: 1+ touchdowns,no,td,Jakobi Meyers,JAC,KXNFLTD-26DEC27JACDAL-JACJMEYERS3-1,0.635,0.64,0.0167,0.6567,0.6378,-1.89,-2.88,6,True,0.0,0.28,False,False
+JACDAL,Jakobi Meyers: 2+ touchdowns,yes,td,Jakobi Meyers,JAC,KXNFLTD-26DEC27JACDAL-JACJMEYERS3-2,0.06,0.07,0.0046,0.0746,0.0755,0.09,1.2,6,True,0.3,1.55,False,False
+JACDAL,No · Jakobi Meyers: 2+ touchdowns,no,td,Jakobi Meyers,JAC,KXNFLTD-26DEC27JACDAL-JACJMEYERS3-2,0.94,0.95,0.004,0.954,0.9245,-2.95,-3.09,6,True,0.3,-1.55,False,False
+JACDAL,Chris Rodriguez Jr.: 2+ touchdowns,yes,td,Chris Rodriguez Jr.,JAC,KXNFLTD-26DEC27JACDAL-JACCRODRIGUEZ24-2,0.015,0.02,0.0014,0.0214,0.0094,-1.2,-56.15,6,True,0.3,-0.56,False,False
+JACDAL,No · Chris Rodriguez Jr.: 2+ touchdowns,no,td,Chris Rodriguez Jr.,JAC,KXNFLTD-26DEC27JACDAL-JACCRODRIGUEZ24-2,0.985,0.99,0.001,0.991,0.9906,-0.04,-0.04,6,True,0.3,0.56,False,False
+JACDAL,Brenton Strange: 1+ touchdowns,yes,td,Brenton Strange,JAC,KXNFLTD-26DEC27JACDAL-JACBSTRANGE85-1,0.225,0.23,0.0126,0.2426,0.2232,-1.94,-7.99,6,True,0.0,-0.18,False,False
+JACDAL,No · Brenton Strange: 1+ touchdowns,no,td,Brenton Strange,JAC,KXNFLTD-26DEC27JACDAL-JACBSTRANGE85-1,0.775,0.78,0.0125,0.7925,0.7768,-1.57,-1.98,6,True,0.0,0.18,False,False
+JACDAL,Brenton Strange: 2+ touchdowns,yes,td,Brenton Strange,JAC,KXNFLTD-26DEC27JACDAL-JACBSTRANGE85-2,0.03,0.04,0.0027,0.0427,0.0271,-1.56,-36.48,6,True,0.3,-0.29,False,False
+JACDAL,No · Brenton Strange: 2+ touchdowns,no,td,Brenton Strange,JAC,KXNFLTD-26DEC27JACDAL-JACBSTRANGE85-2,0.97,0.98,0.002,0.982,0.9729,-0.91,-0.93,6,True,0.3,0.29,False,False
+JACDAL,Brian Thomas Jr.: 1+ touchdowns,yes,td,Brian Thomas Jr.,JAC,KXNFLTD-26DEC27JACDAL-JACBTHOMAS7-1,0.165,0.17,0.01,0.18,0.1659,-1.41,-7.82,6,True,0.0,0.09,False,False
+JACDAL,No · Brian Thomas Jr.: 1+ touchdowns,no,td,Brian Thomas Jr.,JAC,KXNFLTD-26DEC27JACDAL-JACBTHOMAS7-1,0.835,0.84,0.01,0.85,0.8341,-1.59,-1.87,6,True,0.0,-0.09,False,False
+JACDAL,Brian Thomas Jr.: 2+ touchdowns,yes,td,Brian Thomas Jr.,JAC,KXNFLTD-26DEC27JACDAL-JACBTHOMAS7-2,0.015,0.02,0.0014,0.0214,0.0146,-0.68,-31.62,6,True,0.3,-0.04,False,False
+JACDAL,No · Brian Thomas Jr.: 2+ touchdowns,no,td,Brian Thomas Jr.,JAC,KXNFLTD-26DEC27JACDAL-JACBTHOMAS7-2,0.985,0.99,0.001,0.991,0.9854,-0.56,-0.57,6,True,0.3,0.04,False,False
+JACDAL,Bhayshul Tuten: 1+ touchdowns,yes,td,Bhayshul Tuten,JAC,KXNFLTD-26DEC27JACDAL-JACBTUTEN33-1,0.625,0.63,0.0167,0.6467,0.6172,-2.95,-4.56,7,True,0.0,-0.78,False,False
+JACDAL,No · Bhayshul Tuten: 1+ touchdowns,no,td,Bhayshul Tuten,JAC,KXNFLTD-26DEC27JACDAL-JACBTUTEN33-1,0.375,0.38,0.0165,0.3965,0.3828,-1.37,-3.46,7,True,0.0,0.78,False,False
+JACDAL,Bhayshul Tuten: 2+ touchdowns,yes,td,Bhayshul Tuten,JAC,KXNFLTD-26DEC27JACDAL-JACBTUTEN33-2,0.235,0.24,0.0129,0.2529,0.2496,-0.33,-1.3,7,True,0.3,1.46,False,False
+JACDAL,No · Bhayshul Tuten: 2+ touchdowns,no,td,Bhayshul Tuten,JAC,KXNFLTD-26DEC27JACDAL-JACBTUTEN33-2,0.765,0.77,0.0125,0.7825,0.7504,-3.21,-4.11,7,True,0.3,-1.46,False,False
+JACDAL,Bhayshul Tuten: 3+ touchdowns,yes,td,Bhayshul Tuten,JAC,KXNFLTD-26DEC27JACDAL-JACBTUTEN33-3,0.055,0.06,0.004,0.064,0.0732,0.92,14.34,7,True,0.3,1.82,False,False
+JACDAL,No · Bhayshul Tuten: 3+ touchdowns,no,td,Bhayshul Tuten,JAC,KXNFLTD-26DEC27JACDAL-JACBTUTEN33-3,0.945,0.95,0.004,0.954,0.9268,-2.72,-2.85,7,True,0.3,-1.82,False,False
+JACDAL,Parker Washington: 1+ touchdowns,yes,td,Parker Washington,JAC,KXNFLTD-26DEC27JACDAL-JACPWASHINGTON11-1,0.495,0.5,0.0175,0.5175,0.4878,-2.97,-5.73,7,True,0.0,-0.72,False,False
+JACDAL,No · Parker Washington: 1+ touchdowns,no,td,Parker Washington,JAC,KXNFLTD-26DEC27JACDAL-JACPWASHINGTON11-1,0.505,0.51,0.0179,0.5279,0.5122,-1.57,-2.98,7,True,0.0,0.72,False,False
+JACDAL,Parker Washington: 3+ touchdowns,yes,td,Parker Washington,JAC,KXNFLTD-26DEC27JACDAL-JACPWASHINGTON11-3,0.025,0.03,0.002,0.032,0.0308,-0.13,-3.99,7,True,0.3,0.58,False,False
+JACDAL,No · Parker Washington: 3+ touchdowns,no,td,Parker Washington,JAC,KXNFLTD-26DEC27JACDAL-JACPWASHINGTON11-3,0.975,0.98,0.002,0.982,0.9692,-1.28,-1.3,7,True,0.3,-0.58,False,False
+JACDAL,James Mitchell: 1+ touchdowns,yes,td,James Mitchell,DAL,KXNFLTD-26DEC27JACDAL-DALJMITCHELL84-1,0.025,0.03,0.002,0.032,0.0502,1.82,56.75,6,True,0.0,2.52,False,False
+JACDAL,No · James Mitchell: 1+ touchdowns,no,td,James Mitchell,DAL,KXNFLTD-26DEC27JACDAL-DALJMITCHELL84-1,0.975,0.98,0.002,0.982,0.9498,-3.22,-3.28,6,True,0.0,-2.52,False,False
+JACDAL,CJ Williams: 1+ touchdowns,yes,td,CJ Williams,JAC,KXNFLTD-26DEC27JACDAL-JACCWILLIAMS18-1,0.065,0.07,0.0046,0.0746,0.0848,1.02,13.64,5,True,0.0,1.98,False,False
+JACDAL,No · CJ Williams: 1+ touchdowns,no,td,CJ Williams,JAC,KXNFLTD-26DEC27JACDAL-JACCWILLIAMS18-1,0.935,0.94,0.004,0.944,0.9152,-2.88,-3.05,5,True,0.0,-1.98,False,False
+JACDAL,CJ Williams: 2+ touchdowns,yes,td,CJ Williams,JAC,KXNFLTD-26DEC27JACDAL-JACCWILLIAMS18-2,0.005,0.01,0.0007,0.0107,0.0039,-0.68,-63.81,5,True,0.3,-0.11,False,False
+JACDAL,Trevor Lawrence: 1+ touchdowns,yes,td,Trevor Lawrence,JAC,KXNFLTD-26DEC27JACDAL-JACTLAWRENCE16-1,0.205,0.21,0.0117,0.2217,0.1984,-2.33,-10.51,6,True,0.0,-0.66,False,False
+JACDAL,No · Trevor Lawrence: 1+ touchdowns,no,td,Trevor Lawrence,JAC,KXNFLTD-26DEC27JACDAL-JACTLAWRENCE16-1,0.795,0.8,0.0117,0.8117,0.8016,-1.01,-1.24,6,True,0.0,0.66,False,False
+JACDAL,Trevor Lawrence: 2+ touchdowns,yes,td,Trevor Lawrence,JAC,KXNFLTD-26DEC27JACDAL-JACTLAWRENCE16-2,0.025,0.03,0.002,0.032,0.0213,-1.07,-33.48,6,True,0.3,-0.37,False,False
+JACDAL,No · Trevor Lawrence: 2+ touchdowns,no,td,Trevor Lawrence,JAC,KXNFLTD-26DEC27JACDAL-JACTLAWRENCE16-2,0.975,0.98,0.002,0.982,0.9787,-0.33,-0.34,6,True,0.3,0.37,False,False
+JACDAL,CeeDee Lamb: 2+ touchdowns,yes,td,CeeDee Lamb,DAL,KXNFLTD-26DEC27JACDAL-DALCLAMB88-2,0.155,0.16,0.0095,0.1695,0.1634,-0.61,-3.62,7,True,0.3,0.84,False,False
+JACDAL,No · CeeDee Lamb: 2+ touchdowns,no,td,CeeDee Lamb,DAL,KXNFLTD-26DEC27JACDAL-DALCLAMB88-2,0.845,0.85,0.0091,0.8591,0.8366,-2.25,-2.62,7,True,0.3,-0.84,False,False
+JACDAL,Jonathan Mingo: 1+ touchdowns,yes,td,Jonathan Mingo,DAL,KXNFLTD-26DEC27JACDAL-DALJMINGO18-1,0.035,0.04,0.0027,0.0427,0.0556,1.29,30.23,6,True,0.0,2.06,False,False
+JACDAL,No · Jonathan Mingo: 1+ touchdowns,no,td,Jonathan Mingo,DAL,KXNFLTD-26DEC27JACDAL-DALJMINGO18-1,0.965,0.97,0.003,0.973,0.9444,-2.86,-2.94,6,True,0.0,-2.06,False,False
+JACDAL,George Pickens: 2+ touchdowns,yes,td,George Pickens,DAL,KXNFLTD-26DEC27JACDAL-DALGPICKENS3-2,0.09,0.1,0.0063,0.1063,0.0999,-0.64,-6.05,7,True,0.3,0.99,False,False
+JACDAL,No · George Pickens: 2+ touchdowns,no,td,George Pickens,DAL,KXNFLTD-26DEC27JACDAL-DALGPICKENS3-2,0.91,0.92,0.006,0.926,0.9001,-2.59,-2.79,7,True,0.3,-0.99,False,False
+JACDAL,Brevyn Spann-Ford: 1+ touchdowns,yes,td,Brevyn Spann-Ford,DAL,KXNFLTD-26DEC27JACDAL-DALBSPANNFORD89-1,0.165,0.17,0.01,0.18,0.1698,-1.02,-5.68,6,True,0.0,0.48,False,False
+JACDAL,No · Brevyn Spann-Ford: 1+ touchdowns,no,td,Brevyn Spann-Ford,DAL,KXNFLTD-26DEC27JACDAL-DALBSPANNFORD89-1,0.835,0.84,0.01,0.85,0.8302,-1.98,-2.33,6,True,0.0,-0.48,False,False
+JACDAL,Javonte Williams: 1+ touchdowns,yes,td,Javonte Williams,DAL,KXNFLTD-26DEC27JACDAL-DALJWILLIAMS33-1,0.615,0.62,0.0169,0.6369,0.6302,-0.66,-1.04,7,True,0.0,1.52,False,False
+JACDAL,No · Javonte Williams: 1+ touchdowns,no,td,Javonte Williams,DAL,KXNFLTD-26DEC27JACDAL-DALJWILLIAMS33-1,0.385,0.39,0.0168,0.4068,0.3698,-3.7,-9.1,7,True,0.0,-1.52,False,False
+JACDAL,Nate Boerkircher: 1+ touchdowns,yes,td,Nate Boerkircher,JAC,KXNFLTD-26DEC27JACDAL-JACNBOERKIRCHER87-1,0.125,0.13,0.008,0.138,0.1354,-0.27,-1.92,6,True,0.0,1.04,False,False
+JACDAL,No · Nate Boerkircher: 1+ touchdowns,no,td,Nate Boerkircher,JAC,KXNFLTD-26DEC27JACDAL-JACNBOERKIRCHER87-1,0.875,0.88,0.0082,0.8882,0.8646,-2.36,-2.65,6,True,0.0,-1.04,False,False
+JACDAL,Nate Boerkircher: 2+ touchdowns,yes,td,Nate Boerkircher,JAC,KXNFLTD-26DEC27JACDAL-JACNBOERKIRCHER87-2,0.015,0.02,0.0014,0.0214,0.0097,-1.17,-54.73,6,True,0.3,-0.53,False,False
+JACDAL,No · Nate Boerkircher: 2+ touchdowns,no,td,Nate Boerkircher,JAC,KXNFLTD-26DEC27JACDAL-JACNBOERKIRCHER87-2,0.985,0.99,0.001,0.991,0.9903,-0.07,-0.07,6,True,0.3,0.53,False,False
+JACDAL,Dak Prescott: 2+ touchdowns,yes,td,Dak Prescott,DAL,KXNFLTD-26DEC27JACDAL-DALDPRESCOTT4-2,0.025,0.03,0.002,0.032,0.02,-1.21,-37.69,6,True,0.3,-0.5,False,False
+JACDAL,No · Dak Prescott: 2+ touchdowns,no,td,Dak Prescott,DAL,KXNFLTD-26DEC27JACDAL-DALDPRESCOTT4-2,0.975,0.98,0.002,0.982,0.98,-0.2,-0.2,6,True,0.3,0.5,False,False
+JACDAL,Parker Washington: 2+ touchdowns,yes,td,Parker Washington,JAC,KXNFLTD-26DEC27JACDAL-JACPWASHINGTON11-2,0.135,0.14,0.0085,0.1485,0.1456,-0.29,-1.95,7,True,0.3,1.06,False,False
+JACDAL,No · Parker Washington: 2+ touchdowns,no,td,Parker Washington,JAC,KXNFLTD-26DEC27JACDAL-JACPWASHINGTON11-2,0.865,0.87,0.0082,0.8782,0.8544,-2.37,-2.7,7,True,0.3,-1.06,False,False
+JACDAL,Jakobi Meyers: 3+ touchdowns,yes,td,Jakobi Meyers,JAC,KXNFLTD-26DEC27JACDAL-JACJMEYERS3-3,0.015,0.02,0.0014,0.0214,0.0109,-1.05,-48.97,6,True,0.3,-0.41,False,False
+JACDAL,No · Jakobi Meyers: 3+ touchdowns,no,td,Jakobi Meyers,JAC,KXNFLTD-26DEC27JACDAL-JACJMEYERS3-3,0.985,0.99,0.001,0.991,0.9891,-0.19,-0.19,6,True,0.3,0.41,False,False
+JACDAL,Chris Rodriguez Jr.: 1+ touchdowns,yes,td,Chris Rodriguez Jr.,JAC,KXNFLTD-26DEC27JACDAL-JACCRODRIGUEZ24-1,0.135,0.14,0.0085,0.1485,0.1336,-1.49,-10.04,6,True,0.0,-0.14,False,False
+JACDAL,No · Chris Rodriguez Jr.: 1+ touchdowns,no,td,Chris Rodriguez Jr.,JAC,KXNFLTD-26DEC27JACDAL-JACCRODRIGUEZ24-1,0.865,0.87,0.0082,0.8782,0.8664,-1.17,-1.34,6,True,0.0,0.14,False,False
+JACDAL,KaVontae Turpin: 1+ touchdowns,yes,td,KaVontae Turpin,DAL,KXNFLTD-26DEC27JACDAL-DALKTURPIN9-1,0.085,0.09,0.0058,0.0958,0.0813,-1.45,-15.15,6,True,0.0,-0.37,False,False
+JACDAL,No · KaVontae Turpin: 1+ touchdowns,no,td,KaVontae Turpin,DAL,KXNFLTD-26DEC27JACDAL-DALKTURPIN9-1,0.915,0.92,0.006,0.926,0.9187,-0.73,-0.78,6,True,0.0,0.37,False,False
+NYGDET,Isaiah Likely: 7+ receptions,yes,receptions,Isaiah Likely,NYG,KXNFLREC-26DEC28NYGDET-NYGILIKELY9-7,0.23,0.24,0.0129,0.2529,0.2558,0.29,1.14,7,False,0.31,2.58,False,False
+NYGDET,No · Isaiah Likely: 7+ receptions,no,receptions,Isaiah Likely,NYG,KXNFLREC-26DEC28NYGDET-NYGILIKELY9-7,0.77,0.78,0.0125,0.7925,0.7442,-4.83,-6.1,7,False,0.31,-2.58,False,False
+NYGDET,Jahmyr Gibbs: 4+ receptions,yes,receptions,Jahmyr Gibbs,DET,KXNFLREC-26DEC28NYGDET-DETJGIBBS0-4,0.625,0.64,0.0167,0.6567,0.573,-8.36,-12.73,6,False,0.201,-5.2,False,False
+NYGDET,No · Jahmyr Gibbs: 4+ receptions,no,receptions,Jahmyr Gibbs,DET,KXNFLREC-26DEC28NYGDET-DETJGIBBS0-4,0.375,0.39,0.0168,0.4068,0.427,2.02,4.95,6,False,0.201,5.2,False,False
+NYGDET,Malachi Fields: 3+ receptions,yes,receptions,Malachi Fields,NYG,KXNFLREC-26DEC28NYGDET-NYGMFIELDS88-3,0.535,0.54,0.0178,0.5578,0.5552,-0.26,-0.47,7,False,0.0,2.02,False,False
+NYGDET,No · Malachi Fields: 3+ receptions,no,receptions,Malachi Fields,NYG,KXNFLREC-26DEC28NYGDET-NYGMFIELDS88-3,0.465,0.47,0.0176,0.4876,0.4448,-4.28,-8.78,7,False,0.0,-2.02,False,False
+NYGDET,Cam Skattebo: 2+ receptions,yes,receptions,Cam Skattebo,NYG,KXNFLREC-26DEC28NYGDET-NYGCSKATTEBO44-2,0.465,0.47,0.0176,0.4876,0.4664,-2.12,-4.34,7,False,0.0,0.14,False,False
+NYGDET,No · Cam Skattebo: 2+ receptions,no,receptions,Cam Skattebo,NYG,KXNFLREC-26DEC28NYGDET-NYGCSKATTEBO44-2,0.535,0.54,0.0178,0.5578,0.5336,-2.42,-4.34,7,False,0.0,-0.14,False,False
+NYGDET,Tyrone Tracy Jr.: 2+ receptions,yes,receptions,Tyrone Tracy Jr.,NYG,KXNFLREC-26DEC28NYGDET-NYGTTRACY29-2,0.44,0.45,0.0177,0.4677,0.4237,-4.4,-9.4,7,False,0.0,-1.63,False,False
+NYGDET,No · Tyrone Tracy Jr.: 2+ receptions,no,receptions,Tyrone Tracy Jr.,NYG,KXNFLREC-26DEC28NYGDET-NYGTTRACY29-2,0.56,0.57,0.0176,0.5876,0.5763,-1.14,-1.94,7,False,0.0,1.63,False,False
+NYGDET,Jahmyr Gibbs: 6+ receptions,yes,receptions,Jahmyr Gibbs,DET,KXNFLREC-26DEC28NYGDET-DETJGIBBS0-6,0.295,0.32,0.0155,0.3355,0.3262,-0.93,-2.77,6,False,0.167,3.12,False,False
+NYGDET,No · Jahmyr Gibbs: 6+ receptions,no,receptions,Jahmyr Gibbs,DET,KXNFLREC-26DEC28NYGDET-DETJGIBBS0-6,0.705,0.73,0.0138,0.7438,0.6738,-7.0,-9.41,6,False,0.167,-3.12,False,False
+NYGDET,Jahmyr Gibbs: 7+ receptions,yes,receptions,Jahmyr Gibbs,DET,KXNFLREC-26DEC28NYGDET-DETJGIBBS0-7,0.175,0.2,0.0112,0.2112,0.2238,1.26,5.98,6,False,0.31,4.88,False,False
+NYGDET,No · Jahmyr Gibbs: 7+ receptions,no,receptions,Jahmyr Gibbs,DET,KXNFLREC-26DEC28NYGDET-DETJGIBBS0-7,0.825,0.85,0.0091,0.8591,0.7762,-8.29,-9.65,6,False,0.31,-4.88,False,False
+NYGDET,Jahmyr Gibbs: 3+ receptions,yes,receptions,Jahmyr Gibbs,DET,KXNFLREC-26DEC28NYGDET-DETJGIBBS0-3,0.78,0.79,0.0117,0.8017,0.7742,-2.75,-3.43,6,False,0.452,-0.58,False,False
+NYGDET,No · Jahmyr Gibbs: 3+ receptions,no,receptions,Jahmyr Gibbs,DET,KXNFLREC-26DEC28NYGDET-DETJGIBBS0-3,0.22,0.23,0.0126,0.2426,0.2258,-1.67,-6.9,6,False,0.452,0.58,False,False
+NYGDET,Malachi Fields: 2+ receptions,yes,receptions,Malachi Fields,NYG,KXNFLREC-26DEC28NYGDET-NYGMFIELDS88-2,0.765,0.79,0.0117,0.8017,0.7671,-3.46,-4.32,7,False,0.336,0.21,False,True
+NYGDET,No · Malachi Fields: 2+ receptions,no,receptions,Malachi Fields,NYG,KXNFLREC-26DEC28NYGDET-NYGMFIELDS88-2,0.235,0.26,0.0137,0.2737,0.2329,-4.07,-14.89,7,False,0.336,-0.21,False,False
+NYGDET,Malachi Fields: 4+ receptions,yes,receptions,Malachi Fields,NYG,KXNFLREC-26DEC28NYGDET-NYGMFIELDS88-4,0.33,0.35,0.0161,0.3661,0.4286,6.25,17.08,7,False,0.251,9.86,False,False
+NYGDET,No · Malachi Fields: 4+ receptions,no,receptions,Malachi Fields,NYG,KXNFLREC-26DEC28NYGDET-NYGMFIELDS88-4,0.67,0.69,0.015,0.705,0.5714,-13.36,-18.95,7,False,0.251,-9.86,False,False
+NYGDET,Malachi Fields: 5+ receptions,yes,receptions,Malachi Fields,NYG,KXNFLREC-26DEC28NYGDET-NYGMFIELDS88-5,0.175,0.21,0.0117,0.2217,0.2879,6.62,29.86,7,False,0.452,11.29,False,False
+NYGDET,No · Malachi Fields: 5+ receptions,no,receptions,Malachi Fields,NYG,KXNFLREC-26DEC28NYGDET-NYGMFIELDS88-5,0.825,0.86,0.0091,0.8691,0.7121,-15.7,-18.07,7,False,0.452,-11.29,False,False
+NYGDET,Isaiah Likely: 4+ receptions,yes,receptions,Isaiah Likely,NYG,KXNFLREC-26DEC28NYGDET-NYGILIKELY9-4,0.685,0.7,0.015,0.715,0.6638,-5.12,-7.16,7,False,0.201,-2.12,False,False
+NYGDET,No · Isaiah Likely: 4+ receptions,no,receptions,Isaiah Likely,NYG,KXNFLREC-26DEC28NYGDET-NYGILIKELY9-4,0.315,0.33,0.0157,0.3457,0.3362,-0.95,-2.75,7,False,0.201,2.12,False,False
+NYGDET,Isaiah Likely: 3+ receptions,yes,receptions,Isaiah Likely,NYG,KXNFLREC-26DEC28NYGDET-NYGILIKELY9-3,0.83,0.85,0.0091,0.8591,0.7927,-6.63,-7.72,7,False,0.452,-3.73,False,False
+NYGDET,No · Isaiah Likely: 3+ receptions,no,receptions,Isaiah Likely,NYG,KXNFLREC-26DEC28NYGDET-NYGILIKELY9-3,0.17,0.19,0.011,0.201,0.2073,0.63,3.13,7,False,0.452,3.73,False,False
+NYGDET,Isaiah Likely: 5+ receptions,yes,receptions,Isaiah Likely,NYG,KXNFLREC-26DEC28NYGDET-NYGILIKELY9-5,0.535,0.54,0.0178,0.5578,0.5399,-1.79,-3.2,7,False,0.0,0.49,False,False
+NYGDET,No · Isaiah Likely: 5+ receptions,no,receptions,Isaiah Likely,NYG,KXNFLREC-26DEC28NYGDET-NYGILIKELY9-5,0.465,0.47,0.0176,0.4876,0.4601,-2.75,-5.65,7,False,0.0,-0.49,False,False
+NYGDET,Isaiah Likely: 6+ receptions,yes,receptions,Isaiah Likely,NYG,KXNFLREC-26DEC28NYGDET-NYGILIKELY9-6,0.365,0.37,0.0167,0.3867,0.3933,0.66,1.71,7,False,0.167,2.83,False,False
+NYGDET,No · Isaiah Likely: 6+ receptions,no,receptions,Isaiah Likely,NYG,KXNFLREC-26DEC28NYGDET-NYGILIKELY9-6,0.635,0.64,0.0167,0.6567,0.6067,-4.99,-7.6,7,False,0.167,-2.83,False,False
+NYGDET,Malik Nabers: 3+ receptions,yes,receptions,Malik Nabers,NYG,KXNFLREC-26DEC28NYGDET-NYGMNABERS1-3,0.905,0.93,0.005,0.935,0.8849,-5.01,-5.35,7,False,0.619,-2.01,False,False
+NYGDET,No · Malik Nabers: 3+ receptions,no,receptions,Malik Nabers,NYG,KXNFLREC-26DEC28NYGDET-NYGMNABERS1-3,0.095,0.12,0.0075,0.1275,0.1151,-1.24,-9.73,7,False,0.619,2.01,False,False
+NYGDET,Malik Nabers: 4+ receptions,yes,receptions,Malik Nabers,NYG,KXNFLREC-26DEC28NYGDET-NYGMNABERS1-4,0.8,0.82,0.0108,0.8308,0.7979,-3.3,-3.97,7,False,0.368,-0.21,False,False
+NYGDET,No · Malik Nabers: 4+ receptions,no,receptions,Malik Nabers,NYG,KXNFLREC-26DEC28NYGDET-NYGMNABERS1-4,0.2,0.22,0.0122,0.2322,0.2021,-3.01,-12.95,7,False,0.368,0.21,False,False
+NYGDET,Malik Nabers: 5+ receptions,yes,receptions,Malik Nabers,NYG,KXNFLREC-26DEC28NYGDET-NYGMNABERS1-5,0.66,0.68,0.0157,0.6957,0.6596,-3.61,-5.19,7,False,0.167,-0.04,False,False
+NYGDET,No · Malik Nabers: 5+ receptions,no,receptions,Malik Nabers,NYG,KXNFLREC-26DEC28NYGDET-NYGMNABERS1-5,0.34,0.36,0.0163,0.3763,0.3404,-3.59,-9.55,7,False,0.167,0.04,False,False
+NYGDET,Malik Nabers: 6+ receptions,yes,receptions,Malik Nabers,NYG,KXNFLREC-26DEC28NYGDET-NYGMNABERS1-6,0.515,0.52,0.0179,0.5379,0.5153,-2.26,-4.21,7,False,0.0,0.03,False,False
+NYGDET,No · Malik Nabers: 6+ receptions,no,receptions,Malik Nabers,NYG,KXNFLREC-26DEC28NYGDET-NYGMNABERS1-6,0.485,0.49,0.0175,0.5075,0.4847,-2.28,-4.49,7,False,0.0,-0.03,False,False
+NYGDET,Malik Nabers: 7+ receptions,yes,receptions,Malik Nabers,NYG,KXNFLREC-26DEC28NYGDET-NYGMNABERS1-7,0.365,0.39,0.0168,0.4068,0.3912,-1.56,-3.83,7,False,0.143,2.62,False,False
+NYGDET,No · Malik Nabers: 7+ receptions,no,receptions,Malik Nabers,NYG,KXNFLREC-26DEC28NYGDET-NYGMNABERS1-7,0.635,0.66,0.016,0.676,0.6088,-6.72,-9.95,7,False,0.143,-2.62,False,False
+NYGDET,Malik Nabers: 8+ receptions,yes,receptions,Malik Nabers,NYG,KXNFLREC-26DEC28NYGDET-NYGMNABERS1-8,0.24,0.27,0.0141,0.2841,0.281,-0.3,-1.06,7,False,0.268,4.1,False,False
+NYGDET,No · Malik Nabers: 8+ receptions,no,receptions,Malik Nabers,NYG,KXNFLREC-26DEC28NYGDET-NYGMNABERS1-8,0.76,0.79,0.0117,0.8017,0.719,-8.27,-10.32,7,False,0.268,-4.1,False,False
+NYGDET,Malik Nabers: 9+ receptions,yes,receptions,Malik Nabers,NYG,KXNFLREC-26DEC28NYGDET-NYGMNABERS1-9,0.14,0.17,0.01,0.18,0.1815,0.15,0.85,7,False,0.379,4.15,False,False
+NYGDET,No · Malik Nabers: 9+ receptions,no,receptions,Malik Nabers,NYG,KXNFLREC-26DEC28NYGDET-NYGMNABERS1-9,0.86,0.89,0.0073,0.8973,0.8185,-7.88,-8.78,7,False,0.379,-4.15,False,False
+NYGDET,Jahmyr Gibbs: 5+ receptions,yes,receptions,Jahmyr Gibbs,DET,KXNFLREC-26DEC28NYGDET-DETJGIBBS0-5,0.45,0.46,0.0176,0.4776,0.4529,-2.47,-5.17,6,False,0.0,0.29,False,False
+NYGDET,No · Jahmyr Gibbs: 5+ receptions,no,receptions,Jahmyr Gibbs,DET,KXNFLREC-26DEC28NYGDET-DETJGIBBS0-5,0.55,0.56,0.0176,0.5776,0.5471,-3.06,-5.3,6,False,0.0,-0.29,False,False
+NYGDET,Isaiah Likely: 50+ receiving yards,yes,rec_yds,Isaiah Likely,NYG,KXNFLRECYDS-26DEC28NYGDET-NYGILIKELY9-50,0.555,0.56,0.0176,0.5776,0.5595,-1.81,-3.13,8,False,0.076,0.45,False,False
+NYGDET,No · Isaiah Likely: 50+ receiving yards,no,rec_yds,Isaiah Likely,NYG,KXNFLRECYDS-26DEC28NYGDET-NYGILIKELY9-50,0.445,0.45,0.0177,0.4677,0.4405,-2.73,-5.83,8,False,0.076,-0.45,False,False
+NYGDET,Malachi Fields: 25+ receiving yards,yes,rec_yds,Malachi Fields,NYG,KXNFLRECYDS-26DEC28NYGDET-NYGMFIELDS88-25,0.675,0.7,0.015,0.715,0.6942,-2.08,-2.92,8,False,0.438,1.92,False,True
+NYGDET,No · Malachi Fields: 25+ receiving yards,no,rec_yds,Malachi Fields,NYG,KXNFLRECYDS-26DEC28NYGDET-NYGMFIELDS88-25,0.325,0.35,0.0161,0.3661,0.3058,-6.02,-16.45,8,False,0.438,-1.92,False,False
+NYGDET,Malik Nabers: 70+ receiving yards,yes,rec_yds,Malik Nabers,NYG,KXNFLRECYDS-26DEC28NYGDET-NYGMNABERS1-70,0.515,0.52,0.0179,0.5379,0.5037,-3.42,-6.35,8,False,0.0,-1.13,False,False
+NYGDET,No · Malik Nabers: 70+ receiving yards,no,rec_yds,Malik Nabers,NYG,KXNFLRECYDS-26DEC28NYGDET-NYGMNABERS1-70,0.485,0.49,0.0175,0.5075,0.4963,-1.12,-2.21,8,False,0.0,1.13,False,False
+NYGDET,Jahmyr Gibbs: 15+ receiving yards,yes,rec_yds,Jahmyr Gibbs,DET,KXNFLRECYDS-26DEC28NYGDET-DETJGIBBS0-15,0.82,0.83,0.01,0.84,0.8156,-2.44,-2.91,7,False,0.856,-0.44,False,False
+NYGDET,No · Jahmyr Gibbs: 15+ receiving yards,no,rec_yds,Jahmyr Gibbs,DET,KXNFLRECYDS-26DEC28NYGDET-DETJGIBBS0-15,0.18,0.19,0.011,0.201,0.1844,-1.66,-8.24,7,False,0.856,0.44,False,False
+NYGDET,Jahmyr Gibbs: 20+ receiving yards,yes,rec_yds,Jahmyr Gibbs,DET,KXNFLRECYDS-26DEC28NYGDET-DETJGIBBS0-20,0.755,0.77,0.0125,0.7825,0.7317,-5.08,-6.49,7,False,0.577,-2.33,False,False
+NYGDET,No · Jahmyr Gibbs: 20+ receiving yards,no,rec_yds,Jahmyr Gibbs,DET,KXNFLRECYDS-26DEC28NYGDET-DETJGIBBS0-20,0.245,0.26,0.0137,0.2737,0.2683,-0.54,-1.98,7,False,0.577,2.33,False,False
+NYGDET,Malik Nabers: 80+ receiving yards,yes,rec_yds,Malik Nabers,NYG,KXNFLRECYDS-26DEC28NYGDET-NYGMNABERS1-80,0.415,0.43,0.0174,0.4474,0.407,-4.04,-9.02,8,False,0.133,-0.8,False,False
+NYGDET,No · Malik Nabers: 80+ receiving yards,no,rec_yds,Malik Nabers,NYG,KXNFLRECYDS-26DEC28NYGDET-NYGMNABERS1-80,0.585,0.6,0.0169,0.6169,0.593,-2.39,-3.88,8,False,0.133,0.8,False,False
+NYGDET,Isaiah Likely: 60+ receiving yards,yes,rec_yds,Isaiah Likely,NYG,KXNFLRECYDS-26DEC28NYGDET-NYGILIKELY9-60,0.43,0.45,0.0177,0.4677,0.4312,-3.65,-7.8,8,False,0.104,0.12,False,False
+NYGDET,No · Isaiah Likely: 60+ receiving yards,no,rec_yds,Isaiah Likely,NYG,KXNFLRECYDS-26DEC28NYGDET-NYGILIKELY9-60,0.57,0.59,0.0175,0.6075,0.5688,-3.87,-6.38,8,False,0.104,-0.12,False,False
+NYGDET,Malachi Fields: 30+ receiving yards,yes,rec_yds,Malachi Fields,NYG,KXNFLRECYDS-26DEC28NYGDET-NYGMFIELDS88-30,0.605,0.63,0.0167,0.6467,0.6243,-2.24,-3.47,8,False,0.259,1.93,False,True
+NYGDET,No · Malachi Fields: 30+ receiving yards,no,rec_yds,Malachi Fields,NYG,KXNFLRECYDS-26DEC28NYGDET-NYGMFIELDS88-30,0.395,0.42,0.0174,0.4374,0.3757,-6.16,-14.09,8,False,0.259,-1.93,False,False
+NYGDET,Malik Nabers: 90+ receiving yards,yes,rec_yds,Malik Nabers,NYG,KXNFLRECYDS-26DEC28NYGDET-NYGMNABERS1-90,0.3,0.32,0.0155,0.3355,0.3291,-0.64,-1.89,8,False,0.25,2.91,False,False
+NYGDET,No · Malik Nabers: 90+ receiving yards,no,rec_yds,Malik Nabers,NYG,KXNFLRECYDS-26DEC28NYGDET-NYGMNABERS1-90,0.7,0.72,0.0146,0.7346,0.6709,-6.37,-8.68,8,False,0.25,-2.91,False,False
+NYGDET,Jahmyr Gibbs: 25+ receiving yards,yes,rec_yds,Jahmyr Gibbs,DET,KXNFLRECYDS-26DEC28NYGDET-DETJGIBBS0-25,0.675,0.69,0.015,0.705,0.6494,-5.56,-7.89,7,False,0.359,-2.56,False,False
+NYGDET,No · Jahmyr Gibbs: 25+ receiving yards,no,rec_yds,Jahmyr Gibbs,DET,KXNFLRECYDS-26DEC28NYGDET-DETJGIBBS0-25,0.325,0.34,0.0159,0.3559,0.3506,-0.52,-1.47,7,False,0.359,2.56,False,False
+NYGDET,Isaiah Likely: 70+ receiving yards,yes,rec_yds,Isaiah Likely,NYG,KXNFLRECYDS-26DEC28NYGDET-NYGILIKELY9-70,0.32,0.33,0.0157,0.3457,0.3106,-3.51,-10.15,8,False,0.257,-0.94,False,False
+NYGDET,No · Isaiah Likely: 70+ receiving yards,no,rec_yds,Isaiah Likely,NYG,KXNFLRECYDS-26DEC28NYGDET-NYGILIKELY9-70,0.68,0.69,0.015,0.705,0.6894,-1.56,-2.21,8,False,0.257,0.94,False,True
+NYGDET,Malachi Fields: 40+ receiving yards,yes,rec_yds,Malachi Fields,NYG,KXNFLRECYDS-26DEC28NYGDET-NYGMFIELDS88-40,0.485,0.5,0.0175,0.5175,0.489,-2.85,-5.5,8,False,0.025,0.4,False,False
+NYGDET,No · Malachi Fields: 40+ receiving yards,no,rec_yds,Malachi Fields,NYG,KXNFLRECYDS-26DEC28NYGDET-NYGMFIELDS88-40,0.515,0.53,0.0178,0.5478,0.511,-3.68,-6.72,8,False,0.025,-0.4,False,False
+NYGDET,Malik Nabers: 100+ receiving yards,yes,rec_yds,Malik Nabers,NYG,KXNFLRECYDS-26DEC28NYGDET-NYGMNABERS1-100,0.245,0.26,0.0137,0.2737,0.2572,-1.65,-6.03,8,False,0.355,1.22,False,False
+NYGDET,No · Malik Nabers: 100+ receiving yards,no,rec_yds,Malik Nabers,NYG,KXNFLRECYDS-26DEC28NYGDET-NYGMNABERS1-100,0.755,0.77,0.0125,0.7825,0.7428,-3.97,-5.07,8,False,0.355,-1.22,False,False
+NYGDET,Malachi Fields: 60+ receiving yards,yes,rec_yds,Malachi Fields,NYG,KXNFLRECYDS-26DEC28NYGDET-NYGMFIELDS88-60,0.28,0.31,0.015,0.325,0.2625,-6.25,-19.22,8,False,0.426,-1.75,False,False
+NYGDET,No · Malachi Fields: 60+ receiving yards,no,rec_yds,Malachi Fields,NYG,KXNFLRECYDS-26DEC28NYGDET-NYGMFIELDS88-60,0.72,0.75,0.0138,0.7638,0.7375,-2.64,-3.45,8,False,0.426,1.75,False,True
+NYGDET,Malik Nabers: 120+ receiving yards,yes,rec_yds,Malik Nabers,NYG,KXNFLRECYDS-26DEC28NYGDET-NYGMNABERS1-120,0.155,0.17,0.01,0.18,0.1341,-4.59,-25.49,8,False,0.536,-2.09,False,False
+NYGDET,No · Malik Nabers: 120+ receiving yards,no,rec_yds,Malik Nabers,NYG,KXNFLRECYDS-26DEC28NYGDET-NYGMNABERS1-120,0.845,0.86,0.0091,0.8691,0.8659,-0.32,-0.37,8,False,0.536,2.09,False,True
+NYGDET,Isaiah Likely: 90+ receiving yards,yes,rec_yds,Isaiah Likely,NYG,KXNFLRECYDS-26DEC28NYGDET-NYGILIKELY9-90,0.175,0.19,0.011,0.201,0.1473,-5.36,-26.68,8,False,0.507,-2.77,False,False
+NYGDET,No · Isaiah Likely: 90+ receiving yards,no,rec_yds,Isaiah Likely,NYG,KXNFLRECYDS-26DEC28NYGDET-NYGILIKELY9-90,0.825,0.84,0.01,0.85,0.8527,0.27,0.31,8,False,0.507,2.77,False,True
+NYGDET,Malik Nabers: 140+ receiving yards,yes,rec_yds,Malik Nabers,NYG,KXNFLRECYDS-26DEC28NYGDET-NYGMNABERS1-140,0.075,0.1,0.0063,0.1063,0.0763,-3.0,-28.23,8,False,0.69,0.13,False,False
+NYGDET,No · Malik Nabers: 140+ receiving yards,no,rec_yds,Malik Nabers,NYG,KXNFLRECYDS-26DEC28NYGDET-NYGMNABERS1-140,0.925,0.95,0.004,0.954,0.9237,-3.03,-3.18,8,False,0.69,-0.13,False,False
+NYGDET,Malachi Fields: 80+ receiving yards,yes,rec_yds,Malachi Fields,NYG,KXNFLRECYDS-26DEC28NYGDET-NYGMFIELDS88-80,0.155,0.17,0.01,0.18,0.1226,-5.74,-31.91,8,False,0.712,-3.24,False,False
+NYGDET,No · Malachi Fields: 80+ receiving yards,no,rec_yds,Malachi Fields,NYG,KXNFLRECYDS-26DEC28NYGDET-NYGMFIELDS88-80,0.845,0.86,0.0091,0.8691,0.8774,0.84,0.96,8,False,0.712,3.24,False,True
+NYGDET,Isaiah Likely: 110+ receiving yards,yes,rec_yds,Isaiah Likely,NYG,KXNFLRECYDS-26DEC28NYGDET-NYGILIKELY9-110,0.08,0.1,0.0063,0.1063,0.0616,-4.47,-42.09,8,False,0.707,-1.84,False,False
+NYGDET,No · Isaiah Likely: 110+ receiving yards,no,rec_yds,Isaiah Likely,NYG,KXNFLRECYDS-26DEC28NYGDET-NYGILIKELY9-110,0.92,0.94,0.004,0.944,0.9384,-0.56,-0.59,8,False,0.707,1.84,False,True
+NYGDET,Malachi Fields: 100+ receiving yards,yes,rec_yds,Malachi Fields,NYG,KXNFLRECYDS-26DEC28NYGDET-NYGMFIELDS88-100,0.075,0.09,0.0058,0.0958,0.0512,-4.45,-46.5,2,False,0.934,-2.38,False,False
+NYGDET,No · Malachi Fields: 100+ receiving yards,no,rec_yds,Malachi Fields,NYG,KXNFLRECYDS-26DEC28NYGDET-NYGMFIELDS88-100,0.925,0.94,0.004,0.944,0.9488,0.48,0.51,2,False,0.934,2.38,False,True
+NYGDET,Jahmyr Gibbs: 60+ receiving yards,yes,rec_yds,Jahmyr Gibbs,DET,KXNFLRECYDS-26DEC28NYGDET-DETJGIBBS0-60,0.22,0.24,0.0129,0.2529,0.206,-4.69,-18.55,7,False,0.505,-1.4,False,False
+NYGDET,No · Jahmyr Gibbs: 60+ receiving yards,no,rec_yds,Jahmyr Gibbs,DET,KXNFLRECYDS-26DEC28NYGDET-DETJGIBBS0-60,0.78,0.8,0.0117,0.8117,0.794,-1.77,-2.18,7,False,0.505,1.4,False,True
+NYGDET,Isaiah Likely: 130+ receiving yards,yes,rec_yds,Isaiah Likely,NYG,KXNFLRECYDS-26DEC28NYGDET-NYGILIKELY9-130,0.05,0.08,0.0052,0.0852,0.0128,-7.24,-84.97,8,False,0.873,-3.72,False,False
+NYGDET,No · Isaiah Likely: 130+ receiving yards,no,rec_yds,Isaiah Likely,NYG,KXNFLRECYDS-26DEC28NYGDET-NYGILIKELY9-130,0.95,0.98,0.002,0.982,0.9872,0.52,0.53,8,False,0.873,3.72,False,True
+NYGDET,Isaiah Likely: 20+ receiving yards,yes,rec_yds,Isaiah Likely,NYG,KXNFLRECYDS-26DEC28NYGDET-NYGILIKELY9-20,0.845,0.86,0.0091,0.8691,0.899,2.99,3.44,8,False,0.978,5.4,False,True
+NYGDET,No · Isaiah Likely: 20+ receiving yards,no,rec_yds,Isaiah Likely,NYG,KXNFLRECYDS-26DEC28NYGDET-NYGILIKELY9-20,0.155,0.17,0.01,0.18,0.101,-7.9,-43.89,8,False,0.978,-5.4,False,False
+NYGDET,Cam Skattebo: 15+ receiving yards,yes,rec_yds,Cam Skattebo,NYG,KXNFLRECYDS-26DEC28NYGDET-NYGCSKATTEBO44-15,0.35,0.37,0.0167,0.3867,0.4054,1.87,4.84,6,False,0.389,5.54,False,False
+NYGDET,No · Cam Skattebo: 15+ receiving yards,no,rec_yds,Cam Skattebo,NYG,KXNFLRECYDS-26DEC28NYGDET-NYGCSKATTEBO44-15,0.65,0.67,0.0157,0.6857,0.5946,-9.11,-13.28,6,False,0.389,-5.54,False,False
+NYGDET,Malik Nabers: 25+ receiving yards,yes,rec_yds,Malik Nabers,NYG,KXNFLRECYDS-26DEC28NYGDET-NYGMNABERS1-25,0.89,0.91,0.006,0.916,0.9008,-1.52,-1.66,8,False,1.017,1.08,False,True
+NYGDET,No · Malik Nabers: 25+ receiving yards,no,rec_yds,Malik Nabers,NYG,KXNFLRECYDS-26DEC28NYGDET-NYGMNABERS1-25,0.11,0.13,0.008,0.138,0.0992,-3.88,-28.1,8,False,1.017,-1.08,False,False
+NYGDET,Isaiah Likely: 30+ receiving yards,yes,rec_yds,Isaiah Likely,NYG,KXNFLRECYDS-26DEC28NYGDET-NYGILIKELY9-30,0.755,0.77,0.0125,0.7825,0.8111,2.86,3.66,8,False,0.58,5.61,False,True
+NYGDET,No · Isaiah Likely: 30+ receiving yards,no,rec_yds,Isaiah Likely,NYG,KXNFLRECYDS-26DEC28NYGDET-NYGILIKELY9-30,0.245,0.26,0.0137,0.2737,0.1889,-8.48,-30.99,8,False,0.58,-5.61,False,False
+NYGDET,Cam Skattebo: 20+ receiving yards,yes,rec_yds,Cam Skattebo,NYG,KXNFLRECYDS-26DEC28NYGDET-NYGCSKATTEBO44-20,0.26,0.28,0.0143,0.2943,0.3287,3.44,11.7,6,False,0.669,6.87,False,False
+NYGDET,No · Cam Skattebo: 20+ receiving yards,no,rec_yds,Cam Skattebo,NYG,KXNFLRECYDS-26DEC28NYGDET-NYGCSKATTEBO44-20,0.74,0.76,0.0131,0.7731,0.6713,-10.18,-13.17,6,False,0.669,-6.87,False,False
+NYGDET,Malik Nabers: 40+ receiving yards,yes,rec_yds,Malik Nabers,NYG,KXNFLRECYDS-26DEC28NYGDET-NYGMNABERS1-40,0.785,0.8,0.0117,0.8117,0.7949,-1.67,-2.06,8,False,0.554,0.99,False,True
+NYGDET,No · Malik Nabers: 40+ receiving yards,no,rec_yds,Malik Nabers,NYG,KXNFLRECYDS-26DEC28NYGDET-NYGMNABERS1-40,0.215,0.23,0.0126,0.2426,0.2051,-3.75,-15.46,8,False,0.554,-0.99,False,False
+NYGDET,Malik Nabers: 50+ receiving yards,yes,rec_yds,Malik Nabers,NYG,KXNFLRECYDS-26DEC28NYGDET-NYGMNABERS1-50,0.685,0.7,0.015,0.715,0.7074,-0.76,-1.06,8,False,0.334,2.24,False,True
+NYGDET,No · Malik Nabers: 50+ receiving yards,no,rec_yds,Malik Nabers,NYG,KXNFLRECYDS-26DEC28NYGDET-NYGMNABERS1-50,0.315,0.33,0.0157,0.3457,0.2926,-5.31,-15.37,8,False,0.334,-2.24,False,False
+NYGDET,Malik Nabers: 60+ receiving yards,yes,rec_yds,Malik Nabers,NYG,KXNFLRECYDS-26DEC28NYGDET-NYGMNABERS1-60,0.605,0.62,0.0169,0.6369,0.612,-2.49,-3.9,8,False,0.153,0.7,False,True
+NYGDET,No · Malik Nabers: 60+ receiving yards,no,rec_yds,Malik Nabers,NYG,KXNFLRECYDS-26DEC28NYGDET-NYGMNABERS1-60,0.395,0.41,0.0171,0.4271,0.388,-3.91,-9.16,8,False,0.153,-0.7,False,False
+NYGDET,Malachi Fields: 10+ receiving yards,yes,rec_yds,Malachi Fields,NYG,KXNFLRECYDS-26DEC28NYGDET-NYGMFIELDS88-10,0.85,0.87,0.0082,0.8782,0.8714,-0.68,-0.78,8,False,1.325,2.14,False,True
+NYGDET,No · Malachi Fields: 10+ receiving yards,no,rec_yds,Malachi Fields,NYG,KXNFLRECYDS-26DEC28NYGDET-NYGMFIELDS88-10,0.15,0.17,0.01,0.18,0.1286,-5.14,-28.54,8,False,1.325,-2.14,False,False
+NYGDET,Malachi Fields: 15+ receiving yards,yes,rec_yds,Malachi Fields,NYG,KXNFLRECYDS-26DEC28NYGDET-NYGMFIELDS88-15,0.8,0.82,0.0108,0.8308,0.8191,-1.18,-1.42,8,False,0.935,1.91,False,True
+NYGDET,No · Malachi Fields: 15+ receiving yards,no,rec_yds,Malachi Fields,NYG,KXNFLRECYDS-26DEC28NYGDET-NYGMFIELDS88-15,0.2,0.22,0.0122,0.2322,0.1809,-5.13,-22.09,8,False,0.935,-1.91,False,False
+NYGDET,Malachi Fields: 20+ receiving yards,yes,rec_yds,Malachi Fields,NYG,KXNFLRECYDS-26DEC28NYGDET-NYGMFIELDS88-20,0.74,0.76,0.0131,0.7731,0.7611,-1.19,-1.54,8,False,0.656,2.11,False,True
+NYGDET,No · Malachi Fields: 20+ receiving yards,no,rec_yds,Malachi Fields,NYG,KXNFLRECYDS-26DEC28NYGDET-NYGMFIELDS88-20,0.26,0.28,0.0143,0.2943,0.2389,-5.54,-18.83,8,False,0.656,-2.11,False,False
+NYGDET,Jahmyr Gibbs: 30+ receiving yards,yes,rec_yds,Jahmyr Gibbs,DET,KXNFLRECYDS-26DEC28NYGDET-DETJGIBBS0-30,0.595,0.61,0.0169,0.6269,0.5907,-3.62,-5.77,7,False,0.18,-0.43,False,False
+NYGDET,No · Jahmyr Gibbs: 30+ receiving yards,no,rec_yds,Jahmyr Gibbs,DET,KXNFLRECYDS-26DEC28NYGDET-DETJGIBBS0-30,0.405,0.42,0.0174,0.4374,0.4093,-2.81,-6.43,7,False,0.18,0.43,False,False
+NYGDET,Jahmyr Gibbs: 50+ receiving yards,yes,rec_yds,Jahmyr Gibbs,DET,KXNFLRECYDS-26DEC28NYGDET-DETJGIBBS0-50,0.31,0.32,0.0155,0.3355,0.3177,-1.78,-5.29,7,False,0.325,0.77,False,False
+NYGDET,No · Jahmyr Gibbs: 50+ receiving yards,no,rec_yds,Jahmyr Gibbs,DET,KXNFLRECYDS-26DEC28NYGDET-DETJGIBBS0-50,0.69,0.7,0.015,0.715,0.6823,-3.27,-4.58,7,False,0.325,-0.77,False,False
+NYGDET,Jahmyr Gibbs: 80+ receiving yards,yes,rec_yds,Jahmyr Gibbs,DET,KXNFLRECYDS-26DEC28NYGDET-DETJGIBBS0-80,0.1,0.11,0.0069,0.1169,0.09,-2.69,-23.04,7,False,0.791,-1.0,False,False
+NYGDET,No · Jahmyr Gibbs: 80+ receiving yards,no,rec_yds,Jahmyr Gibbs,DET,KXNFLRECYDS-26DEC28NYGDET-DETJGIBBS0-80,0.9,0.91,0.006,0.916,0.91,-0.6,-0.65,7,False,0.791,1.0,False,True
+NYGDET,Jahmyr Gibbs: 90+ receiving yards,yes,rec_yds,Jahmyr Gibbs,DET,KXNFLRECYDS-26DEC28NYGDET-DETJGIBBS0-90,0.07,0.08,0.0052,0.0852,0.0594,-2.58,-30.34,3,False,0.908,-1.06,False,False
+NYGDET,No · Jahmyr Gibbs: 90+ receiving yards,no,rec_yds,Jahmyr Gibbs,DET,KXNFLRECYDS-26DEC28NYGDET-DETJGIBBS0-90,0.93,0.94,0.004,0.944,0.9406,-0.34,-0.35,3,False,0.908,1.06,False,True
+NYGDET,Malachi Fields: 90+ receiving yards,yes,rec_yds,Malachi Fields,NYG,KXNFLRECYDS-26DEC28NYGDET-NYGMFIELDS88-90,0.11,0.12,0.0075,0.1275,0.0767,-5.07,-39.8,8,False,0.829,-3.33,False,False
+NYGDET,No · Malachi Fields: 90+ receiving yards,no,rec_yds,Malachi Fields,NYG,KXNFLRECYDS-26DEC28NYGDET-NYGMFIELDS88-90,0.89,0.9,0.0064,0.9064,0.9233,1.69,1.86,8,False,0.829,3.33,False,True
+NYGDET,Isaiah Likely: 25+ receiving yards,yes,rec_yds,Isaiah Likely,NYG,KXNFLRECYDS-26DEC28NYGDET-NYGILIKELY9-25,0.82,0.85,0.0091,0.8591,0.8475,-1.16,-1.35,8,False,0.76,2.75,False,True
+NYGDET,No · Isaiah Likely: 25+ receiving yards,no,rec_yds,Isaiah Likely,NYG,KXNFLRECYDS-26DEC28NYGDET-NYGILIKELY9-25,0.18,0.21,0.0117,0.2217,0.1525,-6.92,-31.2,8,False,0.76,-2.75,False,False
+NYGDET,Isaiah Likely: 80+ receiving yards,yes,rec_yds,Isaiah Likely,NYG,KXNFLRECYDS-26DEC28NYGDET-NYGILIKELY9-80,0.235,0.25,0.0133,0.2632,0.2129,-5.03,-19.11,8,False,0.39,-2.21,False,False
+NYGDET,No · Isaiah Likely: 80+ receiving yards,no,rec_yds,Isaiah Likely,NYG,KXNFLRECYDS-26DEC28NYGDET-NYGILIKELY9-80,0.765,0.78,0.0125,0.7925,0.7871,-0.54,-0.69,8,False,0.39,2.21,False,True
+NYGDET,Isaiah Likely: 100+ receiving yards,yes,rec_yds,Isaiah Likely,NYG,KXNFLRECYDS-26DEC28NYGDET-NYGILIKELY9-100,0.125,0.13,0.008,0.138,0.0994,-3.87,-28.01,8,False,0.612,-2.56,False,False
+NYGDET,No · Isaiah Likely: 100+ receiving yards,no,rec_yds,Isaiah Likely,NYG,KXNFLRECYDS-26DEC28NYGDET-NYGILIKELY9-100,0.875,0.88,0.0082,0.8882,0.9006,1.25,1.4,8,False,0.612,2.56,False,True
+NYGDET,Malik Nabers: 30+ receiving yards,yes,rec_yds,Malik Nabers,NYG,KXNFLRECYDS-26DEC28NYGDET-NYGMNABERS1-30,0.85,0.87,0.0082,0.8782,0.8693,-0.89,-1.01,8,False,0.838,1.93,False,True
+NYGDET,No · Malik Nabers: 30+ receiving yards,no,rec_yds,Malik Nabers,NYG,KXNFLRECYDS-26DEC28NYGDET-NYGMNABERS1-30,0.15,0.17,0.01,0.18,0.1307,-4.93,-27.4,8,False,0.838,-1.93,False,False
+NYGDET,Malik Nabers: 110+ receiving yards,yes,rec_yds,Malik Nabers,NYG,KXNFLRECYDS-26DEC28NYGDET-NYGMNABERS1-110,0.19,0.21,0.0117,0.2217,0.1907,-3.1,-13.99,8,False,0.449,0.07,False,False
+NYGDET,No · Malik Nabers: 110+ receiving yards,no,rec_yds,Malik Nabers,NYG,KXNFLRECYDS-26DEC28NYGDET-NYGMNABERS1-110,0.81,0.83,0.01,0.84,0.8093,-3.07,-3.65,8,False,0.449,-0.07,False,False
+NYGDET,Malik Nabers: 130+ receiving yards,yes,rec_yds,Malik Nabers,NYG,KXNFLRECYDS-26DEC28NYGDET-NYGMNABERS1-130,0.11,0.12,0.0075,0.1275,0.1008,-2.66,-20.9,8,False,0.616,-0.92,False,False
+NYGDET,No · Malik Nabers: 130+ receiving yards,no,rec_yds,Malik Nabers,NYG,KXNFLRECYDS-26DEC28NYGDET-NYGMNABERS1-130,0.89,0.9,0.0064,0.9064,0.8992,-0.72,-0.79,8,False,0.616,0.92,False,True
+NYGDET,Cam Skattebo: 10+ receiving yards,yes,rec_yds,Cam Skattebo,NYG,KXNFLRECYDS-26DEC28NYGDET-NYGCSKATTEBO44-10,0.485,0.49,0.0175,0.5075,0.4899,-1.76,-3.47,6,False,0.0,0.49,False,False
+NYGDET,No · Cam Skattebo: 10+ receiving yards,no,rec_yds,Cam Skattebo,NYG,KXNFLRECYDS-26DEC28NYGDET-NYGCSKATTEBO44-10,0.515,0.52,0.0179,0.5379,0.5101,-2.78,-5.17,6,False,0.0,-0.49,False,False
+NYGDET,Cam Skattebo: 25+ receiving yards,yes,rec_yds,Cam Skattebo,NYG,KXNFLRECYDS-26DEC28NYGDET-NYGCSKATTEBO44-25,0.19,0.21,0.0117,0.2217,0.2603,3.86,17.4,6,False,0.887,7.03,False,False
+NYGDET,No · Cam Skattebo: 25+ receiving yards,no,rec_yds,Cam Skattebo,NYG,KXNFLRECYDS-26DEC28NYGDET-NYGCSKATTEBO44-25,0.81,0.83,0.01,0.84,0.7397,-10.03,-11.94,6,False,0.887,-7.03,False,False
+NYGDET,Jahmyr Gibbs: 70+ receiving yards,yes,rec_yds,Jahmyr Gibbs,DET,KXNFLRECYDS-26DEC28NYGDET-DETJGIBBS0-70,0.155,0.17,0.01,0.18,0.1406,-3.94,-21.87,7,False,0.658,-1.44,False,False
+NYGDET,No · Jahmyr Gibbs: 70+ receiving yards,no,rec_yds,Jahmyr Gibbs,DET,KXNFLRECYDS-26DEC28NYGDET-DETJGIBBS0-70,0.845,0.86,0.0091,0.8691,0.8594,-0.97,-1.12,7,False,0.658,1.44,False,True
+NYGDET,Malachi Fields: 50+ receiving yards,yes,rec_yds,Malachi Fields,NYG,KXNFLRECYDS-26DEC28NYGDET-NYGMFIELDS88-50,0.375,0.4,0.0168,0.4168,0.3632,-5.36,-12.85,8,False,0.246,-1.18,False,False
+NYGDET,No · Malachi Fields: 50+ receiving yards,no,rec_yds,Malachi Fields,NYG,KXNFLRECYDS-26DEC28NYGDET-NYGMFIELDS88-50,0.625,0.65,0.016,0.666,0.6368,-2.92,-4.39,8,False,0.246,1.18,False,True
+NYGDET,Malachi Fields: 70+ receiving yards,yes,rec_yds,Malachi Fields,NYG,KXNFLRECYDS-26DEC28NYGDET-NYGMFIELDS88-70,0.205,0.23,0.0126,0.2426,0.1805,-6.21,-25.6,8,False,0.579,-2.45,False,False
+NYGDET,No · Malachi Fields: 70+ receiving yards,no,rec_yds,Malachi Fields,NYG,KXNFLRECYDS-26DEC28NYGDET-NYGMFIELDS88-70,0.795,0.82,0.0108,0.8308,0.8195,-1.13,-1.36,8,False,0.579,2.45,False,True
+NYGDET,Isaiah Likely: 120+ receiving yards,yes,rec_yds,Isaiah Likely,NYG,KXNFLRECYDS-26DEC28NYGDET-NYGILIKELY9-120,0.075,0.08,0.0052,0.0852,0.0307,-5.45,-64.0,8,False,0.793,-4.43,False,False
+NYGDET,No · Isaiah Likely: 120+ receiving yards,no,rec_yds,Isaiah Likely,NYG,KXNFLRECYDS-26DEC28NYGDET-NYGILIKELY9-120,0.925,0.93,0.005,0.935,0.9693,3.43,3.67,8,False,0.793,4.43,False,True
+NYGDET,Isaiah Likely: 40+ receiving yards,yes,rec_yds,Isaiah Likely,NYG,KXNFLRECYDS-26DEC28NYGDET-NYGILIKELY9-40,0.645,0.67,0.0157,0.6857,0.6828,-0.29,-0.42,8,False,0.297,3.78,False,True
+NYGDET,No · Isaiah Likely: 40+ receiving yards,no,rec_yds,Isaiah Likely,NYG,KXNFLRECYDS-26DEC28NYGDET-NYGILIKELY9-40,0.355,0.38,0.0165,0.3965,0.3172,-7.93,-20.01,8,False,0.297,-3.78,False,False
+NYGDET,Malik Nabers: 150+ receiving yards,yes,rec_yds,Malik Nabers,NYG,KXNFLRECYDS-26DEC28NYGDET-NYGMNABERS1-150,0.07,0.08,0.0052,0.0852,0.054,-3.12,-36.6,8,False,0.758,-1.6,False,False
+NYGDET,No · Malik Nabers: 150+ receiving yards,no,rec_yds,Malik Nabers,NYG,KXNFLRECYDS-26DEC28NYGDET-NYGMNABERS1-150,0.93,0.94,0.004,0.944,0.946,0.2,0.21,8,False,0.758,1.6,False,True
+NYGDET,Jahmyr Gibbs: 40+ receiving yards,yes,rec_yds,Jahmyr Gibbs,DET,KXNFLRECYDS-26DEC28NYGDET-DETJGIBBS0-40,0.44,0.45,0.0177,0.4677,0.4451,-2.27,-4.85,7,False,0.104,0.51,False,False
+NYGDET,No · Jahmyr Gibbs: 40+ receiving yards,no,rec_yds,Jahmyr Gibbs,DET,KXNFLRECYDS-26DEC28NYGDET-DETJGIBBS0-40,0.56,0.57,0.0176,0.5876,0.5549,-3.27,-5.57,7,False,0.104,-0.51,False,False
+NYGDET,Jahmyr Gibbs: 100+ rushing yards,yes,rush_yds,Jahmyr Gibbs,DET,KXNFLRSHYDS-26DEC28NYGDET-DETJGIBBS0-100,0.555,0.56,0.0176,0.5776,0.5432,-3.45,-5.97,8,False,0.039,-1.18,False,False
+NYGDET,No · Jahmyr Gibbs: 100+ rushing yards,no,rush_yds,Jahmyr Gibbs,DET,KXNFLRSHYDS-26DEC28NYGDET-DETJGIBBS0-100,0.445,0.45,0.0177,0.4677,0.4568,-1.09,-2.33,8,False,0.039,1.18,False,False
+NYGDET,Tyrone Tracy Jr.: 40+ rushing yards,yes,rush_yds,Tyrone Tracy Jr.,NYG,KXNFLRSHYDS-26DEC28NYGDET-NYGTTRACY29-40,0.23,0.24,0.0129,0.2529,0.2939,4.1,16.21,8,False,0.544,6.39,False,False
+NYGDET,No · Tyrone Tracy Jr.: 40+ rushing yards,no,rush_yds,Tyrone Tracy Jr.,NYG,KXNFLRSHYDS-26DEC28NYGDET-NYGTTRACY29-40,0.77,0.78,0.0125,0.7925,0.7061,-8.64,-10.9,8,False,0.544,-6.39,False,False
+NYGDET,Cam Skattebo: 60+ rushing yards,yes,rush_yds,Cam Skattebo,NYG,KXNFLRSHYDS-26DEC28NYGDET-NYGCSKATTEBO44-60,0.37,0.39,0.0168,0.4068,0.3476,-5.92,-14.55,8,False,0.181,-2.24,False,False
+NYGDET,No · Cam Skattebo: 60+ rushing yards,no,rush_yds,Cam Skattebo,NYG,KXNFLRSHYDS-26DEC28NYGDET-NYGCSKATTEBO44-60,0.63,0.65,0.016,0.666,0.6524,-1.36,-2.05,8,False,0.181,2.24,False,True
+NYGDET,Jahmyr Gibbs: 170+ rushing yards,yes,rush_yds,Jahmyr Gibbs,DET,KXNFLRSHYDS-26DEC28NYGDET-DETJGIBBS0-170,0.105,0.11,0.0069,0.1169,0.1119,-0.5,-4.28,8,False,0.49,0.69,False,False
+NYGDET,No · Jahmyr Gibbs: 170+ rushing yards,no,rush_yds,Jahmyr Gibbs,DET,KXNFLRSHYDS-26DEC28NYGDET-DETJGIBBS0-170,0.895,0.9,0.0064,0.9064,0.8881,-1.82,-2.01,8,False,0.49,-0.69,False,False
+NYGDET,Tyrone Tracy Jr.: 25+ rushing yards,yes,rush_yds,Tyrone Tracy Jr.,NYG,KXNFLRSHYDS-26DEC28NYGDET-NYGTTRACY29-25,0.48,0.49,0.0175,0.5075,0.4819,-2.56,-5.04,8,False,0.082,0.19,False,False
+NYGDET,No · Tyrone Tracy Jr.: 25+ rushing yards,no,rush_yds,Tyrone Tracy Jr.,NYG,KXNFLRSHYDS-26DEC28NYGDET-NYGTTRACY29-25,0.52,0.53,0.0178,0.5478,0.5181,-2.97,-5.42,8,False,0.082,-0.19,False,False
+NYGDET,J.J. McCarthy: 15+ rushing yards,yes,rush_yds,J.J. McCarthy,NYG,KXNFLRSHYDS-26DEC28NYGDET-NYGJMCCARTHY9-15,0.455,0.47,0.0176,0.4876,0.4584,-2.92,-5.99,8,False,0.067,0.34,False,False
+NYGDET,No · J.J. McCarthy: 15+ rushing yards,no,rush_yds,J.J. McCarthy,NYG,KXNFLRSHYDS-26DEC28NYGDET-NYGJMCCARTHY9-15,0.545,0.56,0.0176,0.5776,0.5416,-3.6,-6.24,8,False,0.067,-0.34,False,False
+NYGDET,Jahmyr Gibbs: 70+ rushing yards,yes,rush_yds,Jahmyr Gibbs,DET,KXNFLRSHYDS-26DEC28NYGDET-DETJGIBBS0-70,0.8,0.81,0.0108,0.8208,0.7929,-2.8,-3.41,8,False,0.394,-0.71,False,False
+NYGDET,No · Jahmyr Gibbs: 70+ rushing yards,no,rush_yds,Jahmyr Gibbs,DET,KXNFLRSHYDS-26DEC28NYGDET-DETJGIBBS0-70,0.2,0.21,0.0117,0.2217,0.2071,-1.46,-6.57,8,False,0.394,0.71,False,False
+NYGDET,Jahmyr Gibbs: 180+ rushing yards,yes,rush_yds,Jahmyr Gibbs,DET,KXNFLRSHYDS-26DEC28NYGDET-DETJGIBBS0-180,0.07,0.08,0.0052,0.0852,0.081,-0.42,-4.98,8,False,0.547,1.1,False,False
+NYGDET,No · Jahmyr Gibbs: 180+ rushing yards,no,rush_yds,Jahmyr Gibbs,DET,KXNFLRSHYDS-26DEC28NYGDET-DETJGIBBS0-180,0.93,0.94,0.004,0.944,0.919,-2.5,-2.64,8,False,0.547,-1.1,False,False
+NYGDET,Jahmyr Gibbs: 80+ rushing yards,yes,rush_yds,Jahmyr Gibbs,DET,KXNFLRSHYDS-26DEC28NYGDET-DETJGIBBS0-80,0.73,0.74,0.0138,0.7538,0.7069,-4.69,-6.22,8,False,0.261,-2.31,False,False
+NYGDET,No · Jahmyr Gibbs: 80+ rushing yards,no,rush_yds,Jahmyr Gibbs,DET,KXNFLRSHYDS-26DEC28NYGDET-DETJGIBBS0-80,0.27,0.28,0.0143,0.2943,0.2931,-0.12,-0.42,8,False,0.261,2.31,False,False
+NYGDET,Cam Skattebo: 70+ rushing yards,yes,rush_yds,Cam Skattebo,NYG,KXNFLRSHYDS-26DEC28NYGDET-NYGCSKATTEBO44-70,0.26,0.28,0.0143,0.2943,0.2288,-6.55,-22.26,8,False,0.334,-3.12,False,False
+NYGDET,No · Cam Skattebo: 70+ rushing yards,no,rush_yds,Cam Skattebo,NYG,KXNFLRSHYDS-26DEC28NYGDET-NYGCSKATTEBO44-70,0.74,0.76,0.0131,0.7731,0.7712,-0.19,-0.24,8,False,0.334,3.12,False,True
+NYGDET,Jahmyr Gibbs: 190+ rushing yards,yes,rush_yds,Jahmyr Gibbs,DET,KXNFLRSHYDS-26DEC28NYGDET-DETJGIBBS0-190,0.05,0.06,0.004,0.064,0.0585,-0.54,-8.49,8,False,0.6,0.85,False,False
+NYGDET,No · Jahmyr Gibbs: 190+ rushing yards,no,rush_yds,Jahmyr Gibbs,DET,KXNFLRSHYDS-26DEC28NYGDET-DETJGIBBS0-190,0.95,0.96,0.003,0.963,0.9415,-2.15,-2.24,8,False,0.6,-0.85,False,False
+NYGDET,Jahmyr Gibbs: 90+ rushing yards,yes,rush_yds,Jahmyr Gibbs,DET,KXNFLRSHYDS-26DEC28NYGDET-DETJGIBBS0-90,0.635,0.64,0.0167,0.6567,0.6305,-2.62,-3.99,8,False,0.144,-0.45,False,False
+NYGDET,No · Jahmyr Gibbs: 90+ rushing yards,no,rush_yds,Jahmyr Gibbs,DET,KXNFLRSHYDS-26DEC28NYGDET-DETJGIBBS0-90,0.365,0.37,0.0167,0.3867,0.3695,-1.71,-4.43,8,False,0.144,0.45,False,False
+NYGDET,Tyrone Tracy Jr.: 50+ rushing yards,yes,rush_yds,Tyrone Tracy Jr.,NYG,KXNFLRSHYDS-26DEC28NYGDET-NYGTTRACY29-50,0.15,0.16,0.0095,0.1695,0.2066,3.71,21.87,8,False,0.765,5.66,False,False
+NYGDET,No · Tyrone Tracy Jr.: 50+ rushing yards,no,rush_yds,Tyrone Tracy Jr.,NYG,KXNFLRSHYDS-26DEC28NYGDET-NYGTTRACY29-50,0.85,0.86,0.0091,0.8691,0.7934,-7.57,-8.71,8,False,0.765,-5.66,False,False
+NYGDET,J.J. McCarthy: 20+ rushing yards,yes,rush_yds,J.J. McCarthy,NYG,KXNFLRSHYDS-26DEC28NYGDET-NYGJMCCARTHY9-20,0.34,0.35,0.0161,0.3661,0.3249,-4.11,-11.24,8,False,0.346,-1.51,False,False
+NYGDET,No · J.J. McCarthy: 20+ rushing yards,no,rush_yds,J.J. McCarthy,NYG,KXNFLRSHYDS-26DEC28NYGDET-NYGJMCCARTHY9-20,0.66,0.67,0.0157,0.6857,0.6751,-1.06,-1.55,8,False,0.346,1.51,False,True
+NYGDET,Cam Skattebo: 90+ rushing yards,yes,rush_yds,Cam Skattebo,NYG,KXNFLRSHYDS-26DEC28NYGDET-NYGCSKATTEBO44-90,0.135,0.14,0.0085,0.1485,0.0892,-5.92,-39.91,8,False,0.583,-4.58,False,False
+NYGDET,No · Cam Skattebo: 90+ rushing yards,no,rush_yds,Cam Skattebo,NYG,KXNFLRSHYDS-26DEC28NYGDET-NYGCSKATTEBO44-90,0.865,0.87,0.0082,0.8782,0.9108,3.26,3.71,8,False,0.583,4.58,False,True
+NYGDET,Jahmyr Gibbs: 200+ rushing yards,yes,rush_yds,Jahmyr Gibbs,DET,KXNFLRSHYDS-26DEC28NYGDET-DETJGIBBS0-200,0.03,0.05,0.0034,0.0534,0.0456,-0.77,-14.51,8,False,0.652,1.56,False,False
+NYGDET,No · Jahmyr Gibbs: 200+ rushing yards,no,rush_yds,Jahmyr Gibbs,DET,KXNFLRSHYDS-26DEC28NYGDET-DETJGIBBS0-200,0.97,0.99,0.001,0.991,0.9544,-3.66,-3.69,8,False,0.652,-1.56,False,False
+NYGDET,Cam Skattebo: 100+ rushing yards,yes,rush_yds,Cam Skattebo,NYG,KXNFLRSHYDS-26DEC28NYGDET-NYGCSKATTEBO44-100,0.085,0.1,0.0063,0.1063,0.0495,-5.68,-53.4,8,False,0.688,-3.55,False,False
+NYGDET,No · Cam Skattebo: 100+ rushing yards,no,rush_yds,Cam Skattebo,NYG,KXNFLRSHYDS-26DEC28NYGDET-NYGCSKATTEBO44-100,0.915,0.93,0.005,0.935,0.9505,1.55,1.65,8,False,0.688,3.55,False,True
+NYGDET,Jahmyr Gibbs: 110+ rushing yards,yes,rush_yds,Jahmyr Gibbs,DET,KXNFLRSHYDS-26DEC28NYGDET-DETJGIBBS0-110,0.455,0.46,0.0176,0.4776,0.4532,-2.44,-5.12,8,False,0.056,-0.18,False,False
+NYGDET,No · Jahmyr Gibbs: 110+ rushing yards,no,rush_yds,Jahmyr Gibbs,DET,KXNFLRSHYDS-26DEC28NYGDET-DETJGIBBS0-110,0.545,0.55,0.0178,0.5678,0.5468,-2.1,-3.69,8,False,0.056,0.18,False,False
+NYGDET,Cam Skattebo: 110+ rushing yards,yes,rush_yds,Cam Skattebo,NYG,KXNFLRSHYDS-26DEC28NYGDET-NYGCSKATTEBO44-110,0.07,0.1,0.0063,0.1063,0.0289,-7.74,-72.77,8,False,0.783,-4.11,False,False
+NYGDET,No · Cam Skattebo: 110+ rushing yards,no,rush_yds,Cam Skattebo,NYG,KXNFLRSHYDS-26DEC28NYGDET-NYGCSKATTEBO44-110,0.93,0.96,0.003,0.963,0.9711,0.81,0.84,8,False,0.783,4.11,False,True
+NYGDET,J.J. McCarthy: 10+ rushing yards,yes,rush_yds,J.J. McCarthy,NYG,KXNFLRSHYDS-26DEC28NYGDET-NYGJMCCARTHY9-10,0.595,0.61,0.0169,0.6269,0.6207,-0.62,-0.98,8,False,0.323,2.57,False,False
+NYGDET,No · J.J. McCarthy: 10+ rushing yards,no,rush_yds,J.J. McCarthy,NYG,KXNFLRSHYDS-26DEC28NYGDET-NYGJMCCARTHY9-10,0.405,0.42,0.0174,0.4374,0.3793,-5.81,-13.28,8,False,0.323,-2.57,False,False
+NYGDET,Jahmyr Gibbs: 120+ rushing yards,yes,rush_yds,Jahmyr Gibbs,DET,KXNFLRSHYDS-26DEC28NYGDET-DETJGIBBS0-120,0.385,0.39,0.0168,0.4068,0.3853,-2.15,-5.27,8,False,0.142,0.03,False,False
+NYGDET,No · Jahmyr Gibbs: 120+ rushing yards,no,rush_yds,Jahmyr Gibbs,DET,KXNFLRSHYDS-26DEC28NYGDET-DETJGIBBS0-120,0.615,0.62,0.0169,0.6369,0.6147,-2.22,-3.49,8,False,0.142,-0.03,False,False
+NYGDET,Cam Skattebo: 30+ rushing yards,yes,rush_yds,Cam Skattebo,NYG,KXNFLRSHYDS-26DEC28NYGDET-NYGCSKATTEBO44-30,0.765,0.77,0.0125,0.7825,0.7683,-1.42,-1.82,8,False,0.504,0.33,False,True
+NYGDET,No · Cam Skattebo: 30+ rushing yards,no,rush_yds,Cam Skattebo,NYG,KXNFLRSHYDS-26DEC28NYGDET-NYGCSKATTEBO44-30,0.235,0.24,0.0129,0.2529,0.2317,-2.12,-8.38,8,False,0.504,-0.33,False,False
+NYGDET,Tyrone Tracy Jr.: 10+ rushing yards,yes,rush_yds,Tyrone Tracy Jr.,NYG,KXNFLRSHYDS-26DEC28NYGDET-NYGTTRACY29-10,0.775,0.78,0.0125,0.7925,0.7682,-2.43,-3.06,8,False,0.847,-0.68,False,False
+NYGDET,No · Tyrone Tracy Jr.: 10+ rushing yards,no,rush_yds,Tyrone Tracy Jr.,NYG,KXNFLRSHYDS-26DEC28NYGDET-NYGTTRACY29-10,0.225,0.23,0.0126,0.2426,0.2318,-1.08,-4.45,8,False,0.847,0.68,False,False
+NYGDET,Cam Skattebo: 50+ rushing yards,yes,rush_yds,Cam Skattebo,NYG,KXNFLRSHYDS-26DEC28NYGDET-NYGCSKATTEBO44-50,0.505,0.51,0.0179,0.5279,0.4895,-3.84,-7.27,8,False,0.02,-1.55,False,False
+NYGDET,No · Cam Skattebo: 50+ rushing yards,no,rush_yds,Cam Skattebo,NYG,KXNFLRSHYDS-26DEC28NYGDET-NYGCSKATTEBO44-50,0.495,0.5,0.0175,0.5175,0.5105,-0.7,-1.35,8,False,0.02,1.55,False,False
+NYGDET,Jahmyr Gibbs: 130+ rushing yards,yes,rush_yds,Jahmyr Gibbs,DET,KXNFLRSHYDS-26DEC28NYGDET-DETJGIBBS0-130,0.315,0.32,0.0155,0.3355,0.3281,-0.74,-2.21,8,False,0.222,1.31,False,False
+NYGDET,No · Jahmyr Gibbs: 130+ rushing yards,no,rush_yds,Jahmyr Gibbs,DET,KXNFLRSHYDS-26DEC28NYGDET-DETJGIBBS0-130,0.685,0.69,0.015,0.705,0.6719,-3.31,-4.69,8,False,0.222,-1.31,False,False
+NYGDET,Tyrone Tracy Jr.: 15+ rushing yards,yes,rush_yds,Tyrone Tracy Jr.,NYG,KXNFLRSHYDS-26DEC28NYGDET-NYGTTRACY29-15,0.675,0.69,0.015,0.705,0.6531,-5.19,-7.36,8,False,0.458,-2.19,False,False
+NYGDET,No · Tyrone Tracy Jr.: 15+ rushing yards,no,rush_yds,Tyrone Tracy Jr.,NYG,KXNFLRSHYDS-26DEC28NYGDET-NYGTTRACY29-15,0.325,0.34,0.0159,0.3559,0.3469,-0.89,-2.51,8,False,0.458,2.19,False,False
+NYGDET,Jahmyr Gibbs: 150+ rushing yards,yes,rush_yds,Jahmyr Gibbs,DET,KXNFLRSHYDS-26DEC28NYGDET-DETJGIBBS0-150,0.19,0.2,0.0112,0.2112,0.1942,-1.7,-8.05,8,False,0.365,0.42,False,False
+NYGDET,No · Jahmyr Gibbs: 150+ rushing yards,no,rush_yds,Jahmyr Gibbs,DET,KXNFLRSHYDS-26DEC28NYGDET-DETJGIBBS0-150,0.81,0.82,0.0108,0.8308,0.8058,-2.5,-3.01,8,False,0.365,-0.42,False,False
+NYGDET,Jahmyr Gibbs: 160+ rushing yards,yes,rush_yds,Jahmyr Gibbs,DET,KXNFLRSHYDS-26DEC28NYGDET-DETJGIBBS0-160,0.14,0.15,0.0089,0.1589,0.1453,-1.36,-8.55,8,False,0.429,0.53,False,False
+NYGDET,No · Jahmyr Gibbs: 160+ rushing yards,no,rush_yds,Jahmyr Gibbs,DET,KXNFLRSHYDS-26DEC28NYGDET-DETJGIBBS0-160,0.86,0.87,0.0082,0.8782,0.8547,-2.35,-2.68,8,False,0.429,-0.53,False,False
+NYGDET,J.J. McCarthy: 25+ rushing yards,yes,rush_yds,J.J. McCarthy,NYG,KXNFLRSHYDS-26DEC28NYGDET-NYGJMCCARTHY9-25,0.23,0.24,0.0129,0.2529,0.2232,-2.98,-11.77,8,False,0.565,-0.68,False,False
+NYGDET,No · J.J. McCarthy: 25+ rushing yards,no,rush_yds,J.J. McCarthy,NYG,KXNFLRSHYDS-26DEC28NYGDET-NYGJMCCARTHY9-25,0.77,0.78,0.0125,0.7925,0.7768,-1.57,-1.98,8,False,0.565,0.68,False,True
+NYGDET,Cam Skattebo: 25+ rushing yards,yes,rush_yds,Cam Skattebo,NYG,KXNFLRSHYDS-26DEC28NYGDET-NYGCSKATTEBO44-25,0.835,0.84,0.01,0.85,0.838,-1.2,-1.41,8,False,0.683,0.3,False,True
+NYGDET,No · Cam Skattebo: 25+ rushing yards,no,rush_yds,Cam Skattebo,NYG,KXNFLRSHYDS-26DEC28NYGDET-NYGCSKATTEBO44-25,0.165,0.17,0.01,0.18,0.162,-1.8,-10.03,8,False,0.683,-0.3,False,False
+NYGDET,Cam Skattebo: 80+ rushing yards,yes,rush_yds,Cam Skattebo,NYG,KXNFLRSHYDS-26DEC28NYGDET-NYGCSKATTEBO44-80,0.195,0.21,0.0117,0.2217,0.1444,-7.73,-34.87,8,False,0.466,-5.06,False,False
+NYGDET,No · Cam Skattebo: 80+ rushing yards,no,rush_yds,Cam Skattebo,NYG,KXNFLRSHYDS-26DEC28NYGDET-NYGCSKATTEBO44-80,0.805,0.82,0.0108,0.8308,0.8556,2.48,2.98,8,False,0.466,5.06,False,True
+NYGDET,Tyrone Tracy Jr.: 20+ rushing yards,yes,rush_yds,Tyrone Tracy Jr.,NYG,KXNFLRSHYDS-26DEC28NYGDET-NYGTTRACY29-20,0.57,0.59,0.0175,0.6075,0.5634,-4.41,-7.27,8,False,0.178,-0.66,False,False
+NYGDET,No · Tyrone Tracy Jr.: 20+ rushing yards,no,rush_yds,Tyrone Tracy Jr.,NYG,KXNFLRSHYDS-26DEC28NYGDET-NYGTTRACY29-20,0.43,0.45,0.0177,0.4677,0.4366,-3.11,-6.65,8,False,0.178,0.66,False,False
+NYGDET,Jahmyr Gibbs: 140+ rushing yards,yes,rush_yds,Jahmyr Gibbs,DET,KXNFLRSHYDS-26DEC28NYGDET-DETJGIBBS0-140,0.245,0.25,0.0133,0.2632,0.2507,-1.26,-4.77,8,False,0.296,0.57,False,False
+NYGDET,No · Jahmyr Gibbs: 140+ rushing yards,no,rush_yds,Jahmyr Gibbs,DET,KXNFLRSHYDS-26DEC28NYGDET-DETJGIBBS0-140,0.755,0.76,0.0131,0.7731,0.7493,-2.38,-3.08,8,False,0.296,-0.57,False,False
+NYGDET,J.J. McCarthy: 30+ rushing yards,yes,rush_yds,J.J. McCarthy,NYG,KXNFLRSHYDS-26DEC28NYGDET-NYGJMCCARTHY9-30,0.175,0.18,0.0104,0.1904,0.1435,-4.69,-24.61,8,False,0.744,-3.15,False,False
+NYGDET,No · J.J. McCarthy: 30+ rushing yards,no,rush_yds,J.J. McCarthy,NYG,KXNFLRSHYDS-26DEC28NYGDET-NYGJMCCARTHY9-30,0.825,0.83,0.01,0.84,0.8565,1.65,1.96,8,False,0.744,3.15,False,True
+NYGDET,Cam Skattebo: 120+ rushing yards,yes,rush_yds,Cam Skattebo,NYG,KXNFLRSHYDS-26DEC28NYGDET-NYGCSKATTEBO44-120,0.04,0.06,0.004,0.064,0.0175,-4.65,-72.72,7,False,0.87,-2.25,False,False
+NYGDET,No · Cam Skattebo: 120+ rushing yards,no,rush_yds,Cam Skattebo,NYG,KXNFLRSHYDS-26DEC28NYGDET-NYGCSKATTEBO44-120,0.96,0.98,0.002,0.982,0.9825,0.05,0.06,7,False,0.87,2.25,False,True
+NYGDET,Cam Skattebo: 40+ rushing yards,yes,rush_yds,Cam Skattebo,NYG,KXNFLRSHYDS-26DEC28NYGDET-NYGCSKATTEBO44-40,0.64,0.65,0.016,0.666,0.6298,-3.62,-5.44,8,False,0.221,-1.02,False,False
+NYGDET,No · Cam Skattebo: 40+ rushing yards,no,rush_yds,Cam Skattebo,NYG,KXNFLRSHYDS-26DEC28NYGDET-NYGCSKATTEBO44-40,0.36,0.37,0.0167,0.3867,0.3702,-1.65,-4.26,8,False,0.221,1.02,False,False
+NYGDET,Tyrone Tracy Jr.: 30+ rushing yards,yes,rush_yds,Tyrone Tracy Jr.,NYG,KXNFLRSHYDS-26DEC28NYGDET-NYGTTRACY29-30,0.38,0.4,0.0168,0.4168,0.4152,-0.16,-0.39,8,False,0.261,3.52,False,False
+NYGDET,No · Tyrone Tracy Jr.: 30+ rushing yards,no,rush_yds,Tyrone Tracy Jr.,NYG,KXNFLRSHYDS-26DEC28NYGDET-NYGTTRACY29-30,0.62,0.64,0.0167,0.6567,0.5848,-7.19,-10.94,8,False,0.261,-3.52,False,False
+NYGDET,Tyrone Tracy Jr.: 60+ rushing yards,yes,rush_yds,Tyrone Tracy Jr.,NYG,KXNFLRSHYDS-26DEC28NYGDET-NYGTTRACY29-60,0.08,0.1,0.0063,0.1063,0.1132,0.69,6.47,2,False,0.946,3.32,False,False
+NYGDET,No · Tyrone Tracy Jr.: 60+ rushing yards,no,rush_yds,Tyrone Tracy Jr.,NYG,KXNFLRSHYDS-26DEC28NYGDET-NYGTTRACY29-60,0.92,0.94,0.004,0.944,0.8868,-5.72,-6.06,2,False,0.946,-3.32,False,False
+NYGDET,Jared Goff: 325+ passing yards,yes,pass_yds,Jared Goff,DET,KXNFLPASSYDS-26DEC28NYGDET-DETJGOFF16-325,0.175,0.18,0.0104,0.1904,0.179,-1.13,-5.95,8,False,0.23,0.4,False,False
+NYGDET,No · Jared Goff: 325+ passing yards,no,pass_yds,Jared Goff,DET,KXNFLPASSYDS-26DEC28NYGDET-DETJGOFF16-325,0.825,0.83,0.01,0.84,0.821,-1.9,-2.27,8,False,0.23,-0.4,False,False
+NYGDET,Jared Goff: 250+ passing yards,yes,pass_yds,Jared Goff,DET,KXNFLPASSYDS-26DEC28NYGDET-DETJGOFF16-250,0.56,0.57,0.0176,0.5876,0.5453,-4.24,-7.21,8,False,0.031,-1.47,False,False
+NYGDET,No · Jared Goff: 250+ passing yards,no,pass_yds,Jared Goff,DET,KXNFLPASSYDS-26DEC28NYGDET-DETJGOFF16-250,0.44,0.45,0.0177,0.4677,0.4547,-1.3,-2.77,8,False,0.031,1.47,False,False
+NYGDET,J.J. McCarthy: 225+ passing yards,yes,pass_yds,J.J. McCarthy,NYG,KXNFLPASSYDS-26DEC28NYGDET-NYGJMCCARTHY9-225,0.505,0.51,0.0179,0.5279,0.4953,-3.26,-6.18,8,False,0.004,-0.97,False,False
+NYGDET,No · J.J. McCarthy: 225+ passing yards,no,pass_yds,J.J. McCarthy,NYG,KXNFLPASSYDS-26DEC28NYGDET-NYGJMCCARTHY9-225,0.495,0.5,0.0175,0.5175,0.5047,-1.28,-2.46,8,False,0.004,0.97,False,False
+NYGDET,Jared Goff: 300+ passing yards,yes,pass_yds,Jared Goff,DET,KXNFLPASSYDS-26DEC28NYGDET-DETJGOFF16-300,0.275,0.28,0.0143,0.2943,0.2804,-1.39,-4.71,8,False,0.151,0.54,False,False
+NYGDET,No · Jared Goff: 300+ passing yards,no,pass_yds,Jared Goff,DET,KXNFLPASSYDS-26DEC28NYGDET-DETJGOFF16-300,0.725,0.73,0.0138,0.7438,0.7196,-2.43,-3.26,8,False,0.151,-0.54,False,False
+NYGDET,Jared Goff: 175+ passing yards,yes,pass_yds,Jared Goff,DET,KXNFLPASSYDS-26DEC28NYGDET-DETJGOFF16-175,0.875,0.88,0.0082,0.8882,0.8437,-4.45,-5.01,8,False,0.387,-3.13,False,False
+NYGDET,No · Jared Goff: 175+ passing yards,no,pass_yds,Jared Goff,DET,KXNFLPASSYDS-26DEC28NYGDET-DETJGOFF16-175,0.125,0.13,0.008,0.138,0.1563,1.83,13.25,8,False,0.387,3.13,False,False
+NYGDET,J.J. McCarthy: 300+ passing yards,yes,pass_yds,J.J. McCarthy,NYG,KXNFLPASSYDS-26DEC28NYGDET-NYGJMCCARTHY9-300,0.15,0.16,0.0095,0.1695,0.1361,-3.34,-19.7,7,False,0.292,-1.39,False,False
+NYGDET,No · J.J. McCarthy: 300+ passing yards,no,pass_yds,J.J. McCarthy,NYG,KXNFLPASSYDS-26DEC28NYGDET-NYGJMCCARTHY9-300,0.85,0.86,0.0091,0.8691,0.8639,-0.52,-0.6,7,False,0.292,1.39,False,True
+NYGDET,Jared Goff: 275+ passing yards,yes,pass_yds,Jared Goff,DET,KXNFLPASSYDS-26DEC28NYGDET-DETJGOFF16-275,0.41,0.42,0.0174,0.4374,0.4024,-3.5,-8.01,8,False,0.064,-0.76,False,False
+NYGDET,No · Jared Goff: 275+ passing yards,no,pass_yds,Jared Goff,DET,KXNFLPASSYDS-26DEC28NYGDET-DETJGOFF16-275,0.59,0.6,0.0169,0.6169,0.5976,-1.92,-3.12,8,False,0.064,0.76,False,False
+NYGDET,Jared Goff: 200+ passing yards,yes,pass_yds,Jared Goff,DET,KXNFLPASSYDS-26DEC28NYGDET-DETJGOFF16-200,0.785,0.79,0.0117,0.8017,0.7582,-4.35,-5.43,8,False,0.254,-2.68,False,False
+NYGDET,No · Jared Goff: 200+ passing yards,no,pass_yds,Jared Goff,DET,KXNFLPASSYDS-26DEC28NYGDET-DETJGOFF16-200,0.215,0.22,0.0122,0.2322,0.2418,0.96,4.14,8,False,0.254,2.68,False,False
+NYGDET,J.J. McCarthy: 150+ passing yards,yes,pass_yds,J.J. McCarthy,NYG,KXNFLPASSYDS-26DEC28NYGDET-NYGJMCCARTHY9-150,0.85,0.86,0.0091,0.8691,0.8289,-4.02,-4.62,8,False,0.4,-2.11,False,False
+NYGDET,No · J.J. McCarthy: 150+ passing yards,no,pass_yds,J.J. McCarthy,NYG,KXNFLPASSYDS-26DEC28NYGDET-NYGJMCCARTHY9-150,0.15,0.16,0.0095,0.1695,0.1711,0.16,0.93,8,False,0.4,2.11,False,False
+NYGDET,Jared Goff: 225+ passing yards,yes,pass_yds,Jared Goff,DET,KXNFLPASSYDS-26DEC28NYGDET-DETJGOFF16-225,0.68,0.69,0.015,0.705,0.6563,-4.87,-6.91,8,False,0.137,-2.37,False,False
+NYGDET,No · Jared Goff: 225+ passing yards,no,pass_yds,Jared Goff,DET,KXNFLPASSYDS-26DEC28NYGDET-DETJGOFF16-225,0.32,0.33,0.0157,0.3457,0.3437,-0.19,-0.56,8,False,0.137,2.37,False,False
+NYGDET,Jared Goff: 350+ passing yards,yes,pass_yds,Jared Goff,DET,KXNFLPASSYDS-26DEC28NYGDET-DETJGOFF16-350,0.115,0.12,0.0075,0.1275,0.1142,-1.32,-10.38,3,False,0.304,-0.08,False,False
+NYGDET,No · Jared Goff: 350+ passing yards,no,pass_yds,Jared Goff,DET,KXNFLPASSYDS-26DEC28NYGDET-DETJGOFF16-350,0.885,0.89,0.0073,0.8973,0.8858,-1.15,-1.28,3,False,0.304,0.08,False,True
+NYGDET,J.J. McCarthy: 200+ passing yards,yes,pass_yds,J.J. McCarthy,NYG,KXNFLPASSYDS-26DEC28NYGDET-NYGJMCCARTHY9-200,0.63,0.64,0.0167,0.6567,0.6192,-3.74,-5.7,8,False,0.113,-1.08,False,False
+NYGDET,No · J.J. McCarthy: 200+ passing yards,no,pass_yds,J.J. McCarthy,NYG,KXNFLPASSYDS-26DEC28NYGDET-NYGJMCCARTHY9-200,0.37,0.38,0.0165,0.3965,0.3808,-1.58,-3.98,8,False,0.113,1.08,False,False
+NYGDET,J.J. McCarthy: 250+ passing yards,yes,pass_yds,J.J. McCarthy,NYG,KXNFLPASSYDS-26DEC28NYGDET-NYGJMCCARTHY9-250,0.35,0.36,0.0163,0.3763,0.3564,-1.99,-5.29,8,False,0.11,0.64,False,False
+NYGDET,No · J.J. McCarthy: 250+ passing yards,no,pass_yds,J.J. McCarthy,NYG,KXNFLPASSYDS-26DEC28NYGDET-NYGJMCCARTHY9-250,0.65,0.66,0.016,0.676,0.6436,-3.24,-4.79,8,False,0.11,-0.64,False,False
+NYGDET,J.J. McCarthy: 275+ passing yards,yes,pass_yds,J.J. McCarthy,NYG,KXNFLPASSYDS-26DEC28NYGDET-NYGJMCCARTHY9-275,0.23,0.25,0.0133,0.2632,0.2223,-4.09,-15.54,8,False,0.205,-0.77,False,False
+NYGDET,No · J.J. McCarthy: 275+ passing yards,no,pass_yds,J.J. McCarthy,NYG,KXNFLPASSYDS-26DEC28NYGDET-NYGJMCCARTHY9-275,0.77,0.79,0.0117,0.8017,0.7777,-2.4,-2.99,8,False,0.205,0.77,False,True
+NYGDET,J.J. McCarthy: 175+ passing yards,yes,pass_yds,J.J. McCarthy,NYG,KXNFLPASSYDS-26DEC28NYGDET-NYGJMCCARTHY9-175,0.76,0.77,0.0125,0.7825,0.7342,-4.83,-6.18,8,False,0.246,-2.58,False,False
+NYGDET,No · J.J. McCarthy: 175+ passing yards,no,pass_yds,J.J. McCarthy,NYG,KXNFLPASSYDS-26DEC28NYGDET-NYGJMCCARTHY9-175,0.24,0.25,0.0133,0.2632,0.2658,0.26,0.98,8,False,0.246,2.58,False,False
+NYGDET,Cam Skattebo: 110+ rushing and receiving yards combined,yes,rr_yds,Cam Skattebo,NYG,KXNFLRRYDS-26DEC28NYGDET-NYGCSKATTEBO44-110,0.115,0.14,0.0085,0.1485,0.1128,-3.57,-24.04,5,False,0.554,-0.22,False,False
+NYGDET,No · Cam Skattebo: 110+ rushing and receiving yards combined,no,rr_yds,Cam Skattebo,NYG,KXNFLRRYDS-26DEC28NYGDET-NYGCSKATTEBO44-110,0.885,0.91,0.006,0.916,0.8872,-2.88,-3.14,5,False,0.554,0.22,False,True
+NYGDET,Jahmyr Gibbs: 200+ rushing and receiving yards combined,yes,rr_yds,Jahmyr Gibbs,DET,KXNFLRRYDS-26DEC28NYGDET-DETJGIBBS0-200,0.155,0.16,0.0095,0.1695,0.1628,-0.67,-3.97,4,False,0.321,0.78,False,False
+NYGDET,No · Jahmyr Gibbs: 200+ rushing and receiving yards combined,no,rr_yds,Jahmyr Gibbs,DET,KXNFLRRYDS-26DEC28NYGDET-DETJGIBBS0-200,0.845,0.85,0.0091,0.8591,0.8372,-2.19,-2.55,4,False,0.321,-0.78,False,False
+NYGDET,Jahmyr Gibbs: 150+ rushing and receiving yards combined,yes,rr_yds,Jahmyr Gibbs,DET,KXNFLRRYDS-26DEC28NYGDET-DETJGIBBS0-150,0.455,0.46,0.0176,0.4776,0.4789,0.13,0.27,4,False,0.034,2.39,False,False
+NYGDET,No · Jahmyr Gibbs: 150+ rushing and receiving yards combined,no,rr_yds,Jahmyr Gibbs,DET,KXNFLRRYDS-26DEC28NYGDET-DETJGIBBS0-150,0.545,0.55,0.0178,0.5678,0.5211,-4.67,-8.23,4,False,0.034,-2.39,False,False
+NYGDET,Jahmyr Gibbs: 170+ rushing and receiving yards combined,yes,rr_yds,Jahmyr Gibbs,DET,KXNFLRRYDS-26DEC28NYGDET-DETJGIBBS0-170,0.335,0.34,0.0159,0.3559,0.3373,-1.85,-5.21,4,False,0.159,0.23,False,False
+NYGDET,No · Jahmyr Gibbs: 170+ rushing and receiving yards combined,no,rr_yds,Jahmyr Gibbs,DET,KXNFLRRYDS-26DEC28NYGDET-DETJGIBBS0-170,0.665,0.67,0.0157,0.6857,0.6627,-2.3,-3.36,4,False,0.159,-0.23,False,False
+NYGDET,Cam Skattebo: 80+ rushing and receiving yards combined,yes,rr_yds,Cam Skattebo,NYG,KXNFLRRYDS-26DEC28NYGDET-NYGCSKATTEBO44-80,0.325,0.35,0.0161,0.3661,0.321,-4.51,-12.31,5,False,0.237,-0.4,False,False
+NYGDET,No · Cam Skattebo: 80+ rushing and receiving yards combined,no,rr_yds,Cam Skattebo,NYG,KXNFLRRYDS-26DEC28NYGDET-NYGCSKATTEBO44-80,0.675,0.7,0.015,0.715,0.679,-3.6,-5.04,5,False,0.237,0.4,False,True
+NYGDET,Tyrone Tracy Jr.: 40+ rushing and receiving yards combined,yes,rr_yds,Tyrone Tracy Jr.,NYG,KXNFLRRYDS-26DEC28NYGDET-NYGTTRACY29-40,0.43,0.45,0.0177,0.4677,0.4348,-3.3,-7.05,5,False,0.104,0.48,False,False
+NYGDET,No · Tyrone Tracy Jr.: 40+ rushing and receiving yards combined,no,rr_yds,Tyrone Tracy Jr.,NYG,KXNFLRRYDS-26DEC28NYGDET-NYGTTRACY29-40,0.57,0.59,0.0175,0.6075,0.5652,-4.23,-6.96,5,False,0.104,-0.48,False,False
+NYGDET,Tyrone Tracy Jr.: 60+ rushing and receiving yards combined,yes,rr_yds,Tyrone Tracy Jr.,NYG,KXNFLRRYDS-26DEC28NYGDET-NYGTTRACY29-60,0.19,0.21,0.0117,0.2217,0.2008,-2.09,-9.43,5,False,0.505,1.08,False,False
+NYGDET,No · Tyrone Tracy Jr.: 60+ rushing and receiving yards combined,no,rr_yds,Tyrone Tracy Jr.,NYG,KXNFLRRYDS-26DEC28NYGDET-NYGTTRACY29-60,0.81,0.83,0.01,0.84,0.7992,-4.08,-4.86,5,False,0.505,-1.08,False,False
+NYGDET,Cam Skattebo: 60+ rushing and receiving yards combined,yes,rr_yds,Cam Skattebo,NYG,KXNFLRRYDS-26DEC28NYGDET-NYGCSKATTEBO44-60,0.53,0.55,0.0178,0.5678,0.5375,-3.03,-5.33,5,False,0.048,0.75,False,False
+NYGDET,No · Cam Skattebo: 60+ rushing and receiving yards combined,no,rr_yds,Cam Skattebo,NYG,KXNFLRRYDS-26DEC28NYGDET-NYGCSKATTEBO44-60,0.47,0.49,0.0175,0.5075,0.4625,-4.5,-8.87,5,False,0.048,-0.75,False,False
+NYGDET,Tyler Conklin: 1+ touchdowns,yes,td,Tyler Conklin,DET,KXNFLTD-26DEC28NYGDET-DETTCONKLIN83-1,0.065,0.08,0.0052,0.0852,0.0895,0.43,5.06,6,True,0.0,2.45,False,False
+NYGDET,No · Tyler Conklin: 1+ touchdowns,no,td,Tyler Conklin,DET,KXNFLTD-26DEC28NYGDET-DETTCONKLIN83-1,0.935,0.95,0.004,0.954,0.9105,-4.35,-4.56,6,True,0.0,-2.45,False,False
+NYGDET,Jahmyr Gibbs: 1+ touchdowns,yes,td,Jahmyr Gibbs,DET,KXNFLTD-26DEC28NYGDET-DETJGIBBS0-1,0.755,0.76,0.0131,0.7731,0.7364,-3.67,-4.74,7,True,0.0,-1.86,False,False
+NYGDET,No · Jahmyr Gibbs: 1+ touchdowns,no,td,Jahmyr Gibbs,DET,KXNFLTD-26DEC28NYGDET-DETJGIBBS0-1,0.245,0.25,0.0133,0.2632,0.2636,0.04,0.13,7,True,0.0,1.86,False,False
+NYGDET,Jahmyr Gibbs: 2+ touchdowns,yes,td,Jahmyr Gibbs,DET,KXNFLTD-26DEC28NYGDET-DETJGIBBS0-2,0.385,0.39,0.0168,0.4068,0.3859,-2.09,-5.14,7,True,0.3,0.09,False,False
+NYGDET,No · Jahmyr Gibbs: 2+ touchdowns,no,td,Jahmyr Gibbs,DET,KXNFLTD-26DEC28NYGDET-DETJGIBBS0-2,0.615,0.62,0.0169,0.6369,0.6141,-2.28,-3.58,7,True,0.3,-0.09,False,False
+NYGDET,Jared Goff: 1+ touchdowns,yes,td,Jared Goff,DET,KXNFLTD-26DEC28NYGDET-DETJGOFF16-1,0.085,0.09,0.0058,0.0958,0.0837,-1.21,-12.65,6,True,0.0,-0.13,False,False
+NYGDET,No · Jared Goff: 1+ touchdowns,no,td,Jared Goff,DET,KXNFLTD-26DEC28NYGDET-DETJGOFF16-1,0.915,0.92,0.006,0.926,0.9163,-0.97,-1.04,6,True,0.0,0.13,False,False
+NYGDET,Sam LaPorta: 1+ touchdowns,yes,td,Sam LaPorta,DET,KXNFLTD-26DEC28NYGDET-DETSLAPORTA87-1,0.455,0.46,0.0176,0.4776,0.477,-0.06,-0.13,7,True,0.0,2.2,False,False
+NYGDET,No · Sam LaPorta: 1+ touchdowns,no,td,Sam LaPorta,DET,KXNFLTD-26DEC28NYGDET-DETSLAPORTA87-1,0.545,0.55,0.0178,0.5678,0.523,-4.48,-7.88,7,True,0.0,-2.2,False,False
+NYGDET,Isaac TeSlaa: 1+ touchdowns,yes,td,Isaac TeSlaa,DET,KXNFLTD-26DEC28NYGDET-DETITESLAA18-1,0.265,0.27,0.0141,0.2841,0.2844,0.03,0.11,5,True,0.0,1.94,False,False
+NYGDET,No · Isaac TeSlaa: 1+ touchdowns,no,td,Isaac TeSlaa,DET,KXNFLTD-26DEC28NYGDET-DETITESLAA18-1,0.735,0.74,0.0138,0.7538,0.7156,-3.82,-5.07,5,True,0.0,-1.94,False,False
+NYGDET,Isaac TeSlaa: 2+ touchdowns,yes,td,Isaac TeSlaa,DET,KXNFLTD-26DEC28NYGDET-DETITESLAA18-2,0.04,0.05,0.0034,0.0534,0.0451,-0.82,-15.41,5,True,0.3,0.51,False,False
+NYGDET,No · Isaac TeSlaa: 2+ touchdowns,no,td,Isaac TeSlaa,DET,KXNFLTD-26DEC28NYGDET-DETITESLAA18-2,0.96,0.97,0.003,0.973,0.9549,-1.81,-1.86,5,True,0.3,-0.51,False,False
+NYGDET,Isaac TeSlaa: 3+ touchdowns,yes,td,Isaac TeSlaa,DET,KXNFLTD-26DEC28NYGDET-DETITESLAA18-3,0.005,0.01,0.0007,0.0107,0.0049,-0.58,-53.9,5,True,0.3,-0.01,False,False
+NYGDET,Sione Vaki: 2+ touchdowns,yes,td,Sione Vaki,DET,KXNFLTD-26DEC28NYGDET-DETSVAKI33-2,0.015,0.02,0.0014,0.0214,0.0086,-1.28,-59.82,6,True,0.3,-0.64,False,False
+NYGDET,No · Sione Vaki: 2+ touchdowns,no,td,Sione Vaki,DET,KXNFLTD-26DEC28NYGDET-DETSVAKI33-2,0.985,0.99,0.001,0.991,0.9914,0.04,0.04,6,True,0.3,0.64,False,False
+NYGDET,Jameson Williams: 1+ touchdowns,yes,td,Jameson Williams,DET,KXNFLTD-26DEC28NYGDET-DETJWILLIAMS1-1,0.465,0.47,0.0176,0.4876,0.4747,-1.29,-2.65,7,True,0.0,0.97,False,False
+NYGDET,No · Jameson Williams: 1+ touchdowns,no,td,Jameson Williams,DET,KXNFLTD-26DEC28NYGDET-DETJWILLIAMS1-1,0.535,0.54,0.0178,0.5578,0.5253,-3.25,-5.82,7,True,0.0,-0.97,False,False
+NYGDET,Jameson Williams: 2+ touchdowns,yes,td,Jameson Williams,DET,KXNFLTD-26DEC28NYGDET-DETJWILLIAMS1-2,0.12,0.13,0.008,0.138,0.1366,-0.14,-1.05,7,True,0.3,1.66,False,False
+NYGDET,No · Jameson Williams: 2+ touchdowns,no,td,Jameson Williams,DET,KXNFLTD-26DEC28NYGDET-DETJWILLIAMS1-2,0.88,0.89,0.0073,0.8973,0.8634,-3.39,-3.77,7,True,0.3,-1.66,False,False
+NYGDET,Malachi Fields: 2+ touchdowns,yes,td,Malachi Fields,NYG,KXNFLTD-26DEC28NYGDET-NYGMFIELDS88-2,0.02,0.03,0.002,0.032,0.0225,-0.95,-29.67,6,True,0.3,0.25,False,False
+NYGDET,No · Malachi Fields: 2+ touchdowns,no,td,Malachi Fields,NYG,KXNFLTD-26DEC28NYGDET-NYGMFIELDS88-2,0.98,0.99,0.001,0.991,0.9775,-1.35,-1.37,6,True,0.3,-0.25,False,False
+NYGDET,Jalin Hyatt: 2+ touchdowns,yes,td,Jalin Hyatt,NYG,KXNFLTD-26DEC28NYGDET-NYGJHYATT81-2,0.005,0.01,0.0007,0.0107,0.008,-0.27,-25.36,6,True,0.3,0.3,False,False
+NYGDET,Isaiah Likely: 1+ touchdowns,yes,td,Isaiah Likely,NYG,KXNFLTD-26DEC28NYGDET-NYGILIKELY9-1,0.375,0.38,0.0165,0.3965,0.3699,-2.67,-6.72,7,True,0.0,-0.51,False,False
+NYGDET,No · Isaiah Likely: 1+ touchdowns,no,td,Isaiah Likely,NYG,KXNFLTD-26DEC28NYGDET-NYGILIKELY9-1,0.625,0.63,0.0167,0.6467,0.6301,-1.65,-2.56,7,True,0.0,0.51,False,False
+NYGDET,Isaiah Likely: 2+ touchdowns,yes,td,Isaiah Likely,NYG,KXNFLTD-26DEC28NYGDET-NYGILIKELY9-2,0.06,0.07,0.0046,0.0746,0.079,0.45,5.97,7,True,0.3,1.9,False,False
+NYGDET,No · Isaiah Likely: 2+ touchdowns,no,td,Isaiah Likely,NYG,KXNFLTD-26DEC28NYGDET-NYGILIKELY9-2,0.94,0.95,0.004,0.954,0.921,-3.3,-3.46,7,True,0.3,-1.9,False,False
+NYGDET,J.J. McCarthy: 1+ touchdowns,yes,td,J.J. McCarthy,NYG,KXNFLTD-26DEC28NYGDET-NYGJMCCARTHY9-1,0.095,0.1,0.0063,0.1063,0.1013,-0.5,-4.72,6,True,0.0,0.63,False,False
+NYGDET,No · J.J. McCarthy: 1+ touchdowns,no,td,J.J. McCarthy,NYG,KXNFLTD-26DEC28NYGDET-NYGJMCCARTHY9-1,0.905,0.91,0.006,0.916,0.8987,-1.73,-1.89,6,True,0.0,-0.63,False,False
+NYGDET,Cam Skattebo: 1+ touchdowns,yes,td,Cam Skattebo,NYG,KXNFLTD-26DEC28NYGDET-NYGCSKATTEBO44-1,0.405,0.41,0.0171,0.4271,0.4082,-1.89,-4.42,7,True,0.0,0.32,False,False
+NYGDET,No · Cam Skattebo: 1+ touchdowns,no,td,Cam Skattebo,NYG,KXNFLTD-26DEC28NYGDET-NYGCSKATTEBO44-1,0.595,0.6,0.0169,0.6169,0.5918,-2.51,-4.07,7,True,0.0,-0.32,False,False
+NYGDET,Tyrone Tracy Jr.: 2+ touchdowns,yes,td,Tyrone Tracy Jr.,NYG,KXNFLTD-26DEC28NYGDET-NYGTTRACY29-2,0.02,0.03,0.002,0.032,0.022,-1.01,-31.42,6,True,0.3,0.2,False,False
+NYGDET,No · Tyrone Tracy Jr.: 2+ touchdowns,no,td,Tyrone Tracy Jr.,NYG,KXNFLTD-26DEC28NYGDET-NYGTTRACY29-2,0.98,0.99,0.001,0.991,0.978,-1.3,-1.31,6,True,0.3,-0.2,False,False
+NYGDET,Jameis Winston: 1+ touchdowns,yes,td,Jameis Winston,NYG,KXNFLTD-26DEC28NYGDET-NYGJWINSTON19-1,0.245,0.25,0.0133,0.2632,0.2744,1.12,4.25,5,True,0.0,2.94,False,False
+NYGDET,No · Jameis Winston: 1+ touchdowns,no,td,Jameis Winston,NYG,KXNFLTD-26DEC28NYGDET-NYGJWINSTON19-1,0.755,0.76,0.0131,0.7731,0.7256,-4.75,-6.15,5,True,0.0,-2.94,False,False
+NYGDET,Jameis Winston: 3+ touchdowns,yes,td,Jameis Winston,NYG,KXNFLTD-26DEC28NYGDET-NYGJWINSTON19-3,0.015,0.02,0.0014,0.0214,0.0044,-1.7,-79.56,5,True,0.3,-1.06,False,False
+NYGDET,No · Jameis Winston: 3+ touchdowns,no,td,Jameis Winston,NYG,KXNFLTD-26DEC28NYGDET-NYGJWINSTON19-3,0.985,0.99,0.001,0.991,0.9956,0.46,0.47,5,True,0.3,1.06,False,False
+NYGDET,Tay Martin: 1+ touchdowns,yes,td,Tay Martin,DET,KXNFLTD-26DEC28NYGDET-DETTMARTIN17-1,0.05,0.06,0.004,0.064,0.0668,0.28,4.41,6,True,0.0,1.68,False,False
+NYGDET,No · Tay Martin: 1+ touchdowns,no,td,Tay Martin,DET,KXNFLTD-26DEC28NYGDET-DETTMARTIN17-1,0.95,0.96,0.003,0.963,0.9332,-2.98,-3.09,6,True,0.0,-1.68,False,False
+NYGDET,J.J. McCarthy: 2+ touchdowns,yes,td,J.J. McCarthy,NYG,KXNFLTD-26DEC28NYGDET-NYGJMCCARTHY9-2,0.005,0.01,0.0007,0.0107,0.0055,-0.52,-48.62,6,True,0.3,0.05,False,False
+NYGDET,Sam LaPorta: 3+ touchdowns,yes,td,Sam LaPorta,DET,KXNFLTD-26DEC28NYGDET-DETSLAPORTA87-3,0.02,0.03,0.002,0.032,0.0282,-0.39,-12.02,7,True,0.3,0.82,False,False
+NYGDET,No · Sam LaPorta: 3+ touchdowns,no,td,Sam LaPorta,DET,KXNFLTD-26DEC28NYGDET-DETSLAPORTA87-3,0.98,0.99,0.001,0.991,0.9718,-1.92,-1.94,7,True,0.3,-0.82,False,False
+NYGDET,Sione Vaki: 1+ touchdowns,yes,td,Sione Vaki,DET,KXNFLTD-26DEC28NYGDET-DETSVAKI33-1,0.11,0.12,0.0075,0.1275,0.1276,0.02,0.14,6,True,0.0,1.76,False,False
+NYGDET,No · Sione Vaki: 1+ touchdowns,no,td,Sione Vaki,DET,KXNFLTD-26DEC28NYGDET-DETSVAKI33-1,0.89,0.9,0.0064,0.9064,0.8724,-3.4,-3.75,6,True,0.0,-1.76,False,False
+NYGDET,Brock Wright: 2+ touchdowns,yes,td,Brock Wright,DET,KXNFLTD-26DEC28NYGDET-DETBWRIGHT89-2,0.015,0.02,0.0014,0.0214,0.0079,-1.34,-62.91,6,True,0.3,-0.71,False,False
+NYGDET,No · Brock Wright: 2+ touchdowns,no,td,Brock Wright,DET,KXNFLTD-26DEC28NYGDET-DETBWRIGHT89-2,0.985,0.99,0.001,0.991,0.9921,0.11,0.11,6,True,0.3,0.71,False,False
+NYGDET,Malik Nabers: 1+ touchdowns,yes,td,Malik Nabers,NYG,KXNFLTD-26DEC28NYGDET-NYGMNABERS1-1,0.355,0.36,0.0163,0.3763,0.3599,-1.64,-4.35,7,True,0.0,0.49,False,False
+NYGDET,No · Malik Nabers: 1+ touchdowns,no,td,Malik Nabers,NYG,KXNFLTD-26DEC28NYGDET-NYGMNABERS1-1,0.645,0.65,0.016,0.666,0.6401,-2.59,-3.89,7,True,0.0,-0.49,False,False
+NYGDET,Malik Nabers: 2+ touchdowns,yes,td,Malik Nabers,NYG,KXNFLTD-26DEC28NYGDET-NYGMNABERS1-2,0.065,0.07,0.0046,0.0746,0.0745,-0.01,-0.11,7,True,0.3,0.95,False,False
+NYGDET,No · Malik Nabers: 2+ touchdowns,no,td,Malik Nabers,NYG,KXNFLTD-26DEC28NYGDET-NYGMNABERS1-2,0.935,0.94,0.004,0.944,0.9255,-1.85,-1.96,7,True,0.3,-0.95,False,False
+NYGDET,Cam Skattebo: 3+ touchdowns,yes,td,Cam Skattebo,NYG,KXNFLTD-26DEC28NYGDET-NYGCSKATTEBO44-3,0.015,0.02,0.0014,0.0214,0.0165,-0.49,-22.88,7,True,0.3,0.15,False,False
+NYGDET,No · Cam Skattebo: 3+ touchdowns,no,td,Cam Skattebo,NYG,KXNFLTD-26DEC28NYGDET-NYGCSKATTEBO44-3,0.985,0.99,0.001,0.991,0.9835,-0.75,-0.76,7,True,0.3,-0.15,False,False
+NYGDET,Xavier Gipson: 1+ touchdowns,yes,td,Xavier Gipson,NYG,KXNFLTD-26DEC28NYGDET-NYGXGIPSON47-1,0.05,0.06,0.004,0.064,0.0774,1.34,20.93,6,True,0.0,2.74,False,False
+NYGDET,No · Xavier Gipson: 1+ touchdowns,no,td,Xavier Gipson,NYG,KXNFLTD-26DEC28NYGDET-NYGXGIPSON47-1,0.95,0.96,0.003,0.963,0.9226,-4.04,-4.19,6,True,0.0,-2.74,False,False
+NYGDET,Jameson Williams: 3+ touchdowns,yes,td,Jameson Williams,DET,KXNFLTD-26DEC28NYGDET-DETJWILLIAMS1-3,0.02,0.03,0.002,0.032,0.0277,-0.43,-13.53,7,True,0.3,0.77,False,False
+NYGDET,No · Jameson Williams: 3+ touchdowns,no,td,Jameson Williams,DET,KXNFLTD-26DEC28NYGDET-DETJWILLIAMS1-3,0.98,0.99,0.001,0.991,0.9723,-1.87,-1.89,7,True,0.3,-0.77,False,False
+NYGDET,Theo Johnson: 1+ touchdowns,yes,td,Theo Johnson,NYG,KXNFLTD-26DEC28NYGDET-NYGTJOHNSON84-1,0.045,0.05,0.0034,0.0534,0.0627,0.93,17.45,6,True,0.0,1.77,False,False
+NYGDET,No · Theo Johnson: 1+ touchdowns,no,td,Theo Johnson,NYG,KXNFLTD-26DEC28NYGDET-NYGTJOHNSON84-1,0.955,0.96,0.003,0.963,0.9373,-2.57,-2.66,6,True,0.0,-1.77,False,False
+NYGDET,Brock Wright: 1+ touchdowns,yes,td,Brock Wright,DET,KXNFLTD-26DEC28NYGDET-DETBWRIGHT89-1,0.105,0.12,0.0075,0.1275,0.1231,-0.43,-3.4,6,True,0.0,1.81,False,False
+NYGDET,No · Brock Wright: 1+ touchdowns,no,td,Brock Wright,DET,KXNFLTD-26DEC28NYGDET-DETBWRIGHT89-1,0.895,0.91,0.006,0.916,0.8769,-3.91,-4.27,6,True,0.0,-1.81,False,False
+NYGDET,Jahmyr Gibbs: 3+ touchdowns,yes,td,Jahmyr Gibbs,DET,KXNFLTD-26DEC28NYGDET-DETJGIBBS0-3,0.125,0.14,0.0085,0.1485,0.1519,0.35,2.35,7,True,0.3,2.69,False,False
+NYGDET,No · Jahmyr Gibbs: 3+ touchdowns,no,td,Jahmyr Gibbs,DET,KXNFLTD-26DEC28NYGDET-DETJGIBBS0-3,0.875,0.89,0.0073,0.8973,0.8481,-4.92,-5.48,7,True,0.3,-2.69,False,False
+NYGDET,Jacob Saylors: 1+ touchdowns,yes,td,Jacob Saylors,DET,KXNFLTD-26DEC28NYGDET-DETJSAYLORS25-1,0.055,0.06,0.004,0.064,0.0763,1.23,19.24,3,True,0.0,2.13,False,False
+NYGDET,No · Jacob Saylors: 1+ touchdowns,no,td,Jacob Saylors,DET,KXNFLTD-26DEC28NYGDET-DETJSAYLORS25-1,0.945,0.95,0.004,0.954,0.9237,-3.03,-3.17,3,True,0.0,-2.13,False,False
+NYGDET,Jared Goff: 2+ touchdowns,yes,td,Jared Goff,DET,KXNFLTD-26DEC28NYGDET-DETJGOFF16-2,0.005,0.01,0.0007,0.0107,0.0036,-0.71,-66.03,6,True,0.3,-0.14,False,False
+NYGDET,Tay Martin: 2+ touchdowns,yes,td,Tay Martin,DET,KXNFLTD-26DEC28NYGDET-DETTMARTIN17-2,0.015,0.02,0.0014,0.0214,0.0023,-1.91,-89.2,6,True,0.3,-1.27,False,False
+NYGDET,No · Tay Martin: 2+ touchdowns,no,td,Tay Martin,DET,KXNFLTD-26DEC28NYGDET-DETTMARTIN17-2,0.985,0.99,0.001,0.991,0.9977,0.67,0.68,6,True,0.3,1.27,False,False
+NYGDET,Sam LaPorta: 2+ touchdowns,yes,td,Sam LaPorta,DET,KXNFLTD-26DEC28NYGDET-DETSLAPORTA87-2,0.11,0.12,0.0075,0.1275,0.1381,1.06,8.32,7,True,0.3,2.81,False,False
+NYGDET,No · Sam LaPorta: 2+ touchdowns,no,td,Sam LaPorta,DET,KXNFLTD-26DEC28NYGDET-DETSLAPORTA87-2,0.89,0.9,0.0064,0.9064,0.8619,-4.44,-4.9,7,True,0.3,-2.81,False,False
+NYGDET,Malachi Fields: 1+ touchdowns,yes,td,Malachi Fields,NYG,KXNFLTD-26DEC28NYGDET-NYGMFIELDS88-1,0.185,0.19,0.011,0.201,0.2035,0.25,1.27,6,True,0.0,1.85,False,False
+NYGDET,No · Malachi Fields: 1+ touchdowns,no,td,Malachi Fields,NYG,KXNFLTD-26DEC28NYGDET-NYGMFIELDS88-1,0.815,0.82,0.0108,0.8308,0.7965,-3.43,-4.13,6,True,0.0,-1.85,False,False
+NYGDET,Jalin Hyatt: 1+ touchdowns,yes,td,Jalin Hyatt,NYG,KXNFLTD-26DEC28NYGDET-NYGJHYATT81-1,0.09,0.1,0.0063,0.1063,0.1217,1.54,14.48,6,True,0.0,3.17,False,False
+NYGDET,No · Jalin Hyatt: 1+ touchdowns,no,td,Jalin Hyatt,NYG,KXNFLTD-26DEC28NYGDET-NYGJHYATT81-1,0.91,0.92,0.006,0.926,0.8783,-4.77,-5.15,6,True,0.0,-3.17,False,False
+NYGDET,Isaiah Likely: 3+ touchdowns,yes,td,Isaiah Likely,NYG,KXNFLTD-26DEC28NYGDET-NYGILIKELY9-3,0.015,0.02,0.0014,0.0214,0.0117,-0.96,-45.09,7,True,0.3,-0.33,False,False
+NYGDET,No · Isaiah Likely: 3+ touchdowns,no,td,Isaiah Likely,NYG,KXNFLTD-26DEC28NYGDET-NYGILIKELY9-3,0.985,0.99,0.001,0.991,0.9883,-0.27,-0.28,7,True,0.3,0.33,False,False
+NYGDET,Malik Nabers: 3+ touchdowns,yes,td,Malik Nabers,NYG,KXNFLTD-26DEC28NYGDET-NYGMNABERS1-3,0.015,0.02,0.0014,0.0214,0.0107,-1.07,-49.92,7,True,0.3,-0.43,False,False
+NYGDET,No · Malik Nabers: 3+ touchdowns,no,td,Malik Nabers,NYG,KXNFLTD-26DEC28NYGDET-NYGMNABERS1-3,0.985,0.99,0.001,0.991,0.9893,-0.17,-0.17,7,True,0.3,0.43,False,False
+NYGDET,Cam Skattebo: 2+ touchdowns,yes,td,Cam Skattebo,NYG,KXNFLTD-26DEC28NYGDET-NYGCSKATTEBO44-2,0.095,0.1,0.0063,0.1063,0.0981,-0.82,-7.75,7,True,0.3,0.31,False,False
+NYGDET,No · Cam Skattebo: 2+ touchdowns,no,td,Cam Skattebo,NYG,KXNFLTD-26DEC28NYGDET-NYGCSKATTEBO44-2,0.905,0.91,0.006,0.916,0.9019,-1.41,-1.54,7,True,0.3,-0.31,False,False
+NYGDET,Tyrone Tracy Jr.: 1+ touchdowns,yes,td,Tyrone Tracy Jr.,NYG,KXNFLTD-26DEC28NYGDET-NYGTTRACY29-1,0.205,0.21,0.0117,0.2217,0.2021,-1.96,-8.85,6,True,0.0,-0.29,False,False
+NYGDET,No · Tyrone Tracy Jr.: 1+ touchdowns,no,td,Tyrone Tracy Jr.,NYG,KXNFLTD-26DEC28NYGDET-NYGTTRACY29-1,0.795,0.8,0.0117,0.8117,0.7979,-1.38,-1.69,6,True,0.0,0.29,False,False
+NYGDET,Jameis Winston: 2+ touchdowns,yes,td,Jameis Winston,NYG,KXNFLTD-26DEC28NYGDET-NYGJWINSTON19-2,0.03,0.04,0.0027,0.0427,0.0418,-0.09,-2.2,5,True,0.3,1.18,False,False
+NYGDET,No · Jameis Winston: 2+ touchdowns,no,td,Jameis Winston,NYG,KXNFLTD-26DEC28NYGDET-NYGJWINSTON19-2,0.97,0.98,0.002,0.982,0.9582,-2.38,-2.42,5,True,0.3,-1.18,False,False
