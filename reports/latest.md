@@ -1,8 +1,8 @@
-# Kalshi NFL combos — run 20261229T0733Z
+# Kalshi NFL combos — run 20270101T0353Z
 
 Legs: Kalshi ≥ 60.0% and sportsbook fair ≥ 60.0%. **Combo legs**: fair ≥ Kalshi's middle price (you pay one quote for a combo, not each leg's ask + fee). **Single bets**: fair beats Kalshi's ask + fee. Suggestions only; nothing is bought.
 
-Odds API credits left: 350
+Odds API credits left: 500
 
 No games in the window (or no sportsbook prices yet).
 ---
